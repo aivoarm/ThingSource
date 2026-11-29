@@ -1,5 +1,74 @@
 [
   {
+    "title": "A Lifeline for Giants: Endangered Sea Turtles Discover New Sanctuaries",
+    "summary": "The world's largest sea turtle, on the brink of extinction, is showing a remarkable ability to adapt to climate change by establishing vital new nesting grounds along Ecuador's cooler coasts, providing a much-needed ray of hope for its future.",
+    "sections": [
+      {
+        "heading": "Facing the Brink: A Giant's Struggle",
+        "content": "The majestic leatherback sea turtle, the largest turtle on Earth, has seen its population plummet by over 90% since the 1980s, placing it squarely on the critically endangered list. Rising global temperatures are a significant threat, impacting crucial nesting sites and even the delicate sex ratio of their hatchlings."
+      },
+      {
+        "heading": "A Remarkable Retreat to Cooler Shores",
+        "content": "Against this grim backdrop, researchers have witnessed a surprising and hopeful adaptation: these magnificent turtles are establishing entirely new nesting grounds along Ecuador's cooler coastlines. This unprecedented activity, alongside promising hatching rates, suggests they are actively seeking optimal conditions for their offspring, offering a rare beacon of resilience in a changing world."
+      }
+    ],
+    "funFacts": [
+      "Leatherbacks are true giants, growing up to 7 feet long and weighing over 1,500 pounds – making them the largest sea turtle and reptile alive today.",
+      "The temperature of the sand where eggs incubate critically determines the sex of the hatchlings, with warmer sands producing more females.",
+      "This discovery offers a rare glimmer of hope, showcasing a critically endangered species actively adapting its behavior in response to climate change."
+    ],
+    "originalTitle": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
+    "id": "1795937454041-rbe1x",
+    "date": "2026-11-29T07:30:54.041Z"
+  },
+  {
+    "title": "Stepping Back in Time: A 3D Look at Apollo 17's Lunar Legacy",
+    "summary": "Imagine walking alongside astronauts on the Moon – a new 3D image brings the historic Apollo 17 landing site to life, offering a unique perspective on where humanity last explored our lunar neighbor.",
+    "sections": [
+      {
+        "heading": "Seeing the Moon in a New Dimension",
+        "content": "Prepare to dive deep into lunar history with a captivating 3D image of the Apollo 17 'VIP Site.' Using a classic anaglyph technique, this unique view transforms flat pictures into a vivid, multi-layered landscape, revealing the contours and details of a truly historic location."
+      },
+      {
+        "heading": "Revisiting Humanity's Last Steps on the Moon",
+        "content": "This isn't just any lunar scene; it's a close-up of where Apollo 17 astronauts Gene Cernan and Harrison Schmitt made humanity's last trek on the Moon. Exploring this 'Very Important Place' in three dimensions helps scientists and enthusiasts alike better understand the terrain they navigated and the scientific discoveries made there over 50 years ago."
+      }
+    ],
+    "funFacts": [
+      "Apollo 17, launched in 1972, remains the last time humans have walked on the Moon, making its landing site a profound historical landmark.",
+      "Anaglyphs create the illusion of depth by presenting two slightly different images (like those seen by your left and right eyes) in contrasting colors, typically red and cyan, which are then combined by special glasses.",
+      "The Apollo 17 mission brought back the largest amount of lunar samples—about 250 pounds—providing invaluable data about the Moon's geology and history."
+    ],
+    "originalTitle": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+    "id": "1795937464248-p6upy",
+    "date": "2026-11-29T07:31:04.248Z"
+  },
+  {
+    "title": "Artemis III Astronaut Andre Douglas: Getting Up Close with Lunar Power",
+    "summary": "NASA astronaut Andre Douglas, set to journey to the Moon on the Artemis III mission, recently got an up-close look at the colossal RS-25 engines, the very heart of the rocket that will propel him and his crew towards our lunar neighbor.",
+    "sections": [
+      {
+        "heading": "A Lunar Explorer's Deep Dive",
+        "content": "Andre Douglas, a specialist on the upcoming Artemis III mission, didn't just observe; he literally stepped inside an RS-25 engine test article, getting an intimate perspective of the immense technology destined to carry humanity back to the Moon. This hands-on experience strengthens the critical bond between the crew and the powerful machines that will launch them on their historic journey."
+      },
+      {
+        "heading": "Powering the Return to the Moon",
+        "content": "These RS-25 engines are the colossal powerhouses, famous for their Space Shuttle heritage, that will propel NASA's mighty Space Launch System (SLS) rocket. Four of these engines will provide the immense thrust for Artemis III, sending the Orion spacecraft and its crew, including Andre Douglas, on their momentous journey to the Moon."
+      }
+    ],
+    "funFacts": [
+      "The Artemis III mission aims to land the first woman and first person of color on the Moon, marking humanity's return to the lunar surface for the first time in over 50 years.",
+      "The Vehicle Assembly Building (VAB) at NASA's Kennedy Space Center is one of the largest buildings in the world by volume, specifically designed to stack and prepare rockets as tall as the Space Launch System.",
+      "Each of the four RS-25 engines provides over half a million pounds of thrust, collectively delivering a staggering 2 million pounds of force to launch the SLS rocket from Earth."
+    ],
+    "originalTitle": "Artemis III Astronaut Andre Douglas Visits VAB",
+    "originalUrl": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+    "id": "1795937475474-swxo4",
+    "date": "2026-11-29T07:31:15.474Z"
+  },
+  {
     "title": "The Narwhal's 'Unicorn Horn' Hides a Brilliant Double Twist",
     "summary": "The narwhal's fabled tusk, once mistaken for a unicorn's horn, is more than just a magnificent spear; new research reveals it's a marvel of natural engineering, containing a hidden, counter-rotating double spiral that explains its incredible strength.",
     "sections": [
