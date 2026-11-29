@@ -1,5 +1,23 @@
 [
   {
+    "country": "Canada",
+    "fact": {
+      "title": "Manitoulin Island: The World's Largest Freshwater Island",
+      "content": "Nestled within Lake Huron, Manitoulin Island in Ontario holds the title of the world's largest freshwater island, spanning an impressive 2,766 square kilometers. This unique geographical marvel is not only vast but also features nearly 100 lakes of its own, some of which even contain smaller islands, creating a fascinating nested landscape."
+    },
+    "culture": {
+      "title": "Mummering: Newfoundland and Labrador's Festive Disguise Tradition",
+      "content": "A quirky and historic Christmas tradition, Mummering sees groups of disguised individuals going door-to-door in Newfoundland and Labrador during the holiday season. Dressed in elaborate, often humorous costumes to conceal their identities, mummers sing, dance, and tell jokes while hosts try to guess who they are before offering refreshments."
+    },
+    "news": {
+      "title": "Ontario Father Completes Cross-Canada Run for Mental Health Awareness",
+      "content": "In an inspiring feat, an Ontario father recently completed an almost 8,000-kilometre run across Canada to raise crucial awareness for mental health. Starting in Newfoundland and concluding in British Columbia, his 148-day journey highlighted the importance of mental well-being and demonstrated remarkable resilience.",
+      "url": "https://ottawa.citynews.ca/local-news/ontario-father-runs-nearly-8000-kilometres-across-canada-to-raise-awareness-about-mental-health-7683959"
+    },
+    "id": "1795938345187-canada",
+    "date": "2026-11-29T07:45:45.187Z"
+  },
+  {
     "country": "Japan",
     "fact": {
       "title": "Japan's Ancient Tsunami Stones: Warnings Across Generations",
