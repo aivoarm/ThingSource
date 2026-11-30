@@ -1,5 +1,74 @@
 [
   {
+    "title": "Quantum's Cosmic Stopwatch: Ultracold Atoms to Probe a Fundamental Mystery",
+    "summary": "A fundamental challenge in quantum physics – accurately timing a particle's journey – might finally be tackled thanks to innovative experiments involving atoms cooled to near absolute zero.",
+    "sections": [
+      {
+        "heading": "The Quantum Time Travel Dilemma",
+        "content": "Even though quantum mechanics brilliantly describes the bizarre behavior of particles, it surprisingly struggles with a seemingly simple question: how long does it take for a tiny particle to get from one place to another? This 'arrival time problem' has been a persistent headache, preventing a complete understanding of some fundamental quantum processes and challenging our basic intuitions about time itself."
+      },
+      {
+        "heading": "Ultracold Atoms: A Slow-Motion Lab for Quantum Clocks",
+        "content": "Researchers are now turning to ultracold atoms – atoms cooled to temperatures just fractions of a degree above absolute zero – as a powerful tool. At these extreme temperatures, particles move incredibly slowly and behave in highly predictable quantum ways, offering a unique 'slow-motion' lab to precisely measure these elusive quantum travel times and test competing theoretical interpretations."
+      }
+    ],
+    "funFacts": [
+      "Quantum mechanics governs the universe at its smallest scales, where particles can exist in multiple places at once or even be 'entangled' across vast distances.",
+      "Ultracold atoms are chilled to temperatures colder than outer space, creating an environment where subtle quantum effects become much easier to observe and study.",
+      "Solving the 'arrival time' problem could refine our understanding of everything from quantum computing and high-precision measurements to the very nature of reality and how information travels at the subatomic level."
+    ],
+    "originalTitle": "Ultracold atoms could help unravel a major flaw in quantum theory",
+    "originalUrl": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796023854440-ke4ep",
+    "date": "2026-11-30T07:30:54.440Z"
+  },
+  {
+    "title": "A Quantum Twist: Physicists Uncover Evidence for a Brand New Class of Particles",
+    "summary": "For nearly a century, scientists believed all particles fit into two neat categories. Now, groundbreaking experiments reveal compelling evidence for a third, long-debated class, challenging our fundamental understanding of the universe's tiniest building blocks.",
+    "sections": [
+      {
+        "heading": "The Quantum Rulebook: Bosons vs. Fermions",
+        "content": "For decades, physicists confidently categorized all matter and energy into two fundamental particle types: bosons, which are social and can occupy the same quantum state (like light particles), and fermions, which are exclusive and need their own unique space (like electrons in an atom). This clear division has been a cornerstone of our understanding, explaining everything from how atoms hold together to how lasers work."
+      },
+      {
+        "heading": "A New Particle Type Emerges from the Quantum Fog",
+        "content": "Now, groundbreaking experiments in a specially designed \"quantum simulator\" have provided strong evidence for a third, long-theorized class of particles that defies these established rules. These novel entities exhibit properties unlike either bosons or fermions, hinting at a much richer and more complex quantum world than previously imagined within these highly controlled lab conditions."
+      }
+    ],
+    "funFacts": [
+      "For nearly a century, physicists have confidently categorized all known particles as either \"bosons\" or \"fermions,\" based on their fundamental properties and how they interact.",
+      "The discovery wasn't made by smashing atoms in a giant collider, but in a \"quantum simulator\"—a meticulously engineered laboratory environment that allows scientists to model and observe exotic quantum phenomena.",
+      "This isn't just about adding a new particle to a list; it challenges a deeply ingrained principle in quantum physics, suggesting our foundational understanding of matter's building blocks might be incomplete."
+    ],
+    "originalTitle": "Particles not seen before have been observed in a quantum simulator",
+    "originalUrl": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796023866483-wcefu",
+    "date": "2026-11-30T07:31:06.483Z"
+  },
+  {
+    "title": "Lifeline to Orbit: NASA Delivers Vital Science and Supplies to the Space Station",
+    "summary": "NASA successfully launched a crucial resupply mission to the International Space Station, carrying 11,000 pounds of vital science experiments, technology upgrades, and crew necessities to power groundbreaking research and support astronauts living in orbit.",
+    "sections": [
+      {
+        "heading": "What's Aboard the Cygnus?",
+        "content": "This latest mission, flown by Northrop Grumman's Cygnus XL spacecraft, is more than just a delivery; it's a critical infusion of resources for the orbiting laboratory. Aboard are groundbreaking experiments, cutting-edge technology demonstrations, and everyday essentials that allow astronauts to continue their vital work far above Earth."
+      },
+      {
+        "heading": "Powering Progress in Orbit",
+        "content": "Regular resupply missions are the lifeblood of the International Space Station, enabling continuous scientific discovery and supporting the long-duration presence of humans in space. Each launch ensures that astronauts have the tools, samples, and sustenance needed to push the boundaries of knowledge, from understanding human health in microgravity to testing new materials for future space travel."
+      }
+    ],
+    "funFacts": [
+      "The Cygnus spacecraft delivered roughly 11,000 pounds of cargo, which is equivalent to the weight of an average SUV, to the International Space Station.",
+      "Beyond food and equipment, these missions often carry unique payloads like fresh produce, personal items for astronauts, or even special tools printed on demand in space.",
+      "Northrop Grumman's Cygnus spacecraft isn't just a delivery vehicle; after unloading its cargo, it's typically packed with trash from the ISS, which then safely burns up in Earth's atmosphere during reentry."
+    ],
+    "originalTitle": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+    "originalUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+    "id": "1796023875433-acope",
+    "date": "2026-11-30T07:31:15.433Z"
+  },
+  {
     "title": "A Lifeline for Giants: Endangered Sea Turtles Discover New Sanctuaries",
     "summary": "The world's largest sea turtle, on the brink of extinction, is showing a remarkable ability to adapt to climate change by establishing vital new nesting grounds along Ecuador's cooler coasts, providing a much-needed ray of hope for its future.",
     "sections": [
