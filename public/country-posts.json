@@ -1,5 +1,23 @@
 [
   {
+    "country": "Italy",
+    "fact": {
+      "title": "Civita di Bagnoregio: The Dying City",
+      "content": "Perched precariously atop a crumbling volcanic plateau in central Italy, Civita di Bagnoregio is known as 'la città che muore' or 'the dying city' because its edges erode with each passing year. Founded by the Etruscans over 2,500 years ago, this strikingly beautiful medieval village is now only accessible by a long, reinforced concrete pedestrian bridge. With a permanent population of just a handful of residents, Civita remains a captivating testament to human resilience against the forces of nature, as conservation efforts continuously battle the geological instability of its unique perch."
+    },
+    "culture": {
+      "title": "La Befana: Italy's Gift-Giving Epiphany Witch",
+      "content": "A beloved figure in Italian folklore, La Befana is a kind, witch-like old woman who delivers gifts to children across Italy on the eve of Epiphany, January 5th. Much like Santa Claus, she flies on a broomstick and descends chimneys to fill stockings with sweets and presents for well-behaved children, while leaving 'coal' (often black rock candy) for those who have been naughty. The name 'Befana' itself is a linguistic variation of 'Epiphany' (Epifania), and the tradition often involves families leaving out a small glass of wine and food as a thank you."
+    },
+    "news": {
+      "title": "Italy Launches First Critical Raw Materials Innovation Hub",
+      "content": "Italy has taken a significant step towards a greener future by unveiling its first integrated technological hub dedicated to critical raw materials, a key component of its green transition strategy. Launched at the Ecomondo exhibition in Rimini in early November 2026, the nationwide network aims to bridge scientific breakthroughs with industrial production, backed by NextGenerationEU funds. This initiative focuses on areas like advanced electronic scrap recovery and bio-based 3D-printed components, empowering strategic sectors towards circular autonomy and technological sovereignty.",
+      "url": "https://smartgreenpost.com/2026/11/02/securing-the-green-transition-italy-launches-its-first-critical-raw-materials-innovation-hub/"
+    },
+    "id": "1796024752179-italy",
+    "date": "2026-11-30T07:45:52.179Z"
+  },
+  {
     "country": "Canada",
     "fact": {
       "title": "Manitoulin Island: The World's Largest Freshwater Island",
