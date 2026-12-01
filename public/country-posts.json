@@ -1,5 +1,23 @@
 [
   {
+    "country": "Vietnam",
+    "fact": {
+      "title": "Hoa Lu: Vietnam's Ancient First Capital",
+      "content": "Before Hanoi, Hoa Lu in Ninh Binh served as Vietnam's first imperial capital from 968 to 1010 AD, under the Dinh and Early Le dynasties. This ancient city, strategically surrounded by dramatic limestone karsts that formed natural fortifications, was pivotal in solidifying Vietnamese independence after centuries of Chinese rule. While its physical remnants are modest today, its historical significance as the birthplace of a unified Đại Cồ Việt (Great Viet) nation is immense."
+    },
+    "culture": {
+      "title": "The Enduring Elegance of the Ao Dai",
+      "content": "The Ao Dai, Vietnam's graceful national dress, is a symbol of elegance and cultural identity with a history dating back to the 18th century. Originally designed as court attire under the Nguyen lords to differentiate southern Vietnamese, it evolved significantly with French influences in the early 20th century to become the fitted, flowing tunic worn over trousers seen today. This iconic garment represents Vietnamese femininity and resilience, often worn during special occasions, by students, and in formal settings."
+    },
+    "news": {
+      "title": "Hanoi's Economic Growth Soars, Attracting Record Visitors",
+      "content": "Hanoi's economy is projected to achieve a robust gross regional domestic product (GRDP) growth of 10.26% in 2026, marking its highest in years, largely fueled by a strong performance in the fourth quarter. This economic boom is accompanied by a significant rebound in tourism, with the capital city expecting to welcome 36 million visitors, including 9.3 million international arrivals, demonstrating Vietnam's strong recovery and development.",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/30/vietnam-capital-hanois-economic-growth-expected-to-surpass-10-in-2026"
+    },
+    "id": "1796111144068-vietnam",
+    "date": "2026-12-01T07:45:44.068Z"
+  },
+  {
     "country": "Italy",
     "fact": {
       "title": "Civita di Bagnoregio: The Dying City",
