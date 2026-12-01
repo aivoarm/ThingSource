@@ -1,5 +1,78 @@
 [
   {
+    "title": "Beyond Good Intentions: How Breeding for Perfect Health Can Actually Harm Dog Breeds",
+    "summary": "It seems logical: to eradicate a genetic disease, just breed healthy animals. But new research reveals this seemingly straightforward approach can surprisingly backfire, potentially harming a breed's long-term health, as seen in beloved dachshunds.",
+    "sections": [
+      {
+        "heading": "The Purity Trap: Why Simple Solutions Aren't Always Best",
+        "content": "We intuitively believe that selecting only disease-free animals for breeding would quickly eliminate genetic ailments. However, this strategy can inadvertently reduce the overall genetic diversity within a breed, leaving them vulnerable to other diseases or unforeseen health issues down the line."
+      },
+      {
+        "heading": "Dachshunds and the Diversity Dilemma",
+        "content": "By intensely focusing on eradicating one specific disease-causing gene, breeders risk narrowing the gene pool too much. For breeds like the dachshund, such efforts could diminish their resilience, making them less robust against future health challenges and potentially fostering new, unintended problems."
+      }
+    ],
+    "funFacts": [
+      "Intense selective breeding for specific traits, or to eliminate one disease, often leads to a much smaller gene pool, making breeds more vulnerable to new genetic problems.",
+      "Think of genetic diversity as a species' immune system; a rich variety of genes helps a population stay resilient against a wide range of diseases and environmental changes.",
+      "Breeders face a constant challenge balancing desired breed standards and the vital need to maintain broad genetic health within their lines."
+    ],
+    "originalTitle": "Breeding only healthy dogs can backfire—how efforts to prevent disease in dachshunds can hurt in the long run",
+    "originalUrl": "https://phys.org/news/2026-11-healthy-dogs-backfire-efforts-disease.html",
+    "id": "1796110255940-ptxmx",
+    "date": "2026-12-01T07:30:55.940Z"
+  },
+  {
+    "title": "Beyond the Trip: Psychedelics Each Leave Unique, Lasting Marks on the Brain",
+    "summary": "New research shatters the idea that all psychedelics affect the brain similarly, revealing that compounds like LSD and psilocybin leave surprisingly unique and long-lasting patterns of brain activity, a finding that could revolutionize their therapeutic application.",
+    "sections": [
+      {
+        "heading": "A Spectrum, Not a Single Shade",
+        "content": "For a long time, scientists often grouped psychedelics together, assuming they largely produced similar effects on brain chemistry. This new study turns that notion on its head, demonstrating that each psychedelic acts like a unique key, unlocking a distinct set of changes within the brain's complex circuitry."
+      },
+      {
+        "heading": "Brain Fingerprints and Lasting Traces",
+        "content": "Researchers used advanced brain scanning techniques on rats to observe how different psychedelics – LSD, psilocybin (the compound in 'magic mushrooms'), and 2C-B – specifically altered their brain activity. What they found were unique 'fingerprints' for each drug, patterns of electrical activity that were not only distinct during the acute experience but surprisingly lingered for up to a week."
+      },
+      {
+        "heading": "Why This Matters for Medicine",
+        "content": "Understanding these unique brain signatures is crucial for the future of psychedelic-assisted therapy. If each drug has a specific way of interacting with the brain and a different lasting impact, it means we could potentially tailor treatments more precisely for conditions like depression, PTSD, or anxiety, optimizing benefits and minimizing side effects."
+      }
+    ],
+    "funFacts": [
+      "Psilocybin and LSD, while both psychedelics, work slightly differently at a molecular level, and this study now shows their brain-wide impacts are also distinct.",
+      "The 'week later' finding is particularly significant, suggesting that the therapeutic benefits of psychedelics might stem from these lasting brain changes, not just the acute 'trip'.",
+      "2C-B is a synthetic psychedelic known for its vivid visual effects, and its unique brain signature further emphasizes the diversity within this class of drugs."
+    ],
+    "originalTitle": "LSD and psilocybin leave surprisingly different marks on the brain",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+    "id": "1796110265691-qurav",
+    "date": "2026-12-01T07:31:05.691Z"
+  },
+  {
+    "title": "Ceres: Our Next Space Stop? How Nuclear Power Could Revolutionize Deep Space Travel",
+    "summary": "Ceres, a dwarf planet rich in water and vital chemicals, isn't just a potential cradle for ancient life; it's also a prime candidate for a future deep-space fueling station. A new vision involving nuclear propulsion could transform our journeys across the solar system, making distant destinations like Ceres much more accessible.",
+    "sections": [
+      {
+        "heading": "Ceres: A Cosmic Oasis with Life's Ingredients",
+        "content": "This dwarf planet, located in the main asteroid belt between Mars and Jupiter, isn't just another rocky body; it's a surprisingly dynamic world. NASA's Dawn mission discovered vast amounts of subsurface water ice, alongside crucial chemicals like ammonia and nitrogen, hinting at a past environment potentially suitable for ancient microbial life."
+      },
+      {
+        "heading": "Nuclear Power: The Engine for Our Interplanetary Future",
+        "content": "Current space travel is often slow and fuel-intensive, but a new vision proposes using nuclear propulsion to revolutionize deep-space missions. A 'pathfinder' mission to Ceres, powered by this advanced technology, would not only offer a fast track to this intriguing dwarf planet but also prove the concept for faster, more efficient travel across our entire solar system."
+      }
+    ],
+    "funFacts": [
+      "Ceres is not only the largest object in the asteroid belt but also the closest dwarf planet to Earth, making it a prime target for exploration.",
+      "NASA's Dawn mission, which studied Ceres, was the first spacecraft to orbit two different celestial bodies (Vesta and Ceres).",
+      "Nuclear propulsion could drastically slash travel times to distant planets, fundamentally changing how we approach deep-space missions and potentially enabling human exploration further than ever before."
+    ],
+    "originalTitle": "Nuclear pathfinder mission to Ceres could usher in era of interplanetary transport",
+    "originalUrl": "https://phys.org/news/2026-11-nuclear-pathfinder-mission-ceres-usher.html",
+    "id": "1796110276204-4y51f",
+    "date": "2026-12-01T07:31:16.204Z"
+  },
+  {
     "title": "Quantum's Cosmic Stopwatch: Ultracold Atoms to Probe a Fundamental Mystery",
     "summary": "A fundamental challenge in quantum physics – accurately timing a particle's journey – might finally be tackled thanks to innovative experiments involving atoms cooled to near absolute zero.",
     "sections": [
