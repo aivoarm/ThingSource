@@ -1,5 +1,74 @@
 [
   {
+    "title": "Unraveling the Cosmic Mystery of Abell 35",
+    "summary": "NASA's Astronomy Picture of the Day spotlights Abell 35, a peculiar celestial formation that challenges our understanding of how massive structures behave in the deep universe. This cosmic oddity gives astronomers a fascinating glimpse into the complex gravitational interactions shaping our cosmos.",
+    "sections": [
+      {
+        "heading": "A Puzzle in the Night Sky",
+        "content": "Deep space is filled with magnificent structures, but some objects refuse to fit neatly into standard scientific categories. Abell 35 stands out because its unusual characteristics and surrounding environment defy typical expectations, acting as a cosmic puzzle for researchers trying to map the behavior of distant star systems."
+      },
+      {
+        "heading": "Through the Eyes of NASA",
+        "content": "Each day, NASA's Astronomy Picture of the Day translates complex astronomical data into breathtaking visual stories for the public. By highlighting mysteries like Abell 35, scientists invite stargazers everywhere to appreciate the ongoing quest to decode the universe's most elusive phenomena."
+      }
+    ],
+    "funFacts": [
+      "NASA's Astronomy Picture of the Day has been running continuously since 1995, making it one of the longest-running space education websites.",
+      "Features like Abell 35 help astronomers refine computer models of cosmic evolution and gravitational physics.",
+      "Decoding distant clusters allows scientists to better understand how matter is distributed across the entire universe."
+    ],
+    "originalTitle": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+    "id": "1796196649571-9ty7h",
+    "date": "2026-12-02T07:30:49.571Z"
+  },
+  {
+    "title": "When Autumn and Winter Collide: Japan's Stunning Seasonal Overlap",
+    "summary": "Recent satellite imagery captures a rare meteorological clash in Japan, where early winter snowfalls blanket mountain peaks while vibrant autumn foliage still burns bright on the slopes below. This striking transition highlights the dynamic interplay of Earth's changing seasons as cold polar air meets lingering warmth.",
+    "sections": [
+      {
+        "heading": "A Landscape of Two Seasons",
+        "content": "Captured from space, Japan's mountainous terrain currently tells a dramatic double story of the passing year. Striking white snow crowns the highest elevations, while rich reds, oranges, and golds cling tenaciously to the lower forests, creating a breathtaking visual tug-of-war."
+      },
+      {
+        "heading": "Nature's Seasonal Transition",
+        "content": "This temporary overlap happens when early cold fronts sweep down from Siberia just as the deciduous trees are finishing their yearly color display. It serves as a vivid reminder of how climate and geography shape distinct ecosystems in real time across relatively short distances."
+      }
+    ],
+    "funFacts": [
+      "Japan's distinct mountain ranges create dramatic microclimates that make these overlapping seasonal displays possible.",
+      "Earth-observing satellites allow scientists to monitor shifting seasonal patterns and foliage changes from hundreds of miles above.",
+      "The phenomenon is a favorite of both nature photographers and climatologists studying regional weather trends."
+    ],
+    "originalTitle": "Shades of Autumn and Winter in Japan",
+    "originalUrl": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+    "id": "1796196651285-0gscx",
+    "date": "2026-12-02T07:30:51.285Z"
+  },
+  {
+    "title": "How a Forgotten WWII Idea Just Created Ice as Strong as Concrete",
+    "summary": "By blending everyday water with plant crystals and a special protein, scientists have engineered a revolutionary 'super ice' that can absorb massive impacts without shattering. This surprising material transformation could completely change how we think about temporary architecture and extreme cold-weather engineering.",
+    "sections": [
+      {
+        "heading": "The Blueprint from History",
+        "content": "During World War II, researchers toyed with 'Pykrete,' a surprisingly tough mixture of ice and wood pulp meant to build aircraft carriers. Modern scientists have taken this historical concept and drastically upgraded it using advanced biochemistry instead of sawdust."
+      },
+      {
+        "heading": "Engineering the Ultimate Freeze",
+        "content": "By combining microscopic plant-based crystals with a uniquely designed protein, the research team reinforced the ice's internal structure at a molecular level. This clever addition stops cracks from spreading rapidly, allowing the frozen material to bend and absorb energy rather than suddenly breaking under pressure."
+      }
+    ],
+    "funFacts": [
+      "The newly developed reinforced ice is ten times stronger than regular ice under heavy compression.",
+      "Instead of instantly shattering like normal ice, this material can absorb up to 70 times more energy before failing.",
+      "The original WWII Pykrete concept was famously pitched to Winston Churchill using a block of ice that stopped a bullet."
+    ],
+    "originalTitle": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "id": "1796196652778-xdoi2",
+    "date": "2026-12-02T07:30:52.778Z"
+  },
+  {
     "title": "Beyond Good Intentions: How Breeding for Perfect Health Can Actually Harm Dog Breeds",
     "summary": "It seems logical: to eradicate a genetic disease, just breed healthy animals. But new research reveals this seemingly straightforward approach can surprisingly backfire, potentially harming a breed's long-term health, as seen in beloved dachshunds.",
     "sections": [
