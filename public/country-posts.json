@@ -1,5 +1,23 @@
 [
   {
+    "country": "Sweden",
+    "fact": {
+      "title": "The Professor’s Privilege",
+      "content": "Unlike most of the world where universities own academic discoveries, Sweden operates under a unique 1949 legal principle known as 'lärarundantaget' or professor's privilege. This law grants researchers full ownership of their intellectual property, fostering a vibrant ecosystem of academic entrepreneurship that has spawned countless global life science and tech breakthroughs."
+    },
+    "culture": {
+      "title": "Fika: More Than Just a Coffee Break",
+      "content": "Fika is an essential Swedish social institution that goes far beyond simply grabbing a cup of coffee. It is a mandatory mental pause taken twice a day where colleagues, friends, or family gather to slow down, converse, and enjoy a pastry—most iconically a cinnamon bun (kanelbulle)—building community and mindfulness into the daily routine."
+    },
+    "news": {
+      "title": "Sweden Launches Advanced Life Science Innovation Programme",
+      "content": "Sweden's innovation agency Vinnova has launched a major national initiative to accelerate collaboration between universities, research institutes, and enterprises in advanced life sciences. The programme aims to bridge the gap between groundbreaking laboratory research and practical healthcare solutions, cementing the country's position as a global biotech leader.",
+      "url": "https://www.baltic-review.com/sweden-launches-advanced-life-science-innovation-programme/"
+    },
+    "id": "1796197535401-sweden",
+    "date": "2026-12-02T07:45:35.401Z"
+  },
+  {
     "country": "Vietnam",
     "fact": {
       "title": "Hoa Lu: Vietnam's Ancient First Capital",
