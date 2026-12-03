@@ -1,5 +1,23 @@
 [
   {
+    "country": "Norway",
+    "fact": {
+      "title": "The Town Where Dying is Technically Illegal",
+      "content": "In the remote Arctic archipelago settlement of Longyearbyen, freezing temperatures prevent bodies from decomposing, which historically led to preserved bodies attracting local wildlife. Consequently, a unique ordinance was established making it illegal to bury people who are at or near death, prompting terminally ill residents to be flown to the Norwegian mainland."
+    },
+    "culture": {
+      "title": "Tacosfredag: Norway's Friday Taco Tradition",
+      "content": "While it may sound surprising for a Scandinavian nation, 'Taco Friday' (Tacosfredag) is a modern cultural phenomenon where families across Norway gather to eat Tex-Mex tacos at the end of the workweek. Introduced in the 1990s, this ritual has evolved into a beloved national custom, complete with distinctively Norwegian adaptations like using local seafood or specialized spice mixes."
+    },
+    "news": {
+      "title": "Offshore Wind Turbine Hum Makes Phytoplankton Grow Faster",
+      "content": "Recent scientific research from the Norwegian University of Science and Technology (NTNU) has revealed that low-frequency noise from offshore wind farms can stimulate the growth rate of natural phytoplankton communities. This fascinating discovery offers a surprising look at how green energy infrastructure can interact positively with foundational marine micro-organisms.",
+      "url": "https://www.eurekalert.org/news-releases/1060030"
+    },
+    "id": "1796283934920-norway",
+    "date": "2026-12-03T07:45:34.920Z"
+  },
+  {
     "country": "Sweden",
     "fact": {
       "title": "The Professor’s Privilege",
