@@ -1,5 +1,55 @@
 [
   {
+    "topic": "Streisand effect history",
+    "title": "The $50 Million Blunder That Created the Internet's Favorite Paradox",
+    "category": "Science & Phenomena",
+    "summary": "How a celebrity's multi-million dollar lawsuit against a harmless coastal photo transformed an obscure image into a global viral phenomenon—and gave birth to a psychological law.",
+    "sections": [
+      {
+        "heading": "The Six-Download Beginning",
+        "content": "In 2003, singer and actress Barbra Streisand filed a $50 million lawsuit against photographer Kenneth Adelman. Adelman had captured aerial photograph 'Image 3850' as part of the California Coastal Records Project to document erosion. Before the legal action, exactly six people had downloaded the photo—two of whom were Streisand's own lawyers."
+      },
+      {
+        "heading": "The Backfire and the Birth of a Name",
+        "content": "The lawsuit instantly turned an invisible digital drop into a tidal wave, drawing over 420,000 visitors to the site in a single month. Recognizing the recurring absurdity of censorship backfiring online, tech writer Mike Masnick coined the term 'Streisand Effect' in 2005 while commenting on a totally unrelated corporate takedown notice."
+      }
+    ],
+    "funFacts": [
+      "Before Barbra Streisand's lawsuit, the photo of her Malibu mansion had been downloaded only six times, and two of those downloads were by her own legal team.",
+      "Curious about how terms catch on or want to master modern digital literacy? Check out slang.armanayva.com to explore language evolution and the Lore Board.",
+      "Psychologists tie the phenomenon to 'reactance'—a cognitive bias where humans fiercely desire information precisely because someone tells them they cannot have it."
+    ],
+    "imageKeywords": [
+      "malibu clifftop coastline aerial view",
+      "vintage 2000s desktop computer office workspace"
+    ],
+    "wikiKeywords": "Barbra Streisand Malibu coast aerial photography",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Streisand_effect",
+      "https://www.mentalfloss.com/posts/how-barbra-streisand-inspired-the-streisand-effect"
+    ],
+    "positiveThought": "Growth rarely happens in straight lines or under perfect conditions. Be gentle with yourself on the days when learning feels messy, because the deepest roots take hold quietly in the dark.",
+    "portugalFact": {
+      "title": "Portugal's Singing Library of Coimbra",
+      "content": "The magnificent Joanine Library in Coimbra houses a colony of tiny bats that perform a vital ecological duty by night. These nocturnal residents protect irreplaceable medieval manuscripts by eating hundreds of damaging insects, living in quiet harmony with the historic university."
+    },
+    "aiSource": "Gemini",
+    "id": "1796281274437-streisand-effect-history",
+    "slug": "the-50-million-blunder-that-created-the-internet-s-favorite-",
+    "date": "2026-12-03T07:01:14.437Z",
+    "joke": {
+      "joke": "I just got back from a pleasure trip. I took my mother-in-law to the airport.",
+      "setup": "I just got back from a pleasure trip.",
+      "punchline": "I took my mother-in-law to the airport.",
+      "comedian": "Milton Berle",
+      "year": "1950s",
+      "context": "This legendary one-liner is a cornerstone of mid-century Borscht Belt comedy, epitomizing the classic mother-in-law joke format with supreme economy of language. Its brilliant subversion relies on redefining a 'pleasure trip' through the joyful act of departure, making it an enduring masterclass in misdirection."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?malibu%2Cclifftop%2Ccoastline%2Caerial%2Cview"
+    ]
+  },
+  {
     "topic": "the placebo effect history",
     "title": "The Ghost in the Machine: How Wooden Rods and Quackery Unlocked the Placebo Effect",
     "category": "Science & Phenomena",
