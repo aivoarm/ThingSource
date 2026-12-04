@@ -1,5 +1,74 @@
 [
   {
+    "title": "Could Artificial Intelligence Be the Key That Unlocks the Digital World?",
+    "summary": "As artificial intelligence makes unprecedented leaps in mathematics and computer science, experts are asking a critical question: could smart algorithms soon unravel the digital locks that keep our online lives secure?",
+    "sections": [
+      {
+        "heading": "The Digital Vaults Protecting Our World",
+        "content": "Every time you send a secure message, check your bank account, or shop online, you rely on encryption—mathematical digital locks designed to be virtually unbreakable. Traditionally, cracking these codes would take standard computers thousands of years of guessing combinations, making our private data safe from prying eyes."
+      },
+      {
+        "heading": "How AI Might Bypass the Locks",
+        "content": "Rather than just brute-forcing every combination, advanced AI could spot subtle hidden patterns in how encryption keys are generated or analyze vast streams of encrypted data for structural flaws. By approaching complex math problems with human-like intuition and lightning speed, machine learning models might find clever shortcuts around defenses that baffle conventional computers."
+      }
+    ],
+    "funFacts": [
+      "Modern encryption relies on prime number math so complex that even the world's most powerful supercomputers would take millennia to crack it.",
+      "AI is rapidly transforming from a tool for writing essays and generating images into a powerful assistant for advanced mathematical research.",
+      "Understanding how AI might break encryption is the first step cybersecurity experts are taking to build even stronger, future-proof digital shields."
+    ],
+    "originalTitle": "What are the different ways that AI could break encryption?",
+    "originalUrl": "https://www.newscientist.com/article/2602143-what-are-the-different-ways-that-ai-could-break-encryption/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796369451695-b3678",
+    "date": "2026-12-04T07:30:51.695Z"
+  },
+  {
+    "title": "Mapping Every Drop: How Space Satellites Are Rescuing New Mexico's Water Supply",
+    "summary": "When water is scarce, tracking exactly how much each farm and city consumes is vital for survival. By using NASA satellites to monitor landscapes from space, resource managers can finally keep a precise count of every drop used.",
+    "sections": [
+      {
+        "heading": "The Challenge of Desert Thirst",
+        "content": "In arid regions like New Mexico, water is more precious than gold, making fair distribution an ongoing puzzle. Without exact data on crop watering and municipal use, local authorities struggle to prevent shortages before they hit crisis levels."
+      },
+      {
+        "heading": "A Bird’s-Eye View from Orbit",
+        "content": "The Landsat satellite fleet acts as an orbital accountant, taking high-resolution infrared images that reveal how much moisture plants are actually drinking. This space-age insight allows conservationists to spot wasted water and guide farmers toward smarter irrigation habits."
+      }
+    ],
+    "funFacts": [
+      "Landsat satellites have been photographing Earth continuously from space since 1972.",
+      "Infrared cameras can 'see' plant temperature, revealing how thirsty crops are long before they visibly wilt.",
+      "Precise water tracking helps balance the competing needs of agriculture, wildlife, and growing cities in the American Southwest."
+    ],
+    "originalTitle": "Pixels &#038; Parcels – Managing New Mexico’s Water with Landsat",
+    "originalUrl": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
+    "id": "1796369453480-h1msx",
+    "date": "2026-12-04T07:30:53.480Z"
+  },
+  {
+    "title": "Architect of Modern Spaceflight: NASA Leader Lori Glaze Announces Retirement",
+    "summary": "Dr. Lori Glaze, the visionary leader steering NASA's human spaceflight missions, is stepping down after nearly two decades of groundbreaking service. Her departure marks the end of a transformative era that brought humanity closer to returning to the Moon.",
+    "sections": [
+      {
+        "heading": "Two Decades Shaping the Final Frontier",
+        "content": "Dr. Glaze has spent nearly 19 years guiding NASA through some of its most ambitious chapters in space exploration. As the head of the Human Spaceflight Mission Directorate, she oversaw the complex logistics of keeping astronauts safe and operational beyond Earth's atmosphere."
+      },
+      {
+        "heading": "A Pivotal Era for Lunar Exploration",
+        "content": "Her tenure coincided with a Renaissance in space travel, most notably leading the agency as the United States laid the groundwork to return astronauts to the lunar environment. Under her watch, NASA successfully bridged the gap between low-Earth orbit operations and deep-space ambitions."
+      }
+    ],
+    "funFacts": [
+      "Dr. Glaze's retirement becomes effective on December 31, closing out a monumental year for space exploration.",
+      "She has dedicated almost two decades of her career to advancing NASA's mission capabilities.",
+      "Her leadership helped shape the modern framework for how humans live and work in space."
+    ],
+    "originalTitle": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+    "originalUrl": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
+    "id": "1796369454927-qpok0",
+    "date": "2026-12-04T07:30:54.927Z"
+  },
+  {
     "title": "Why This Historic Super El Niño Is Refusing to Fade Away",
     "summary": "The World Meteorological Organization warns that the current record-shattering El Niño weather pattern is locked in to persist for an unusually long time, threatening global disruptions. This prolonged climate phenomenon is set to supercharge extreme weather events worldwide well into the future.",
     "sections": [
