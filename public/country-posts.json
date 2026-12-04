@@ -1,5 +1,23 @@
 [
   {
+    "country": "Indonesia",
+    "fact": {
+      "title": "The Transcontinental Divide of Wallace's Line",
+      "content": "Running through the narrow strait between Bali and Lombok lies Wallace's Line, a profound biogeographical boundary where Asian and Australasian wildlife abruptly split. Crossing this invisible threshold takes you from an ecosystem dominated by woodpeckers and tigers to one defined by cockatoos and marsupials, all within a span of just twenty miles."
+    },
+    "culture": {
+      "title": "The Art of Sekaten: Celebrating Javanese Heritage",
+      "content": "Sekaten is a vibrant week-long traditional festival held annually in Central Java, particularly in Yogyakarta and Surakarta, to commemorate the birth of the Prophet Muhammad. Originating back to the Demak Sultanate era, the celebration features the triumphant procession of ancient sacred gamelan instruments from the royal palace to the grand mosque, accompanied by bustling night markets filled with local delicacies like the sweet betel nut snack, sega gurih."
+    },
+    "news": {
+      "title": "Indonesia Discovers Massive Multi-Billion Dollar Rare Earth Reserves",
+      "content": "President Prabowo Subianto announced the discovery of major new domestic rare earth and strategic mineral reserves valued at over $200 billion. The finding marks a significant milestone for the nation's green tech initiatives and expanding industrial capabilities as it continues to attract global economic cooperation.",
+      "url": "https://www.reuters.com"
+    },
+    "id": "1796370333886-indonesia",
+    "date": "2026-12-04T07:45:33.886Z"
+  },
+  {
     "country": "Norway",
     "fact": {
       "title": "The Town Where Dying is Technically Illegal",
