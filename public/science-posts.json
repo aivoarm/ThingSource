@@ -1,5 +1,74 @@
 [
   {
+    "title": "When AI Stumbles Upon a Breakthrough and Keeps Right on Walking",
+    "summary": "An AI system recently generated a mathematics paper that accidentally solved a notoriously difficult computer science problem, revealing just how unpredictable artificial intelligence has become.",
+    "sections": [
+      {
+        "heading": "The Accidental Discovery",
+        "content": "When OpenAI published a new mathematics paper generated entirely by its AI, researchers initially viewed it as a routine demonstration of machine capability. However, experts outside the company soon realized that the text actually contained a brilliant, long-sought-after solution to a much more complex math puzzle."
+      },
+      {
+        "heading": "The Black Box Mystery",
+        "content": "This surprising oversight highlights a fascinating quirk of modern AI: these systems can operate on a level so advanced that even their creators fail to fully comprehend their outputs. It is like having a brilliant intern who solves a century-old equation on a whiteboard and quietly leaves the room without telling anyone."
+      }
+    ],
+    "funFacts": [
+      "The AI solved a problem that human mathematicians had struggled with for years.",
+      "OpenAI researchers were completely unaware of the magnitude of what their model had achieved until outside experts pointed it out.",
+      "This event underscores the growing challenge of fully understanding and auditing complex AI reasoning."
+    ],
+    "originalTitle": "OpenAI solved a huge problem in computer science and didn’t even notice",
+    "originalUrl": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796455848325-6fpkx",
+    "date": "2026-12-05T07:30:48.325Z"
+  },
+  {
+    "title": "A Popular Joint Supplement Is Linked to Faster Alzheimer's Progression",
+    "summary": "New research reveals that glucosamine, a widely used joint pain supplement, is associated with a 25% higher likelihood of moving from mild cognitive impairment to dementia. This unexpected connection uncovers a potential hidden metabolic trigger in the brain, offering a crucial new avenue for future Alzheimer's research.",
+    "sections": [
+      {
+        "heading": "The Unexpected Brain Connection",
+        "content": "Millions of people rely on glucosamine to soothe aching knees and stiff joints, viewing it as a harmless and natural wellness aid. However, recent data suggests that this common supplement might have unintended consequences for brain health, particularly for individuals already showing early signs of memory loss."
+      },
+      {
+        "heading": "A New Clue for Metabolic Health",
+        "content": "The study found that individuals taking the supplement faced a significantly higher risk of their mild cognitive impairment advancing to full dementia. Scientists believe this points to a deeper metabolic dysfunction in the body, which could eventually help researchers design better treatments by showing how chemical processes influence brain decline."
+      }
+    ],
+    "funFacts": [
+      "Glucosamine is a natural compound found in healthy cartilage, which is why it became a go-to remedy for osteoarthritis.",
+      "The study tracked the progression of patients specifically moving from mild cognitive impairment to full dementia.",
+      "Discovering how supplements interact with brain metabolism could unlock entirely new targets for fighting neurodegenerative diseases."
+    ],
+    "originalTitle": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+    "id": "1796455850098-wcsvr",
+    "date": "2026-12-05T07:30:50.098Z"
+  },
+  {
+    "title": "Beyond Pills: How Lifestyle Changes Are Successfully Holding Dementia at Bay",
+    "summary": "While pharmaceutical treatments for dementia continue to face hurdles, recent breakthroughs prove that targeted lifestyle strategies can effectively delay the onset and progression of the condition.",
+    "sections": [
+      {
+        "heading": "The Power of Prevention",
+        "content": "Medical researchers have long sought a silver bullet pharmaceutical to stop dementia, but recent findings show that everyday habits are surprisingly powerful shields. By focusing on proactive lifestyle interventions rather than waiting for a medical cure, scientists are seeing tangible success in protecting cognitive health."
+      },
+      {
+        "heading": "Real-World Impact",
+        "content": "These non-drug approaches are moving from theoretical advice to demonstrably effective medical strategies that give patients and families renewed hope. Implementing these science-backed habits can significantly push back the timeline of cognitive decline, offering years of clear-minded independence."
+      }
+    ],
+    "funFacts": [
+      "Non-drug interventions focus heavily on cardiovascular health, diet, and continuous mental stimulation.",
+      "Delaying the onset of dementia by just a few years could dramatically reduce the global impact of the disease.",
+      "Simple daily adjustments often create a cumulative protective effect for brain cells over time."
+    ],
+    "originalTitle": "Non-drug approaches to preventing dementia now demonstrably effective",
+    "originalUrl": "https://www.newscientist.com/article/2596579-non-drug-approaches-to-preventing-dementia-now-demonstrably-effective/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796455851615-7pry1",
+    "date": "2026-12-05T07:30:51.615Z"
+  },
+  {
     "title": "Could Artificial Intelligence Be the Key That Unlocks the Digital World?",
     "summary": "As artificial intelligence makes unprecedented leaps in mathematics and computer science, experts are asking a critical question: could smart algorithms soon unravel the digital locks that keep our online lives secure?",
     "sections": [
