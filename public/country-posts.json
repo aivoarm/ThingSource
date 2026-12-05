@@ -1,5 +1,23 @@
 [
   {
+    "country": "Netherlands",
+    "fact": {
+      "title": "The Underground Clockwork of the Dutch Waterways",
+      "content": "Much of the Netherlands sits below sea level, relying on a complex, centuries-old system of drainage canals, dikes, and historical windmills to stay dry. Originally engineered to reclaim land from the sea, this intricate hydrological network is continually monitored and adjusted today with modern automated precision to protect millions of residents from flooding."
+    },
+    "culture": {
+      "title": "The Comfort of Sinterklaas and Pepernoten",
+      "content": "On December 5th, the Dutch celebrate Sinterklaas eve, a cherished holiday tradition where families exchange personalized, rhyming poems paired with surprise gifts. Festivities center around sharing spiced ginger biscuits called pepernoten and chocolate letters, celebrating the legendary arrival of the gift-giver from Spain."
+    },
+    "news": {
+      "title": "Netherlands and European Commission Commit to Stronger Water Laws",
+      "content": "The Netherlands and the European Commission have signed a joint statement establishing new priorities to boost national water resilience and improve water quality. The collaborative initiative focuses on restoring natural water cycles, reducing chemical pollution like PFAS, and expanding nature-based flood protection programs.",
+      "url": "https://www.government.nl/latest/news/2026/12/04/nederland-en-europa-zetten-schouders-onder-verbetering-van-waterkwaliteit"
+    },
+    "id": "1796456734921-netherlands",
+    "date": "2026-12-05T07:45:34.921Z"
+  },
+  {
     "country": "Indonesia",
     "fact": {
       "title": "The Transcontinental Divide of Wallace's Line",
