@@ -1,5 +1,23 @@
 [
   {
+    "country": "Morocco",
+    "fact": {
+      "title": "The Blue City of Chefchaouen and Its Andalusian Roots",
+      "content": "Nestled in the Rif Mountains, Chefchaouen is famously painted striking shades of blue, a tradition introduced in the 15th century by Jewish refugees fleeing the Spanish Inquisition. While various theories explain the ongoing tradition—ranging from keeping mosquitoes away to symbolizing the sky and heaven—the monochromatic azure aesthetic has turned this secluded fortress town into one of the world's most visually distinct geographical gems."
+    },
+    "culture": {
+      "title": "The Art of the Moroccan Hammam",
+      "content": "The public bathhouse, or hammam, is a foundational weekly social and cleansing ritual deeply embedded in Moroccan daily life. Utilizing black olive-oil soap (savon beldi) and a rough exfoliating mitt (kessa), participants engage in an intensive purification process that mirrors ancient Roman and Ottoman bathing traditions while serving as a vital communal gathering space."
+    },
+    "news": {
+      "title": "Dakhla Hosts Africa's First World Tourism Film Awards",
+      "content": "For the first time on the African continent, the World Tourism Film Awards held its prestigious 38th edition where the Sahara meets the ocean in Dakhla, celebrating 32 outstanding promotional films from 19 countries. The landmark event highlighted Morocco's rising prominence as a premier global hub for international cultural exchanges and sustainable tourism initiatives.",
+      "url": "https://traveltomorrow.com/world-tourism-film-awards-2026-hosted-for-the-first-time-in-africa/"
+    },
+    "id": "1796543134492-morocco",
+    "date": "2026-12-06T07:45:34.492Z"
+  },
+  {
     "country": "Netherlands",
     "fact": {
       "title": "The Underground Clockwork of the Dutch Waterways",
