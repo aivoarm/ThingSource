@@ -1,5 +1,74 @@
 [
   {
+    "title": "Unlocking the Fountain of Youth for Blood Cells",
+    "summary": "Scientists have discovered how to multiply vital blood stem cells in the lab while keeping their transformative powers intact, opening new doors for life-saving transplants.",
+    "sections": [
+      {
+        "heading": "The Master Keys of Our Blood",
+        "content": "Blood-forming stem cells are the ultimate chameleons of our circulatory system, holding the unique ability to turn into red blood cells, white blood cells, or platelets. However, getting these master cells to multiply outside the human body has long baffled scientists because they usually forget who they are and lose their special powers when forced to divide."
+      },
+      {
+        "heading": "Rewiring Cellular Metabolism",
+        "content": "Researchers at Kumamoto University cracked this stubborn biological code by targeting a specific metabolic enzyme inside the cells. By fine-tuning how these cells process energy, the team successfully grew functional mouse blood stem cells to 500 times their original number in just one month."
+      }
+    ],
+    "funFacts": [
+      "Blood stem cells are traditionally so fragile in lab dishes that they rapidly lose their healing properties when scientists try to grow them.",
+      "This breakthrough could eventually eliminate the desperate search for matching bone marrow donors by making existing donations go much further.",
+      "The successful technique relies on tweaking the cell's internal power plants rather than using complex genetic engineering."
+    ],
+    "originalTitle": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+    "originalUrl": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html",
+    "id": "1796542249565-21iwz",
+    "date": "2026-12-06T07:30:49.565Z"
+  },
+  {
+    "title": "Deep Inside the Brain, Scientists Find the Evolutionary Blueprint for Neural Growth",
+    "summary": "By looking into an ancient region of the mammalian brain, researchers have uncovered a diverse nursery of neural stem cells that challenges how we think brains evolved. This discovery sheds light on how complex neural architectures were built over millions of years.",
+    "sections": [
+      {
+        "heading": "The Tale of Two Brain Regions",
+        "content": "While the outer layer of the mammalian brain—the neocortex—underwent massive expansion and rewiring over evolutionary time, older internal structures like the hippocampus remained remarkably well-preserved. Scientists have long studied specialized stem cells called basal radial glia that drive this expansive neocortical growth, but their presence in other parts of the brain has remained a mystery. By examining these evolutionarily ancient regions, researchers are finally mapping out where these vital cell types originated."
+      },
+      {
+        "heading": "Unlocking Cellular Diversity",
+        "content": "Think of the brain as a sprawling metropolis where newer neighborhoods get flashy high-rises while historic districts keep their original architecture. Researchers discovered that even within these conserved, historic brain regions, a surprising variety of stem cell types are hard at work. This reveals that the evolutionary toolkit for building complex brains is much older and more versatile than previously appreciated."
+      }
+    ],
+    "funFacts": [
+      "Basal radial glia are abundant in primates but surprisingly rare in the neocortex of mice, making them a key focus for understanding human brain evolution.",
+      "The hippocampus, where many of these diverse stem cells reside, is deeply involved in memory formation and spatial navigation.",
+      "Studying ancient brain structures helps scientists piece together the step-by-step blueprint of how mammalian brains grew in complexity."
+    ],
+    "originalTitle": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+    "originalUrl": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html",
+    "id": "1796542251415-1jumg",
+    "date": "2026-12-06T07:30:51.415Z"
+  },
+  {
+    "title": "The Overachieving Material That Turns Pollution into Fuel on Demand",
+    "summary": "Scientists have engineered a remarkable ceramic material that can effortlessly switch between capturing harmful carbon dioxide and producing clean hydrogen fuel. This dual-purpose breakthrough could revolutionize how industrial plants handle emissions and generate green energy.",
+    "sections": [
+      {
+        "heading": "The Chemistry Chameleon",
+        "content": "Think of a catalyst as a microscopic matchmaker that helps chemical reactions happen much faster without getting used up itself. Researchers at KAIST created a ceramic catalyst that acts like a skilled multitasker holding down two distinct jobs depending on what the factory needs. Instead of requiring separate, expensive systems for different tasks, this single material adapts on the fly to its chemical environment."
+      },
+      {
+        "heading": "Turning a Climate Threat into Clean Energy",
+        "content": "When factories need to curb their carbon footprint, this versatile catalyst steps in to transform greenhouse gases into valuable chemical raw materials instead of letting them escape into the sky. Alternatively, when green energy is in high demand, the exact same material can pivot to splitting water molecules to harvest clean-burning hydrogen fuel. This flexibility bridges the gap between reducing industrial pollution and powering the future of sustainable energy."
+      }
+    ],
+    "funFacts": [
+      "Catalysts are the unsung heroes of modern manufacturing, speeding up reactions that create everything from medicines to fertilizers.",
+      "Hydrogen is widely considered the holy grail of clean energy because burning it produces only water vapor instead of greenhouse gases.",
+      "By handling two major green tech processes with one material, this breakthrough could significantly lower the cost of building future eco-friendly factories."
+    ],
+    "originalTitle": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+    "originalUrl": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html",
+    "id": "1796542253206-uzh5w",
+    "date": "2026-12-06T07:30:53.206Z"
+  },
+  {
     "title": "When AI Stumbles Upon a Breakthrough and Keeps Right on Walking",
     "summary": "An AI system recently generated a mathematics paper that accidentally solved a notoriously difficult computer science problem, revealing just how unpredictable artificial intelligence has become.",
     "sections": [
