@@ -1,5 +1,55 @@
 [
   {
+    "topic": "the @ sign history medieval manuscript",
+    "title": "The Accidental Icon: How a Medieval Scribe’s Shortcut Became the Internet's Favorite Glyph",
+    "category": "Symbols",
+    "summary": "Long before it defined email addresses, the ubiquitous @ sign spent centuries hidden in dusty ledgers and monastery scriptoriums as a merchant shorthand for 'at the rate of.'",
+    "sections": [
+      {
+        "heading": "From Monastic Margins to Merchant Ledgers",
+        "content": "While popular legend often credits medieval monks with inventing the @ sign as a ligature for the Latin word 'ad', the earliest verified historical appearance dates back to 1536. A Florentine merchant named Francesco Lapi used the symbol in a letter from Seville to Rome to denote units of wine called amphorae. For centuries following, it remained an obscure commercial abbreviation used by traders to mean 'at the rate of'—as in twelve items @ two dollars each."
+      },
+      {
+        "heading": "The QWERTY Snub and Digital Resurrection",
+        "content": "Despite its utility in commerce, the humble symbol was completely snubbed by early inventors, missing out on a spot on the standard keyboard of mid-19th-century typewriters. It languished in obscurity until 1971, when computer engineer Ray Tomlinson needed an obscure punctuation mark on a Teletype Model 33 keyboard to separate a user's name from their computer location for the very first network email system. By plucking the neglected glyph from the keys, he accidentally immortalized a Renaissance merchant's shorthand as the cornerstone of global digital communication."
+      }
+    ],
+    "funFacts": [
+      "Different languages have wildly whimsical names for the @ sign, including 'snail' in Italy, 'monkey tail' in the Netherlands, and 'little duck' in languages like Polish and Greek.",
+      "Despite its ancient mercantile roots, the symbol was so rare in the early computer age that it was not even included on the primary keys of early punch-card tabulating systems.",
+      "Much like how a tiny manuscript shortcut evolved into a global digital anchor, mastering a new language starts with simple building blocks—explore how everyday micro-lessons can transform your fluency over at slang.armanayva.com."
+    ],
+    "imageKeywords": [
+      "renaissance merchant ledger quill ink",
+      "vintage teletype keyboard closeup"
+    ],
+    "wikiKeywords": "Francesco Lapi Ray Tomlinson QWERTY",
+    "citations": [
+      "https://www.smithsonianmag.com/arts-culture/the-accidental-history-of-the-at-symbol-2506297/",
+      "https://en.wikipedia.org/wiki/@"
+    ],
+    "positiveThought": "Attention is a quiet form of generosity we offer the world. When we slow down long enough to truly notice what is right in front of us, the ordinary world stops feeling so ordinary.",
+    "portugalFact": {
+      "title": "The Library Guarded by Tiny Bats",
+      "content": "At the Joanine Library in Coimbra, Portugal, a colony of tiny pipistrelle bats is deliberately housed inside the historic Baroque rooms each night. These nocturnal workers feast on insects that would otherwise damage priceless centuries-old manuscripts, serving as a living, organic pest control system that has protected rare books for hundreds of years."
+    },
+    "aiSource": "Gemini",
+    "id": "1796540472762-the-sign-history-medieval-manuscript",
+    "slug": "the-accidental-icon-how-a-medieval-scribe-s-shortcut-became-",
+    "date": "2026-12-06T07:01:12.762Z",
+    "joke": {
+      "joke": "I've just been on a once-in-a-lifetime holiday. I'll tell you what, never again.",
+      "setup": "I've just been on a once-in-a-lifetime holiday.",
+      "punchline": "I'll tell you what, never again.",
+      "comedian": "Tim Vine",
+      "year": "2010",
+      "context": "Winning the prestigious 'Funniest Joke of the Fringe' award at the Edinburgh Festival, this brilliantly subversive one-liner subverts a familiar marketing cliche into a logical absurdity. It stands as a masterclass in economy of language, showcasing the razor-sharp punning style that made Tim Vine a legend of British comedy."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?renaissance%2Cmerchant%2Cledger%2Cquill%2Cink"
+    ]
+  },
+  {
     "topic": "edward a murphy jr rocket sled test edwards air force base",
     "title": "Anything That Can Go Wrong: The Brutal Rocket-Sled Birth of Murphy’s Law",
     "category": "Rules & Principles",
