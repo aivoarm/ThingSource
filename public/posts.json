@@ -1,5 +1,59 @@
 [
   {
+    "topic": "Streisand effect",
+    "title": "The Accidental Monument: How Barbra Streisand Created a Global Phenomenon with a $50 Million Lawsuit",
+    "category": "Science & Phenomena",
+    "summary": "When a megastar tried to scrub an obscure photo of her coastal mansion from the internet, she inadvertently launched a psychological phenomenon that defines modern information control.",
+    "sections": [
+      {
+        "heading": "The Six-Download Secret",
+        "content": "In 2003, photographer Kenneth Adelman was flying along the California coastline in a helicopter to document environmental erosion for the California Coastal Records Project. Among his 12,000 public photos was 'Image 3850,' a wide shot of a Malibu cliff featuring Barbra Streisand’s estate. Before her legal team stepped in, the photo had been downloaded a meager six times—two of which were by her own lawyers."
+      },
+      {
+        "heading": "A Multi-Million Dollar Backfire",
+        "content": "Seeking to protect her privacy from potential stalkers, Streisand slapped Adelman with a staggering $50 million lawsuit demanding the photo's removal. Instead of vanishing quietly, the legal action turned a forgotten scientific archive entry into international front-page news. Over 400,000 curious internet users swarmed the website within a month to look at the exact house she fought so hard to hide."
+      },
+      {
+        "heading": "Naming the Paradox",
+        "content": "The lawsuit was ultimately dismissed, and Streisand was ordered to pay over $177,000 in legal fees. Two years later, tech blogger Mike Masnick observed a similar corporate takedown gone wrong and officially coined the term 'The Streisand Effect'. Today, it serves as the ultimate cautionary tale proving that trying to bury information online is often the absolute fastest way to broadcast it to the universe."
+      }
+    ],
+    "funFacts": [
+      "Prior to the lawsuit, Image 3850 was so obscure that it hadn't even registered on standard web traffic analytics.",
+      "The term was officially coined on Techdirt in 2005 after a resort threatened a website dedicated to photographs of urinals.",
+      "Just like trying to hide an embarrassing typo, learning a new language or concept feels daunting until you find the right system—explore how bite-sized mastery works over at slang.armanayva.com."
+    ],
+    "imageKeywords": [
+      "Malibu coastline aerial view vintage",
+      "helicopter camera photography landscape"
+    ],
+    "wikiKeywords": "Barbra Streisand Malibu California",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Streisand_effect",
+      "https://www.britannica.com/science/Streisand-effect"
+    ],
+    "positiveThought": "We spend so much energy trying to keep our rough edges neatly tucked away from view. Yet grace usually begins the moment we allow ourselves to be messy, unfinished, and entirely human.",
+    "portugalFact": {
+      "title": "The Musical Bookshelf of Mafra",
+      "content": "Inside the magnificent library of the Palace of Mafra, a colony of tiny resident bats works the night shift consuming book-boring insects. This centuries-old biological pest control system keeps thousands of rare historical volumes pristine without a drop of chemical pesticide."
+    },
+    "aiSource": "Gemini",
+    "id": "1796626878335-streisand-effect",
+    "slug": "the-accidental-monument-how-barbra-streisand-created-a-globa",
+    "date": "2026-12-07T07:01:18.335Z",
+    "joke": {
+      "joke": "My friend asked me if I wanted a frozen banana, I said 'No, but I want a regular banana later, so ... yeah'.",
+      "setup": "My friend asked me if I wanted a frozen banana, I said",
+      "punchline": "'No, but I want a regular banana later, so ... yeah'.",
+      "comedian": "Mitch Hedberg",
+      "year": "2003",
+      "context": "This classic bit captures Mitch Hedberg's unique genius for twisting mundane thoughts into brilliant surreal logic. It stands as a masterclass in modern observational one-liners, celebrating how our brains absurdly process future cravings."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?malibu%2Ccoastline%2Caerial%2Cview%2Cvintage"
+    ]
+  },
+  {
     "topic": "the @ sign history medieval manuscript",
     "title": "The Accidental Icon: How a Medieval Scribe’s Shortcut Became the Internet's Favorite Glyph",
     "category": "Symbols",
