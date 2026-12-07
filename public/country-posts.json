@@ -1,5 +1,23 @@
 [
   {
+    "country": "Peru",
+    "fact": {
+      "title": "The Whispering Dunes of Cerro Blanco",
+      "content": "Located in the Nazca Valley, Cerro Blanco is widely recognized as one of the highest sand dunes in the world, towering roughly 2,000 meters from base to peak. This colossal desert mountain attracts extreme sandboarders from around the globe who scale its steep ridges for a multi-kilometer descent. Remarkably, despite being situated in one of the driest deserts on Earth, ancient archaeological traces reveal that pre-Inca cultures utilized its slopes for rituals and pathways."
+    },
+    "culture": {
+      "title": "La Yunza: The Andean Carnival Tree-Cutting Dance",
+      "content": "Celebrated during the festive carnival season across various regions of Peru, La Yunza (known as humisha in the Amazon) is a vibrant community tradition centered around a artificially planted, heavily decorated fruit tree. Couples take turns striking the tree with an axe while dancing in a circle to upbeat folk music until the trunk finally topples over. The lucky person who delivers the final blow is tasked with organizing the celebration and erecting the tree for the community the following year."
+    },
+    "news": {
+      "title": "Peru Takes Over the Rotating Presidency of the Pacific Alliance",
+      "content": "Peru has officially assumed the rotating presidency of the Pacific Alliance trade bloc for 2027 from Mexico, marking a major milestone in regional diplomacy. Foreign Minister Carlos Espá announced that Peru's core focus will center on renewing commitments to free movement for goods, services, and capital, strengthening private sector collaboration, and deepening strategic ties across the Americas and the Asia-Pacific region.",
+      "url": "https://www.sharjah24.ae/en/Articles/2026/12/06/Peru-takes-over-the-Pacific-Alliance-presidency-from-Mexico"
+    },
+    "id": "1796629535395-peru",
+    "date": "2026-12-07T07:45:35.395Z"
+  },
+  {
     "country": "Morocco",
     "fact": {
       "title": "The Blue City of Chefchaouen and Its Andalusian Roots",
