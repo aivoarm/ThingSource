@@ -1,5 +1,74 @@
 [
   {
+    "title": "Watching Water Split: Scientists Finally See Inside Green Energy's Favorite Metal",
+    "summary": "Researchers have peered in real time at the microscopic changes on nickel electrodes during water splitting, solving a long-standing mystery about how to make clean hydrogen fuel more efficiently.",
+    "sections": [
+      {
+        "heading": "The Quest for Clean Hydrogen",
+        "content": "To build a sustainable energy future, scientists want to split water molecules into hydrogen and oxygen using electricity. Nickel is a fantastic, earth-abundant material for this job, but until now, researchers could not see the exact chemical transformations happening on its surface while the reaction was running."
+      },
+      {
+        "heading": "Catching the Catalyst in the Act",
+        "content": "By observing these electrodes in real time, scientists from the Fritz Haber Institute identified the specific active layers that form during the activation phase. This breakthrough reveals the true working face of the catalyst, providing a blueprint for designing cheaper and vastly superior green energy technologies."
+      }
+    ],
+    "funFacts": [
+      "Water splitting provides a clean way to store renewable energy in the form of hydrogen fuel.",
+      "Nickel offers a much cheaper alternative to rare and expensive precious metals like platinum and iridium.",
+      "Watching these chemical reactions in real time is like getting a front-row seat to a microscopic molecular makeover."
+    ],
+    "originalTitle": "How nickel water‑splitting electrodes work: Active layers seen in real time",
+    "originalUrl": "https://phys.org/news/2026-12-nickel-watersplitting-electrodes-layers-real.html",
+    "id": "1796628650785-gxgxp",
+    "date": "2026-12-07T07:30:50.786Z"
+  },
+  {
+    "title": "A Rare First Glimpse: How NASA Captured Mercury Like Never Before",
+    "summary": "NASA's MESSENGER spacecraft captured history by beaming back the very first complete, high-resolution portrait of Mercury, transforming our shadowy neighbor into a world we can finally see. This milestone mission opened the door to understanding the most extreme and least explored rocky planet in our solar system.",
+    "sections": [
+      {
+        "heading": "Stepping Out of the Shadows",
+        "content": "For decades, Mercury remained a frustratingly blurry enigma hiding close to the blinding glare of the Sun. When the MESSENGER spacecraft finally settled into orbit, it snapped hundreds of specialized images that allowed scientists to stitch together the planet's very first global map. This monumental achievement turned an elusive cosmic dot into a fully revealed landscape of ancient craters and mysterious volcanic plains."
+      },
+      {
+        "heading": "Unlocking the Secrets of the Inner Solar System",
+        "content": "Mercury acts as a cosmic time capsule, holding crucial clues about how rocky planets like Earth first formed and evolved. By studying its heavily battered surface and unexpected magnetic quirks, researchers gained unprecedented insights into the violent early days of our solar system. These pioneering observations ultimately proved that even our smallest planetary neighbors hold massive secrets about our cosmic origins."
+      }
+    ],
+    "funFacts": [
+      "MESSENGER stands for MErcury Surface, Space ENvironment, GEochemistry, and Ranging.",
+      "Despite being the closest planet to the Sun, Mercury is not the hottest planet; that title belongs to Venus.",
+      "Mercury's surface experiences extreme temperature swings, dropping to freezing nights and soaring to days hot enough to melt lead."
+    ],
+    "originalTitle": "APOD: 2026 December 5 – MESSENGER’s First Day",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+    "id": "1796628652524-85ex3",
+    "date": "2026-12-07T07:30:52.524Z"
+  },
+  {
+    "title": "The Little Martian Camera That Still Holds a Major Legacy",
+    "summary": "More than 14 years after capturing its historic landing video, a humble underbelly camera on NASA's Curiosity rover remains a symbol of brilliant engineering on Mars. This oft-forgotten lens successfully delivered on its single mission, leaving behind an unforgettable cinematic view of the Red Planet.",
+    "sections": [
+      {
+        "heading": "A Movie of a Lifetime",
+        "content": "When NASA's Curiosity rover touched down in Gale Crater over a decade ago, a specialized lens called the Mars Descent Imager had one major job. Affixed to the rover's underbelly, it was tasked with filming the harrowing descent down to the Martian surface, creating humanity's first-ever movie of a landing on another world."
+      },
+      {
+        "heading": "An Unexpected Retirement",
+        "content": "Unlike the rover's mast-mounted cameras that continue to snap daily panoramas and geological close-ups, this descent-focused device completed its core mission right at the start. Yet, its historic footage remains a vital cornerstone of Martian exploration, capturing the exact moment humanity expanded its reach into the cosmos."
+      }
+    ],
+    "funFacts": [
+      "The Curiosity rover has been actively exploring Gale Crater on Mars for over 14 years.",
+      "Mars days are called 'sols,' and the mission recently passed sol 5090.",
+      "The camera, known as MARDI, gave scientists their first moving perspective of the Martian terrain from above."
+    ],
+    "originalTitle": "Sols 5091-5096: The Little Camera That Could",
+    "originalUrl": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+    "id": "1796628654240-mxdzg",
+    "date": "2026-12-07T07:30:54.240Z"
+  },
+  {
     "title": "Unlocking the Fountain of Youth for Blood Cells",
     "summary": "Scientists have discovered how to multiply vital blood stem cells in the lab while keeping their transformative powers intact, opening new doors for life-saving transplants.",
     "sections": [
