@@ -1,5 +1,55 @@
 [
   {
+    "topic": "tipping history custom",
+    "title": "When Tipping Was Considered an Un-American Subversion of Democracy",
+    "category": "Culture",
+    "summary": "Long before digital payment screens asked for 25% at checkout, tipping was fiercely condemned across the United States as a corrupt, aristocratic vice imported from Europe.",
+    "sections": [
+      {
+        "heading": "From Tudor Manors to London Coffee Houses",
+        "content": "The custom of tipping traces its roots to Tudor England, where wealthy houseguests gave 'vails'—supplemental cash payments—to a friend's servants to compensate them for extra labor. By the 17th century, patrons visiting bustling London coffee houses dropped coins into brass boxes marked 'To Insure Promptitude' to secure faster service, giving rise to the popular folk etymology of the word. Far from being a token of gratitude, early tipping was an upfront power play designed to buy preferential treatment and bypass the queue."
+      },
+      {
+        "heading": "The Great American Backlash",
+        "content": "When wealthy post-Civil War Americans traveled to Europe and brought the custom home to look sophisticated, they triggered a massive populist revolt. Newspapers denounced tips as 'the vilest of imported vices,' and anti-tipping societies argued that rewarding workers with extra cash fostered a degrading, servile class structure incompatible with a true republic. Six states—including Iowa, Tennessee, and South Carolina—even attempted to pass legislation making the practice entirely illegal before public resistance faded."
+      }
+    ],
+    "funFacts": [
+      "The popular belief that the word 'tip' is an acronym for 'To Insure Promptitude' is entirely a folk etymology created long after the term was already in circulation.",
+      "In 1916, social critic William Scott published 'The Itching Palm,' a ferocious anti-tipping manifesto declaring gratuities to be 'democracy's mortal foe'.",
+      "Just as mastery over old customs requires looking beneath the surface, exploring complex languages becomes effortless with slang.armanayva.com, where you can master the living nuances of everyday idioms and global expressions."
+    ],
+    "imageKeywords": [
+      "19th century american restaurant interior",
+      "victorian london coffee house painting"
+    ],
+    "wikiKeywords": "History of tipping",
+    "citations": [
+      "https://www.richmondfed.org/-/media/RichmondFedOrg/assets/images/publications/research/econ_focus/2024_q1-2/economic-history-standard.jpg",
+      "https://en.wikipedia.org/wiki/Gratuity"
+    ],
+    "positiveThought": "Growth rarely happens in a straight line; sometimes, spending an afternoon feeling completely lost is just the quiet clearing your mind needs to find a new direction.",
+    "portugalFact": {
+      "title": "The Literary Tramways of Lisbon",
+      "content": "Lisbon's iconic historic trams, particularly Tram 28, navigate steep medieval alleyways that have remained largely unchanged for centuries. These vintage yellow carriages serve as moving historical artifacts, rattling past Moorish architecture and narrow tight corners that modern buses could never dream of clearing."
+    },
+    "aiSource": "Gemini",
+    "id": "1796713278959-tipping-history-custom",
+    "slug": "when-tipping-was-considered-an-un-american-subversion-of-dem",
+    "date": "2026-12-08T07:01:18.959Z",
+    "joke": {
+      "joke": "I told my psychiatrist that everyone hates me. He said I was being ridiculous — everyone hasn't met me yet.",
+      "setup": "I told my psychiatrist that everyone hates me.",
+      "punchline": "He said I was being ridiculous — everyone hasn't met me yet.",
+      "comedian": "Rodney Dangerfield",
+      "year": "1980s",
+      "context": "This is widely regarded as one of the ultimate self-deprecating one-liners in comedy history, perfectly encapsulating Rodney Dangerfield's legendary 'no respect' persona. It brilliantly subverts the expected therapeutic reassurance of a psychiatrist into a devastating personal insult."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?19th%2Ccentury%2Camerican%2Crestaurant%2Cinterior"
+    ]
+  },
+  {
     "topic": "Streisand effect",
     "title": "The Accidental Monument: How Barbra Streisand Created a Global Phenomenon with a $50 Million Lawsuit",
     "category": "Science & Phenomena",
