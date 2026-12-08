@@ -1,5 +1,74 @@
 [
   {
+    "title": "NASA's New Space Telescope Opens Its Eyes to the Cosmos",
+    "summary": "NASA has unveiled the breathtaking first imagery from the Nancy Grace Roman Space Telescope, proving its unprecedented ability to rapidly map the universe in stunning detail. This milestone brings us one step closer to directly photographing distant alien worlds.",
+    "sections": [
+      {
+        "heading": "A Panoramic Vision for Astronomy",
+        "content": "Unlike older space telescopes that peer narrowly at tiny patches of sky, the Roman Space Telescope is designed to capture sweeping, ultra-sharp vistas of the cosmos. Think of it as upgrading from a high-powered microscope to a panoramic IMAX camera, allowing scientists to survey vast regions of space in a fraction of the usual time."
+      },
+      {
+        "heading": "Hunting for Worlds Beyond Our Solar System",
+        "content": "Beyond capturing gorgeous portraits of distant galaxies, these initial images successfully test advanced technologies built to block out the blinding glare of host stars. This breakthrough paves the way for astronomers to finally snap direct pictures of planets orbiting stars far outside our solar system, searching for signs of potential habitability."
+      }
+    ],
+    "funFacts": [
+      "The telescope is named after Nancy Grace Roman, NASA's first chief astronomer, who is often called the 'Mother of Hubble.'",
+      "Roman's field of view is roughly 100 times greater than that of the Hubble Space Telescope's infrared instrument.",
+      "The mission will help scientists unravel the mysteries of dark energy, the mysterious force accelerating the expansion of the universe."
+    ],
+    "originalTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+    "originalUrl": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "id": "1796715052359-24su2",
+    "date": "2026-12-08T07:30:52.359Z"
+  },
+  {
+    "title": "Could Your Nightly Melatonin Habit Be Harming Your Heart?",
+    "summary": "A large new study reveals a surprising link between long-term melatonin use and a significantly higher risk of heart failure in adults with chronic insomnia. While the findings demand a closer look at sleep safety, experts emphasize that more research is needed to prove a direct cause.",
+    "sections": [
+      {
+        "heading": "The Surprising New Finding",
+        "content": "Millions of people worldwide reach for melatonin as a natural, harmless way to drift off to sleep. However, a preliminary study tracking adults with chronic insomnia found that long-term use of the supplement was associated with a roughly 90% higher risk of heart failure, hospitalization, and death."
+      },
+      {
+        "heading": "Correlation Versus Causation",
+        "content": "Before you throw away your sleep supplements, it is vital to understand that this research highlights a connection rather than a direct cause. It is possible that people taking melatonin long-term had underlying health conditions or severe sleep issues that were the true drivers of the heart risks."
+      }
+    ],
+    "funFacts": [
+      "Melatonin is a natural hormone produced by the brain to help regulate your body's internal clock and sleep-wake cycle.",
+      "It stands as one of the most widely used over-the-counter sleep aids globally, often perceived as completely risk-free.",
+      "Researchers stress that short-term use for jet lag or temporary sleeplessness remains safe, but long-term daily habits require careful medical review."
+    ],
+    "originalTitle": "Popular sleep supplement linked to a 90% higher risk of heart failure",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261203012508.htm",
+    "id": "1796715053694-0j64p",
+    "date": "2026-12-08T07:30:53.694Z"
+  },
+  {
+    "title": "A New Eye on the Cosmos: NASA Reveals Stunning First Images from the Roman Space Telescope",
+    "summary": "NASA has unveiled the breathtaking inaugural images from the Nancy Grace Roman Space Telescope, capturing a billion-pixel view of the Carina Nebula that redefines our window into the universe. This powerful new observatory promises to map vast cosmic landscapes with unprecedented detail, shedding light on the deepest mysteries of space.",
+    "sections": [
+      {
+        "heading": "Seeing the Bigger Picture",
+        "content": "Traditional telescopes often force astronomers to choose between a wide view of the sky and sharp, magnified details. The Roman Space Telescope shatters this compromise by delivering panoramic, high-resolution snapshots that capture massive celestial regions all at once. Imagine being able to see an entire sprawling forest in crystal-clear focus, rather than having to inspect just one leaf at a time."
+      },
+      {
+        "heading": "Peering Into Stellar Nurseries",
+        "content": "The newly released image of the Carina Nebula offers a dazzling look inside a chaotic, vibrant stellar nursery where new stars are born. By capturing these complex cosmic regions with billion-pixel clarity, scientists can better understand the lifecycle of stars and the dynamic forces shaping our galaxy. This mission marks a monumental leap forward in our quest to map and comprehend the vast architecture of the universe."
+      }
+    ],
+    "funFacts": [
+      "The Roman Space Telescope's camera boasts a staggering one billion pixels, capturing massive fields of view in a single shot.",
+      "The Carina Nebula, featured in the telescope's debut reveal, sits roughly 7,500 light-years away from Earth.",
+      "The telescope is named in honor of Nancy Grace Roman, NASA's first chief astronomer and a pioneering force behind the Hubble Space Telescope."
+    ],
+    "originalTitle": "NASA&#8217;s Roman Space Telescope First Images Revealed",
+    "originalUrl": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+    "id": "1796715055400-7fpay",
+    "date": "2026-12-08T07:30:55.400Z"
+  },
+  {
     "title": "Watching Water Split: Scientists Finally See Inside Green Energy's Favorite Metal",
     "summary": "Researchers have peered in real time at the microscopic changes on nickel electrodes during water splitting, solving a long-standing mystery about how to make clean hydrogen fuel more efficiently.",
     "sections": [
