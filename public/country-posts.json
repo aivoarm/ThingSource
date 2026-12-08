@@ -1,5 +1,23 @@
 [
   {
+    "country": "Brazil",
+    "fact": {
+      "title": "The Hidden Subterranean River of the Amazon",
+      "content": "Deep beneath the Amazon River basin flows the Hamza River, a massive underground water current discovered by scientists using data from abandoned oil wells. Flowing thousands of meters below the surface, this subterranean river matches the Amazon in length though it is vastly wider, representing one of the planet's most unique geological phenomena."
+    },
+    "culture": {
+      "title": "Festa de Iemanjá: Queen of the Sea",
+      "content": "Every February 2nd, millions of Brazilians don white garments and head to the beaches—most famously in Salvador, Bahia—to honor Iemanjá, the Afro-Brazilian deity and Queen of the Ocean. Worshippers launch small wooden boats laden with flowers, perfume, mirrors, and handwritten letters into the waves as offerings for safe passage, prosperity, and blessings."
+    },
+    "news": {
+      "title": "Brazil Marks Historic Lows in Amazon Deforestation Rates",
+      "content": "Satellite monitoring data from Brazil's National Institute for Space Research (INPE) revealed that deforestation alerts in the Brazilian Amazon dropped to their lowest level in 13 years. Environmental officials attribute the significant downward trend to intensified enforcement, rigorous monitoring systems, and expanded protections for Indigenous lands.",
+      "url": "https://www.theguardian.com/environment/2026/aug/14/what-went-right-this-week-promising-news-from-the-amazon"
+    },
+    "id": "1796715935296-brazil",
+    "date": "2026-12-08T07:45:35.296Z"
+  },
+  {
     "country": "Peru",
     "fact": {
       "title": "The Whispering Dunes of Cerro Blanco",
