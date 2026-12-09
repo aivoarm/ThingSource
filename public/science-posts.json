@@ -1,5 +1,74 @@
 [
   {
+    "title": "Could a Swarm of Microscopic Devices Replace Traditional Pacemakers?",
+    "summary": "Researchers have successfully tested an injectable swarm of tiny particles that regulate heartbeats in rats, offering a potentially revolutionary, surgery-free alternative to traditional cardiac pacemakers.",
+    "sections": [
+      {
+        "heading": "The Trouble with Traditional Pacemakers",
+        "content": "While modern pacemakers save countless lives, implanting them requires invasive surgery and wires threaded directly into the heart muscle. This traditional hardware unfortunately carries ongoing risks, including dangerous blood clots and stubborn bacterial infections."
+      },
+      {
+        "heading": "A Needle-Based Revolution",
+        "content": "To eliminate these surgical risks, scientists have developed a fluid containing thousands of microscopic particles that can be simply injected into the heart. This coordinated swarm acts together to gently guide and regulate the heart's natural rhythm without the need for bulky hardware."
+      }
+    ],
+    "funFacts": [
+      "Traditional pacemakers require minor surgery and battery replacements every few years.",
+      "The new injectable approach uses a fluid swarm that works collaboratively inside the cardiac tissue.",
+      "Initial tests in rats show promising results for future heart disease treatments in humans."
+    ],
+    "originalTitle": "Swarm of injectable pacemakers could regulate heartbeats with fewer risks",
+    "originalUrl": "https://www.newscientist.com/article/2603152-swarm-of-injectable-pacemakers-could-regulate-heartbeats-with-fewer-risks/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796801452702-s7qyi",
+    "date": "2026-12-09T07:30:52.702Z"
+  },
+  {
+    "title": "Saturn’s Ocean Moon Might Have Built-In Magnifying Glasses for Finding Alien Life",
+    "summary": "New research reveals that Saturn's icy moon Enceladus naturally concentrates organic molecules in its ejected ice grains, making the search for extraterrestrial life much easier than scientists previously thought.",
+    "sections": [
+      {
+        "heading": "A Hidden Ocean in Space",
+        "content": "Hidden beneath a thick shell of ice, Saturn's moon Enceladus harbors a global liquid ocean that regularly shoots plumes of water vapor and ice high into space. These geysers act like a free delivery service, offering scientists a way to sample an alien marine environment without having to drill through miles of ice."
+      },
+      {
+        "heading": "Nature's Own Concentration Trick",
+        "content": "When water droplets from these plumes freeze and shatter in the vacuum of space, they undergo a fragmentation process that naturally sorts and concentrates chemical compounds into specific ice grains. Think of it like a cosmic strainer that gathers faint molecular whispers and amplifies them into signals strong enough for our space probes to detect."
+      }
+    ],
+    "funFacts": [
+      "Enceladus shoots massive geysers of water and organic molecules straight out into the vacuum of space.",
+      "The freezing and shattering process acts like a microscopic sorting machine for chemical compounds.",
+      "Scientists no longer need to scoop up entire oceans; they just need to catch the right concentrated ice grain."
+    ],
+    "originalTitle": "Saturn’s icy moon may be making alien life easier to find",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261207182459.htm",
+    "id": "1796801454343-d68cn",
+    "date": "2026-12-09T07:30:54.343Z"
+  },
+  {
+    "title": "Could Putting the Brain Into Deep Freeze Stop Epilepsy Before It Starts?",
+    "summary": "Recent research in mice reveals that inducing a state of artificial hibernation can essentially reboot a damaged brain, halting the development of epilepsy before symptoms ever appear. This groundbreaking discovery points toward a future where traumatic brain injuries might be treated with a temporary pause button rather than lifelong medication.",
+    "sections": [
+      {
+        "heading": "The Brain's Danger Spiral",
+        "content": "When a person suffers a severe brain injury, the neural tissue doesn't just heal instantly; it often triggers a chaotic chain reaction. Over time, this cellular turmoil rewires the brain's circuitry in abnormal ways, eventually leading to chronic epilepsy years down the line."
+      },
+      {
+        "heading": "Hitting the Biological Reset Button",
+        "content": "To stop this destructive rewiring, scientists tested whether putting mice into an artificial hibernation-like state could protect them. By drastically slowing down all cellular activity, the temporary deep sleep essentially froze the brain's trauma response in its tracks, preventing the faulty connections from ever forming."
+      }
+    ],
+    "funFacts": [
+      "While humans don't naturally hibernate, medical professionals already use controlled cooling techniques during certain heart surgeries to protect delicate tissues.",
+      "The artificial hibernation state drastically lowers body temperature and metabolic rate, giving exhausted cells a much-needed window of deep rest.",
+      "This research offers the first real hope of preventing epilepsy entirely after a brain injury, rather than just managing the seizures after they begin."
+    ],
+    "originalTitle": "Artificial hibernation could &#8216;reboot&#8217; the brain to prevent epilepsy",
+    "originalUrl": "https://www.newscientist.com/article/2603288-artificial-hibernation-could-reboot-the-brain-to-prevent-epilepsy/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796801456209-f5lvx",
+    "date": "2026-12-09T07:30:56.209Z"
+  },
+  {
     "title": "NASA's New Space Telescope Opens Its Eyes to the Cosmos",
     "summary": "NASA has unveiled the breathtaking first imagery from the Nancy Grace Roman Space Telescope, proving its unprecedented ability to rapidly map the universe in stunning detail. This milestone brings us one step closer to directly photographing distant alien worlds.",
     "sections": [
