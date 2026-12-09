@@ -1,5 +1,23 @@
 [
   {
+    "country": "Costa Rica",
+    "fact": {
+      "title": "The Stone Spheres of the Diquís Delta",
+      "content": "Hidden throughout southern Costa Rica are hundreds of perfectly spherical, man-made stone balls ranging from a few inches to over six feet in diameter. Created by pre-Columbian cultures centuries ago, their exact purpose and method of creation remain a fascinating archaeological mystery."
+    },
+    "culture": {
+      "title": "The Meaning of 'Pura Vida'",
+      "content": "More than just a common greeting or farewell, 'Pura Vida' (Pure Life) is a deeply ingrained cultural philosophy in Costa Rica that emphasizes community, gratitude, and a relaxed, positive outlook on existence. It reflects the nation's peaceful spirit and deep connection to the natural world."
+    },
+    "news": {
+      "title": "Ecoacoustic Monitoring Reveals Thriving Biodiversity in Restored Forests",
+      "content": "A major scientific study utilizing advanced ecoacoustic monitoring has shown that Costa Rica's decades-long reforestation efforts are successfully rebuilding complex ecological communities. Researchers discovered that restored ecosystems are rapidly matching the rich soundscapes and biodiversity of mature, untouched rainforests.",
+      "url": "https://www.ecotours.com/biodiversity-is-returning-to-restored-rainforests-in-costa-rica/"
+    },
+    "id": "1796802336229-costa-rica",
+    "date": "2026-12-09T07:45:36.229Z"
+  },
+  {
     "country": "Brazil",
     "fact": {
       "title": "The Hidden Subterranean River of the Amazon",
