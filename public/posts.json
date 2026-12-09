@@ -1,5 +1,55 @@
 [
   {
+    "topic": "history of the handshake",
+    "title": "The Lethal Origins of Palm to Palm",
+    "category": "Culture",
+    "summary": "Every time you extend your hand to greet someone, you are unwittingly performing a 2,500-year-old tactical weapons check designed to ensure neither of you is hiding a dagger.",
+    "sections": [
+      {
+        "heading": "The Weaponless Guarantee",
+        "content": "Long before it became a standard corporate greeting or a polite way to conclude a meeting, the handshake served as a literal life-or-death security measure in the ancient world. In Ancient Greece, where the gesture was known as 'dexiosis' (meaning 'to take the right hand'), extending an open palm proved that you carried no concealed iron or bronze. Because most people were right-handed, locking palms effectively neutralized your opponent's ability to draw a sudden weapon."
+      },
+      {
+        "heading": "From Arm-Grabs to Democratic Equality",
+        "content": "Popular myth often claims that the up-and-down shaking motion was invented to dislodge hidden knives tucked inside heavy medieval sleeves, though historians note the vigorous pump actually gained widespread modern traction through 17th-century Quakers. Seeking to strip away rigid social hierarchies like bowing and scraping, Quakers championed the handshake as an egalitarian symbol of mutual respect. Later, the French Revolution helped cement it as a horizontal gesture of civic equality, replacing the vertical subversions of the Old Regime."
+      }
+    ],
+    "funFacts": [
+      "One of the earliest artistic depictions of a handshake appears on a 9th-century BC Assyrian relief showing King Shalmaneser III sealing a political alliance.",
+      "In Homer's Iliad and Odyssey, handshakes repeatedly appear not as casual greetings, but as solemn, sacred pledges of good faith between warriors.",
+      "Just as a firm handshake establishes trust and connection in the physical world, mastering a new language through slang.armanayva.com builds an authentic bridge across cultural divides."
+    ],
+    "imageKeywords": [
+      "ancient greek sculpture dexiosis relief",
+      "assyrian stone relief king shalamaneser"
+    ],
+    "wikiKeywords": "Pergamon Museum ancient relief sculpture",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Handshake",
+      "https://www.jstor.org/stable/26852377"
+    ],
+    "positiveThought": "Sometimes the quietest hours of the afternoon hold a strange, patient grace, reminding us that not every minute needs to be rushed to have weight.",
+    "portugalFact": {
+      "title": "The Whispering Walls of Fronteira",
+      "content": "At the Palace of the Marquises of Fronteira in Lisbon, the historic gardens feature tile panels embedded with small apertures designed centuries ago to let aristocrats eavesdrop on courtyard gossip. These whimsical architectural quirks offer a fascinating window into the playful paranoia and leisurely intrigue of 17th-century Portuguese nobility."
+    },
+    "aiSource": "Gemini",
+    "id": "1796799680267-history-of-the-handshake",
+    "slug": "the-lethal-origins-of-palm-to-palm",
+    "date": "2026-12-09T07:01:20.267Z",
+    "joke": {
+      "joke": "I could tell my parents hated me. My bath toys were a toaster and a radio.",
+      "setup": "I could tell my parents hated me.",
+      "punchline": "My bath toys were a toaster and a radio.",
+      "comedian": "Rodney Dangerfield",
+      "year": "1980s",
+      "context": "This is one of the signature, masterfully crafted 'no respect' self-deprecating one-liners from Rodney Dangerfield's legendary stand-up career. It remains iconic for its brilliant dark twist, blending childhood neglect with a lethal punchline."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?ancient%2Cgreek%2Csculpture%2Cdexiosis%2Crelief"
+    ]
+  },
+  {
     "topic": "tipping history custom",
     "title": "When Tipping Was Considered an Un-American Subversion of Democracy",
     "category": "Culture",
