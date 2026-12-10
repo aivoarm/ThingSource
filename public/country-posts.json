@@ -1,5 +1,23 @@
 [
   {
+    "country": "Ireland",
+    "fact": {
+      "title": "The Meteoric Rise of Ireland's Palm Trees",
+      "content": "Due to the warming influence of the Atlantic North Drift current, parts of Ireland's southwest coast experience a frost-free climate gentle enough to support flourishing palm trees. Species like the *Trachycarpus fortunei* (Windmill Palm) thrive naturally in counties like Kerry and Cork, giving certain coastal stretches a surprisingly tropical appearance."
+    },
+    "culture": {
+      "title": "The Ancient Tradition of Bodhrán Drumming",
+      "content": "The bodhrán is Ireland's quintessential traditional frame drum, historically used not just for musical accompaniment in spirited pub sessions, but originally as an agricultural tool for winnowing grain. Crafted with a goatskin head stretched over a wooden frame, players use a double-ended wooden stick called a tipper to create complex rhythmic syncopations."
+    },
+    "news": {
+      "title": "Ardmore Crowned Overall Winner of Ireland's Greenest Places 2026",
+      "content": "The coastal village of Ardmore in County Waterford has been crowned the overall winner of Ireland's Greenest Places 2026 for its remarkable community-led climate resilience and sustainability initiatives. Judges praised residents for working collectively on projects ranging from solar-powered community spaces to stream restoration and extensive pollinator protection.",
+      "url": "https://www.irishcentral.com"
+    },
+    "id": "1796888735901-ireland",
+    "date": "2026-12-10T07:45:35.901Z"
+  },
+  {
     "country": "Costa Rica",
     "fact": {
       "title": "The Stone Spheres of the Diquís Delta",
