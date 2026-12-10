@@ -1,5 +1,74 @@
 [
   {
+    "title": "Why Scientists Can't Build a Laser Out of the Universe's Ghostliest Particles",
+    "summary": "An ambitious quest to build a laser out of elusive neutrinos has hit a brick wall, revealing unexpected boundaries in the laws of quantum physics. MIT researchers found that violent atomic recoils and a bizarre quantum 'anti-memory' make the feat fundamentally impossible.",
+    "sections": [
+      {
+        "heading": "The Illusion of the Neutrino Laser",
+        "content": "Lasers work by corralling particles into a synchronized, amplified beam of pure light, a trick physicists hoped to replicate with neutrinos—subatomic particles so ghostly they can pass through light-years of lead without stopping. However, new research shows that trying to corral neutrinos is like trying to herd hyperactive cats during an earthquake."
+      },
+      {
+        "heading": "Violent Recoils and Quantum Amnesia",
+        "content": "When radioactive atoms attempt to release the particles needed to start the laser effect, the recoil is so violently disruptive that it ruins the delicate quantum synchronization required. Compounding this problem, neutrinos possess a strange property akin to an 'anti-memory,' actively working against the formation of a concentrated beam."
+      }
+    ],
+    "funFacts": [
+      "Neutrinos are often called 'ghost particles' because trillions of them pass through your body every second without you ever noticing.",
+      "The failed neutrino laser experiment highlights hidden speed limits and boundaries within quantum mechanics that scientists didn't know existed.",
+      "Despite being unable to form a laser, studying these limitations gives physicists deeper insight into the most fundamental rules governing our universe."
+    ],
+    "originalTitle": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+    "id": "1796887851837-4qa6o",
+    "date": "2026-12-10T07:30:51.837Z"
+  },
+  {
+    "title": "How a Single Earthquake Can Wake Up Faults Half a World Away",
+    "summary": "Scientists have finally cracked a geological mystery: how massive earthquakes can trigger distant tremors thousands of miles away long after the initial shockwaves have faded. New computer simulations reveal that passing seismic energy quietly alters underground fluid pressure, slowly setting the stage for delayed disasters.",
+    "sections": [
+      {
+        "heading": "The Mystery of Long-Distance Tremors",
+        "content": "For years, seismologists have been baffled by how a violent quake in one part of the world can seemingly awaken faults on the opposite side of the globe. While the initial shockwaves pass through the Earth quickly, they leave behind an invisible vulnerability that can spark unexpected earthquakes days or even weeks later. Until now, the exact mechanism behind this delayed domino effect remained a frustrating puzzle for researchers."
+      },
+      {
+        "heading": "Underground Plumbing and Pressure",
+        "content": "Advanced computer simulations now show that these passing seismic waves act like an invisible hand shaking an underground plumbing system, increasing fluid pressure deep within geological faults. This hidden fluid buildup subtly weakens the fault lines from the inside out, making them dangerously slippery and prone to snapping. Because this pressure takes time to accumulate and dissipate, faults can remain primed for failure long after the surface has stopped shaking."
+      }
+    ],
+    "funFacts": [
+      "Seismic waves can travel entirely through the Earth's core and mantle before triggering distant faults.",
+      "The process is akin to slowly inflating a balloon until it finally pops under the accumulated pressure.",
+      "Understanding these delayed triggers could eventually help scientists improve global earthquake forecasting."
+    ],
+    "originalTitle": "One earthquake can trigger another thousands of miles away. Now we may know why",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
+    "id": "1796887853662-vh8d2",
+    "date": "2026-12-10T07:30:53.662Z"
+  },
+  {
+    "title": "Peering into the Milky Way's Crowded Heart",
+    "summary": "NASA's upcoming space telescope is set to revolutionize our view of the Milky Way's bustling center by piercing through thick cosmic dust. This mission promises to uncover hidden stars and mysterious cosmic phenomena lurking at the core of our galaxy.",
+    "sections": [
+      {
+        "heading": "Unlocking the Milky Way's Core",
+        "content": "Deep in the center of our galaxy lies a chaotic, crowded region packed with millions of stars and a supermassive black hole. Until now, thick clouds of interstellar dust have acted like a cosmic fog, blocking visible light and hiding these galactic secrets from our view."
+      },
+      {
+        "heading": "A New Vision with the Roman Telescope",
+        "content": "The upcoming Nancy Grace Roman Space Telescope uses advanced infrared vision to see right through this obscuring dust, much like night-vision goggles pierce through the dark. By capturing sharper, wider images than ever before, it will map the Galactic Center in unprecedented detail."
+      }
+    ],
+    "funFacts": [
+      "The center of our galaxy is located about 26,000 light-years away from Earth in the direction of the constellation Sagittarius.",
+      "Infrared light has longer wavelengths than visible light, allowing it to slip past microscopic dust particles that usually scatter starlight.",
+      "NASA's Roman Space Telescope has a field of view that is 100 times greater than the Hubble Space Telescope's infrared instrument."
+    ],
+    "originalTitle": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+    "id": "1796887855402-hecuv",
+    "date": "2026-12-10T07:30:55.402Z"
+  },
+  {
     "title": "Could a Swarm of Microscopic Devices Replace Traditional Pacemakers?",
     "summary": "Researchers have successfully tested an injectable swarm of tiny particles that regulate heartbeats in rats, offering a potentially revolutionary, surgery-free alternative to traditional cardiac pacemakers.",
     "sections": [
