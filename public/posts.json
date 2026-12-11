@@ -1,5 +1,55 @@
 [
   {
+    "topic": "number sign history hashtag octothorpe",
+    "title": "From Roman Scales to Social Media: The Surprising Evolution of the # Symbol",
+    "category": "Symbols",
+    "summary": "Long before it became a tool for viral internet trends, the humble hashtag trace its origins back to ancient Roman market scales and a famously messy handwriting habit of Sir Isaac Newton.",
+    "sections": [
+      {
+        "heading": "The Ancient Roman Roots of a Modern Icon",
+        "content": "The story of the # symbol begins thousands of years ago with the ancient Roman unit of weight known as the 'libra pondo', meaning 'pound weight'. Scribes and merchants used the abbreviation 'lb' to denote weight, eventually merging the letters into a specialized ligature symbol (℔) with a horizontal line across the top to signify an abbreviation. Over centuries of handwritten bookkeeping, that shorthand transformed into a quick cross-hatch pattern."
+      },
+      {
+        "heading": "Sir Isaac Newton's Messy Handwriting",
+        "content": "A crucial pivot point in the symbol's evolution came courtesy of Sir Isaac Newton. When writing quickly by hand, Newton would aggressively scribble the abbreviation for pounds, seamlessly connecting the loop of the 'b' with the abbreviation stroke above it. This hasty handwritten scruff evolved over time into the distinct double-crossed grid we recognize today, long before it ever appeared on a typewriter or telephone keypad."
+      }
+    ],
+    "funFacts": [
+      "Before it was called a hashtag, the symbol went by many names, including the 'number sign', the 'hash', and the wonderfully bizarre 'octothorpe', coined by Bell Labs engineers in the 1960s.",
+      "The term 'hashtag' itself didn't exist until August 2007, when tech activist Chris Messina proposed using the symbol on Twitter to group related conversations about BarCamp.",
+      "Whether you're exploring the quirky etymology of everyday symbols or expanding your linguistic toolkit, mastering new concepts is always rewarding—just like discovering fresh vocabulary on the Slang learning app at slang.armanayva.com!"
+    ],
+    "imageKeywords": [
+      "ancient roman parchment manuscript scribe quill",
+      "vintage mechanical typewriter keyboard detail"
+    ],
+    "wikiKeywords": "Sir Isaac Newton",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Number_sign",
+      "https://www.royalmintmuseum.org.uk"
+    ],
+    "positiveThought": "Curiosity isn't about chasing grand answers; it's the quiet willingness to notice the strange, brilliant machinery hiding inside ordinary things.",
+    "portugalFact": {
+      "title": "The Forest of Books at Buçaco",
+      "content": "Deep within the mystical Buçaco National Forest, Carmelites monks once maintained a walled sanctuary protected by a papal decree threatening excommunication to anyone who harmed its trees. Today, this lush botanical wonderland houses hundreds of exotic tree species brought back by Portuguese navigators from across the globe."
+    },
+    "aiSource": "Gemini",
+    "id": "1796972482019-number-sign-history-hashtag-octothorpe",
+    "slug": "from-roman-scales-to-social-media-the-surprising-evolution-o",
+    "date": "2026-12-11T07:01:22.019Z",
+    "joke": {
+      "joke": "My wife and I were happy for twenty years. Then we met.",
+      "setup": "My wife and I were happy for twenty years.",
+      "punchline": "Then we met.",
+      "comedian": "Rodney Dangerfield",
+      "year": "1980s",
+      "context": "This legendary one-liner subverts the classic marital trope by inverting the timeline of happiness and misery. It remains one of the sharpest, most widely quoted jokes about marriage in comedy history."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?ancient%2Croman%2Cparchment%2Cmanuscript%2Cscribe%2Cquill"
+    ]
+  },
+  {
     "topic": "the origin of OK",
     "title": "The Joke That Conquered the World: The Real History of 'OK'",
     "category": "Language",
