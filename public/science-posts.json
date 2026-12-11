@@ -1,5 +1,74 @@
 [
   {
+    "title": "NASA's IMAP Mission Peels Back the Invisible Shield Protecting Our Solar System",
+    "summary": "While other space telescopes grab headlines, NASA's IMAP spacecraft has finally stepped into the spotlight to reveal groundbreaking new structures at the very edge of our solar system. These fresh observations give us an unprecedented look at the giant magnetic bubble that shelters Earth from the harsh reality of interstellar space.",
+    "sections": [
+      {
+        "heading": "Mapping Our Cosmic Bubble",
+        "content": "Imagine the Sun blowing a massive, invisible soap bubble that envelops all the planets, shielding them from the dangerous radiation swirling through the galaxy. This protective envelope is called the heliosphere, and scientists have long struggled to map its dynamic outer edges. Now, NASA's Interstellar Mapping and Acceleration Probe (IMAP) is capturing detailed images that expose entirely new structures within this cosmic boundary."
+      },
+      {
+        "heading": "Stepping Out of the Shadow",
+        "content": "Recent stellar maps from telescopes like Euclid and Gaia have dominated astronomy news, temporarily pushing other vital missions into the background. However, IMAP's latest data release demands our attention by offering a clearer picture of how our solar system interacts with the wider Milky Way. By tracking neutral particles that bounce off the edge of our cosmic home, researchers can finally see features that were previously hidden in the dark."
+      }
+    ],
+    "funFacts": [
+      "The heliosphere acts like a protective shield, deflecting the vast majority of cosmic rays that would otherwise bombard Earth.",
+      "IMAP uses neutral atoms to map the edges of our solar system because light cannot easily penetrate these distant, chaotic boundaries.",
+      "Understanding the heliosphere is crucial for future human space exploration, as it defines the boundary of Earth's cosmic weather zone."
+    ],
+    "originalTitle": "NASA&#039;s IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+    "originalUrl": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+    "id": "1796974255549-y237w",
+    "date": "2026-12-11T07:30:55.549Z"
+  },
+  {
+    "title": "Have We Finally Caught a Glimpse of the Universe's Most Elusive Ghost?",
+    "summary": "Scientists operating an ultra-sensitive underground detector may have finally captured the first direct evidence of dark matter, bringing us closer to solving the cosmos's greatest invisible mystery.",
+    "sections": [
+      {
+        "heading": "The Ultimate Invisible Act",
+        "content": "Make up about 85% of all the matter in the universe, dark matter acts as an invisible cosmic scaffolding that holds galaxies together. Yet, because it completely refuses to interact with light, it has remained frustratingly hidden from our most powerful telescopes."
+      },
+      {
+        "heading": "Hunting Phantoms Deep Underground",
+        "content": "Deep beneath the Black Hills of South Dakota, the LUX-ZEPLIN detector shields itself from stray radiation to listen for the ultra-rare whisper of a dark matter particle colliding with normal matter. Researchers are now analyzing tantalizing signals that just might be the breakthrough physics has been waiting for."
+      }
+    ],
+    "funFacts": [
+      "Everything we can see, touch, and make up stars or planets accounts for only 15% of the universe's total matter.",
+      "The LUX-ZEPLIN detector uses a massive vat of ultra-pure liquid xenon to catch the faint flash of a particle collision.",
+      "Confirming the identity of dark matter would instantly rewrite our understanding of physics and cosmology."
+    ],
+    "originalTitle": "Dark matter may have finally been detected this year",
+    "originalUrl": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796974257223-e7czo",
+    "date": "2026-12-11T07:30:57.223Z"
+  },
+  {
+    "title": "Why This Weekend’s Geminid Meteor Shower Is the Ultimate Stargazing Event",
+    "summary": "The spectacular Geminid meteor shower is reaching its peak intensity this weekend, offering a dazzling cosmic light show made even better by favorable moon phases. Stargazers can expect to see dozens of shooting stars streaking across the night sky under ideal viewing conditions.",
+    "sections": [
+      {
+        "heading": "The Perfect Cosmic Alignment",
+        "content": "This year's peak comes with a major bonus: a conveniently waxing crescent moon that sets early in the evening. This leaves the night sky remarkably dark, dramatically reducing light pollution and making even the faintest shooting stars visible to the naked eye."
+      },
+      {
+        "heading": "What Makes the Geminids Unique",
+        "content": "Unlike most meteor showers that originate from icy comets, the Geminids are actually debris left behind by an asteroid named Phaethon. As Earth plows through this cosmic trail of rocky dust, the particles burn up brightly in our atmosphere to create a particularly vibrant and reliable display."
+      }
+    ],
+    "funFacts": [
+      "During its peak, the Geminid meteor shower can produce up to 120 shooting stars per hour.",
+      "Geminid meteors travel at a blistering speed of about 78,000 miles per hour.",
+      "The meteors appear to radiate from the constellation Gemini, which is how this brilliant celestial event gets its name."
+    ],
+    "originalTitle": "Spectacular Geminid meteor shower will peak in intensity this weekend",
+    "originalUrl": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1796974258707-i9hc9",
+    "date": "2026-12-11T07:30:58.707Z"
+  },
+  {
     "title": "Why Scientists Can't Build a Laser Out of the Universe's Ghostliest Particles",
     "summary": "An ambitious quest to build a laser out of elusive neutrinos has hit a brick wall, revealing unexpected boundaries in the laws of quantum physics. MIT researchers found that violent atomic recoils and a bizarre quantum 'anti-memory' make the feat fundamentally impossible.",
     "sections": [
