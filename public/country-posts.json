@@ -1,5 +1,23 @@
 [
   {
+    "country": "South Korea",
+    "fact": {
+      "title": "The Underground Fortress City of Namhansanseong",
+      "content": "Perched high in the mountains outside Seoul, Namhansanseong served as an emergency capital for the Joseon Dynasty during times of invasion. This vast UNESCO-listed mountain fortress features miles of defensive stone walls cleverly integrated into the natural ridge terrain, complete with hidden command posts and subterranean military tunnels designed to withstand prolonged sieges."
+    },
+    "culture": {
+      "title": "Jeju's Hallabong Citrus Tradition",
+      "content": "Named after the iconic peak of Jeju Island, Hallabong is a unique sweet citrus fruit characterized by its distinctive protruding stem bump, resembling the shape of Mount Halla. Cultivated in the island's volcanic soil and warm maritime climate, these oversized mandarins are deeply tied to Jeju's agricultural identity and are traditionally offered as a prized seasonal delicacy to honored guests."
+    },
+    "news": {
+      "title": "South Korea Unveils Seven Major Technology Projects to Drive Future Growth",
+      "content": "South Korea has launched an ambitious national technology initiative targeting next-generation sectors such as advanced biotechnology, space exploration, and quantum computing. The comprehensive strategy aims to secure the country's economic future and technological leadership by fostering homegrown innovations beyond traditional semiconductor and AI industries.",
+      "url": "https://www.reuters.com"
+    },
+    "id": "1796975137318-south-korea",
+    "date": "2026-12-11T07:45:37.318Z"
+  },
+  {
     "country": "Ireland",
     "fact": {
       "title": "The Meteoric Rise of Ireland's Palm Trees",
