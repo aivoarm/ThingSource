@@ -1,5 +1,74 @@
 [
   {
+    "title": "When Too Much of a Good Thing Backfires: Can Extreme Exercise Age You Faster?",
+    "summary": "New research suggests that pushing your body to extreme athletic limits—the human equivalent of 11 to 15 hours of vigorous weekly workouts—might actually accelerate the biological aging process across multiple organs.",
+    "sections": [
+      {
+        "heading": "The Fine Line Between Fit and Overdone",
+        "content": "We all know regular exercise is a cornerstone of longevity, keeping our hearts healthy and minds sharp. However, a recent study on mice engaging in intense, marathon-level routines reveals that pushing past the sweet spot of fitness may trigger hidden biological stress. This discovery flips the script on the 'more is better' mindset, reminding us that rest is just as vital as exertion."
+      },
+      {
+        "heading": "Inside the Overworked Body",
+        "content": "When researchers monitored the mice enduring the human equivalent of massive weekly workloads, they noticed telltale molecular signs of premature aging in various organs. While the study leaves open the question of whether these effects are permanent, it highlights how intense physical stress can take a toll on our cellular machinery. Ultimately, moderation remains the unsung hero of a truly healthy lifestyle."
+      }
+    ],
+    "funFacts": [
+      "The mice in the study exercised vigorously for about 9 hours a week, which translates to roughly 11 to 15 hours for a human.",
+      "Exercise acts like a mild stressor that usually strengthens the body, but extreme doses may overwhelm our natural repair systems.",
+      "It remains a mystery whether this accelerated aging is a permanent shift or just a temporary state of cellular fatigue."
+    ],
+    "originalTitle": "Over-exercising may accelerate ageing across multiple organs",
+    "originalUrl": "https://www.newscientist.com/article/2604139-over-exercising-may-accelerate-ageing-across-multiple-organs/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1797060653516-cprdo",
+    "date": "2026-12-12T07:30:53.516Z"
+  },
+  {
+    "title": "Beyond the Colors: What NASA's New Telescope Reveals About a Changing Galaxy",
+    "summary": "While NASA's latest space telescope is capturing headlines with dazzling colorful nebulas, its less flashy images are quietly unlocking the hidden history of how galaxies evolve. This subtle view gives astronomers an unprecedented look at the quiet, steady forces shaping our cosmic neighborhood.",
+    "sections": [
+      {
+        "heading": "The Power of Subtlety in Space",
+        "content": "When NASA's Nancy Grace Roman Space Telescope turned on, it immediately delivered breathtaking, technicolor portraits of stellar nurseries like Orion and Carina. Yet, one of its most scientifically profound images lacks those vibrant hues entirely, instead focusing on the subtle architecture of distant star systems. By looking past the dazzling fireworks of bright gas clouds, this understated image lets scientists study the aging population of stars that form the true backbone of our galaxy."
+      },
+      {
+        "heading": "Reading the Cosmic History Book",
+        "content": "Think of colorful nebulas as the noisy toddler phase of the universe, full of bright lights and explosive energy, while these quieter images represent the steady, mature life of a galaxy. Analyzing this muted data allows researchers to track how stars age, move, and distribute heavy elements across space over billions of years. It acts as a comprehensive family album, helping us understand not just where stars are born, but how they gracefully grow old together."
+      }
+    ],
+    "funFacts": [
+      "The Nancy Grace Roman Space Telescope has a field of view 100 times greater than the Hubble Space Telescope's infrared instrument.",
+      "The telescope is named after NASA's first Chief of Astronomers, who is often called the 'Mother of Hubble.'",
+      "Despite lacking bright neon colors, the subtle infrared data reveals millions of hidden stars previously obscured by thick cosmic dust."
+    ],
+    "originalTitle": "Roman&#039;s detailed view of a changing galaxy",
+    "originalUrl": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+    "id": "1797060655532-gtzl8",
+    "date": "2026-12-12T07:30:55.532Z"
+  },
+  {
+    "title": "Eyes in the Sky: How Drones and AI Are Revolutionizing Life on the Farm",
+    "summary": "By combining aerial drone footage with advanced artificial intelligence, a new European research project is helping farmers effortlessly monitor massive herds and protect vulnerable animals. This innovative tech-driven approach transforms how caretakers manage vast pastures, ensuring every animal is safe and accounted for.",
+    "sections": [
+      {
+        "heading": "The Challenge of the Open Range",
+        "content": "For centuries, keeping tabs on a sprawling flock of sheep across rugged, hard-to-reach terrain has been a grueling daily challenge for farmers. Spotting a single injured or stray animal in a vast landscape is like finding a needle in a massive, moving haystack. Traditional methods simply cannot keep up with the physical demands of monitoring hundreds or thousands of grazing animals simultaneously."
+      },
+      {
+        "heading": "Smart Skies Meet Smart Farming",
+        "content": "As part of the EU research project SPADE, scientists are deploying drones to capture sweeping aerial overviews of roaming flocks. Powerful artificial intelligence models developed by Fraunhofer IDMT then analyze this video footage in real-time, instantly counting the animals and flagging any that appear injured or separated. This seamless partnership between robotics and machine learning gives farmers a reliable digital set of eyes in the sky."
+      }
+    ],
+    "funFacts": [
+      "Drones can access steep hills and dense thickets that are exhausting or dangerous for humans and herding dogs to reach on foot.",
+      "Advanced AI video analysis can track individual animal movements, helping farmers spot subtle signs of distress long before a human could notice them from a distance.",
+      "The SPADE research project demonstrates how high-tech aerospace tools are finding practical, down-to-earth applications in modern agriculture."
+    ],
+    "originalTitle": "How drones could help monitor livestock",
+    "originalUrl": "https://phys.org/news/2026-12-drones-livestock.html",
+    "id": "1797060657514-zyw4q",
+    "date": "2026-12-12T07:30:57.514Z"
+  },
+  {
     "title": "NASA's IMAP Mission Peels Back the Invisible Shield Protecting Our Solar System",
     "summary": "While other space telescopes grab headlines, NASA's IMAP spacecraft has finally stepped into the spotlight to reveal groundbreaking new structures at the very edge of our solar system. These fresh observations give us an unprecedented look at the giant magnetic bubble that shelters Earth from the harsh reality of interstellar space.",
     "sections": [
