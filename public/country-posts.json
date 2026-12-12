@@ -1,5 +1,23 @@
 [
   {
+    "country": "Argentina",
+    "fact": {
+      "title": "The Welsh Roots of Patagonia",
+      "content": "In 1865, a group of nearly 150 Welsh immigrants arrived aboard the ship Mimosa to establish a cultural enclave in the remote Chubut Valley of Patagonia. Known as Y Wladfa, these settlers successfully cultivated the arid land through an ingenious irrigation system and maintained their distinct language, architecture, and traditions, which thrive today in local towns like Gaiman."
+    },
+    "culture": {
+      "title": "The Art of the Asado",
+      "content": "More than just a meal, the Argentine asado is a cherished weekend ritual centered around the slow, communal grilling of various meats over embers of wood or charcoal. Traditionally overseen by an expert grillmaster known as the 'asador', the gathering emphasizes patience, conversation, and a deep appreciation for culinary fellowship."
+    },
+    "news": {
+      "title": "UN Tourism Honors Argentine Villages for Sustainable Development",
+      "content": "Buenos Aires recently hosted the prestigious UN Tourism Conference for Rural Development, where communities like Puerto Pirámides in Chubut and El Trapiche in San Luis were celebrated globally. These distinctions highlight Argentina's thriving commitment to preserving its rich natural landscapes and empowering local rural economies through sustainable tourism.",
+      "url": "https://travel2latam.com/public/000/531/322/000531322.jpg"
+    },
+    "id": "1797061536367-argentina",
+    "date": "2026-12-12T07:45:36.367Z"
+  },
+  {
     "country": "South Korea",
     "fact": {
       "title": "The Underground Fortress City of Namhansanseong",
