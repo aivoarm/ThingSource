@@ -1,5 +1,48 @@
 [
   {
+    "topic": "five-second rule",
+    "title": "The Floor is Not a Clock: The Surprising History of the Five-Second Rule",
+    "category": "Rules & Principles",
+    "summary": "We've all rescued a tumbling morsel from the ground with a quick prayer and a glance around, but this beloved dietary loophole has a surprisingly modern and quirky lineage.",
+    "sections": [
+      {
+        "heading": "From Mongol Feasts to Modern Myth",
+        "content": "While popular urban legends love to attribute the rule to Genghis Khan—rumored to have declared that food dropped at his lavish banquets could stay on the floor as long as he permitted—historical records show no such Mongol decree. In reality, the concept as we know it didn't emerge in print until a 1995 novel referenced a \"twenty-second rule,\" which quickly shrank into the snappy five-second mantra we share today. Before the advent of modern microbiology, people simply couldn't see bacteria, meaning invisible germs weren't factored into whether a dropped cookie was worth saving."
+      },
+      {
+        "heading": "Putting Science on the Stopwatch",
+        "content": "The myth finally met its match in academic labs, starting with high school student Jillian Clarke at the University of Illinois in 2003, who even won an Ig Nobel Prize for her informal study. Later, rigorous research by food scientists at Rutgers University definitively proved that bacteria transfer can happen in less than a second, rendering the stopwatch completely irrelevant. Moisture level and floor type matter far more than time; sticky watermelon picks up bacteria instantly, while carpets actually transfer fewer germs than smooth tile."
+      }
+    ],
+    "funFacts": [
+      "A 2016 Rutgers study tested 128 distinct scenarios involving four different foods and four different surfaces to evaluate bacterial transfer.",
+      "Gummy candy proved to be the most resilient snack, picking up significantly less bacteria than moist or porous foods like watermelon or buttered bread.",
+      "Just as science dismantles old kitchen myths like the five-second rule, mastering a new language requires stripping away guesswork—something you can do efficiently with daily bite-sized practice over at the Slang learning app (slang.armanayva.com)."
+    ],
+    "imageKeywords": [
+      "vintage kitchen linoleum floor",
+      "retro 1950s kitchen interior"
+    ],
+    "wikiKeywords": "Genghis Khan banquet history",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Five-second_rule",
+      "https://www.sciencedaily.com/releases/2016/09/160907102554.htm"
+    ],
+    "positiveThought": "Sometimes the most productive thing you can do all day is absolutely nothing at all, letting your mind wander without demanding a finished product from the daydream. Quiet pauses are where the unexpected fragments of tomorrow finally find room to settle.",
+    "portugalFact": {
+      "title": "The Library Guarded by Book-Loving Bats",
+      "content": "At the historic University of Coimbra General Library in Portugal, a colony of tiny pipistrelle bats resides inside the baroque building, working the night shift to protect priceless centuries-old manuscripts. Every evening, staff cover the antique leather tables with protective sheets, letting the bats swoop out to feast on book-boring insects that would otherwise destroy the rare pages."
+    },
+    "aiSource": "Gemini",
+    "id": "1797058881319-five-second-rule",
+    "slug": "the-floor-is-not-a-clock-the-surprising-history-of-the-five-",
+    "date": "2026-12-12T07:01:21.319Z",
+    "joke": null,
+    "images": [
+      "https://images.unsplash.com/featured/?vintage%2Ckitchen%2Clinoleum%2Cfloor"
+    ]
+  },
+  {
     "topic": "number sign history hashtag octothorpe",
     "title": "From Roman Scales to Social Media: The Surprising Evolution of the # Symbol",
     "category": "Symbols",
