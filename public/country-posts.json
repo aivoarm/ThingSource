@@ -1,5 +1,23 @@
 [
   {
+    "country": "Greece",
+    "fact": {
+      "title": "The Petrified Forest of Lesbos",
+      "content": "Tucked away on the western tip of Lesbos island lies a stunning 20-million-year-old petrified forest, created when a violent volcanic eruption buried a subtropical ecosystem in thick ash. Today, fossilized tree trunks complete with intact root systems and rings stand upright in vibrant mineral colors, offering a rare window into the prehistoric Mediterranean."
+    },
+    "culture": {
+      "title": "The Tradition of Tsoureki and Red Easter Eggs",
+      "content": "During Greek Orthodox Easter, households bake tsoureki, a fragrant, braided sweet brioche bread infused with aromatic spices like mahlab and mastic. The bread is traditionally adorned with bright red-dyed hard-boiled eggs pushed into the dough, symbolizing the blood of Christ and rebirth."
+    },
+    "news": {
+      "title": "Ice Age Artifacts Discovered in Germany Returned to Greece",
+      "content": "The German state of Saxony-Anhalt officially returned 29 boxes of rare Paleolithic finds to Greek officials at the embassy in Berlin. The artifacts, which include thousands of ancient stone tools and animal bones originally excavated from Greece's Seidi Cave in 1941, were successfully handed back in a gesture of cultural respect and historical restitution.",
+      "url": "https://www.ancient-origins.net/news-history-archaeology/seidi-cave-ice-age-finds-return-greece-002120"
+    },
+    "id": "1797147936298-greece",
+    "date": "2026-12-13T07:45:36.298Z"
+  },
+  {
     "country": "Argentina",
     "fact": {
       "title": "The Welsh Roots of Patagonia",
