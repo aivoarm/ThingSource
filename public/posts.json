@@ -1,5 +1,55 @@
 [
   {
+    "topic": "the eight-hour workday",
+    "title": "Eight Hours for What We Will: The Radical Blueprint That Built Our Clock",
+    "category": "Rules & Principles",
+    "summary": "Born not from corporate benevolence, but from a Welsh utopian's rallying cry and fierce global labor battles, the eight-hour workday transformed human life from dawn-to-dusk exhaustion into structured time.",
+    "sections": [
+      {
+        "heading": "The Utopian Formula",
+        "content": "In 1817, Welsh social reformer and textile mill owner Robert Owen coined a revolutionary slogan for his utopian community in New Lanark, Scotland: 'Eight hours labour, eight hours recreation, eight hours rest.' At a time when industrial factories routinely forced men, women, and young children to endure grueling 10- to 16-hour shifts six days a week, Owen's division of the day was an radical proposition. He argued that carving out distinct blocks of time for labor, sleep, and personal autonomy would actually elevate both human dignity and productivity."
+      },
+      {
+        "heading": "From Protest to the Assembly Line",
+        "content": "Owen’s ideal quickly sparked a global movement, moving from union halls and bloody strikes—such as the 1886 Haymarket affair in Chicago—into mainstream policy. A major turning point arrived in January 1914, when Henry Ford unexpectedly slashed the standard workday at his automotive plants to eight hours while doubling daily wages. Ford discovered a surprising economic truth: well-rested workers produced more efficiently, and with more free time, they could actually buy the cars they were building. The standard was finally codified into U.S. federal law with the 1938 Fair Labor Standards Act, permanently reshaping how modern civilization structures its waking hours."
+      }
+    ],
+    "funFacts": [
+      "Before the Industrial Revolution, most people worked according to seasonal daylight and agricultural rhythms rather than a rigid clock schedule.",
+      "Philip II of Spain issued a royal decree establishing an eight-hour workday for construction laborers as early as 1593, though the rule was rarely enforced outside royal projects.",
+      "Much like mastering a new language or organizing your day efficiently with tools like slang.armanayva.com, the history of the workday reminds us that human systems are entirely built by design—and can always be reinvented."
+    ],
+    "imageKeywords": [
+      "19th century industrial textile factory workers",
+      "vintage industrial clock vintage machinery"
+    ],
+    "wikiKeywords": "Robert Owen New Lanark Industrial Revolution",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Eight-hour_day_movement",
+      "https://www.nma.gov.au/exploring/features/eight-hour-day"
+    ],
+    "positiveThought": "Growth doesn't happen in a straight line, and neither does understanding. Give yourself permission to wander through ideas today without needing to master them all at once.",
+    "portugalFact": {
+      "title": "The University City of Academic Capes",
+      "content": "At the historic University of Coimbra in Portugal, students wear traditional black capes that inspired modern pop culture imagination, heavily influencing the aesthetic of student uniforms in fantasy literature. Walking through its ancient courtyards feels like stepping back through centuries of European scholarship."
+    },
+    "aiSource": "Gemini",
+    "id": "1797145279831-the-eight-hour-workday",
+    "slug": "eight-hours-for-what-we-will-the-radical-blueprint-that-buil",
+    "date": "2026-12-13T07:01:19.831Z",
+    "joke": {
+      "joke": "I went to a restaurant that serves 'breakfast at any time'. So I ordered French toast during the Renaissance.",
+      "setup": "I went to a restaurant that serves 'breakfast at any time'.",
+      "punchline": "So I ordered French toast during the Renaissance.",
+      "comedian": "Steven Wright",
+      "year": "1980s",
+      "context": "This masterclass in surrealist deadpan humor completely flips the literal premise of a common slogan into an absurd historical impossibility. It remains one of the most widely quoted and celebrated masterworks of clever one-liner comedy."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?19th%2Ccentury%2Cindustrial%2Ctextile%2Cfactory%2Cworkers"
+    ]
+  },
+  {
     "topic": "five-second rule",
     "title": "The Floor is Not a Clock: The Surprising History of the Five-Second Rule",
     "category": "Rules & Principles",
