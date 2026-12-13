@@ -1,5 +1,74 @@
 [
   {
+    "title": "The Genetic Master Switch: How Your Cells Read Their Own Blueprint",
+    "summary": "Scientists have uncovered a brilliant control system that cells use to manage their genes, revealing how changing protein levels act as volume knobs for life. This discovery sheds light on how a single set of DNA can create hundreds of different, specialized cell types in the human body.",
+    "sections": [
+      {
+        "heading": "The Ultimate Instruction Manual",
+        "content": "Every cell in your body carries the exact same complete instruction manual, known as your DNA. Yet, somehow, a skin cell manages to look and act completely differently from a brain cell. The secret lies in gene regulation, which acts like a master editor determining which chapters of the manual are read and which are ignored."
+      },
+      {
+        "heading": "Turning Up the Volume",
+        "content": "Rather than simply turning genes on or off like a light switch, recent findings show that cells use precise protein levels to adjust gene activity. Think of it like a mixing board in a recording studio, where sliding protein amounts up or down fine-tunes the biological output to keep the body in perfect harmony."
+      }
+    ],
+    "funFacts": [
+      "Every human has roughly 20,000 genes, yet they can be combined and controlled to create over 200 distinct cell types.",
+      "If you stretched out all the DNA inside a single human cell, it would measure about six feet long, yet it is tightly packed into a microscopic nucleus.",
+      "Proper gene regulation is what allows a single fertilized egg to develop into a complex organism with beating hearts, thinking brains, and working muscles."
+    ],
+    "originalTitle": "How cells use protein levels to control genes",
+    "originalUrl": "https://phys.org/news/2026-12-cells-protein-genes.html",
+    "id": "1797147052322-emjuv",
+    "date": "2026-12-13T07:30:52.322Z"
+  },
+  {
+    "title": "The New Early-Warning System That Could Stop Bird Flu Before It Jumps to Humans",
+    "summary": "Scientists have developed a revolutionary biosensor capable of detecting deadly avian influenza strains in real time, offering a powerful shield for both global wildlife and human health. By catching outbreaks before they spread, this technology could prevent catastrophic animal losses and mitigate the next potential pandemic.",
+    "sections": [
+      {
+        "heading": "Catching Pathogens Before They Spread",
+        "content": "Zoonotic diseases—illnesses that make the dangerous leap from animals to humans—pose a persistent threat to global health, as recently highlighted by outbreaks ranging from rodent-borne viruses to avian influenza. Traditional testing methods are often slow, costly, and require laboratory equipment far away from the field. The newly developed biosensor changes this dynamic by acting like an ultra-sensitive chemical smoke alarm, instantly flagging the presence of the virus in the environment."
+      },
+      {
+        "heading": "A Lifeline for Wildlife and Public Health",
+        "content": "When avian flu sweeps through wild bird populations or commercial farms, it can devastate millions of animals in a matter of weeks and occasionally infect humans who come into close contact. By deploying these rapid-response biosensors in vulnerable areas, conservationists and health officials can spot infections at the very earliest stages. This vital head start allows authorities to contain outbreaks swiftly, protecting fragile ecosystems and closing the door on potential human pandemics."
+      }
+    ],
+    "funFacts": [
+      "Zoonotic pathogens are diseases that naturally jump between animals and humans, a category that includes rabies, Ebola, and various strains of influenza.",
+      "Avian influenza outbreaks do not just threaten human health; they can decimate wild bird populations and disrupt global food supplies overnight.",
+      "Biosensors use biological elements—like antibodies or enzymes—paired with electronic components to detect specific molecules with remarkable speed and precision."
+    ],
+    "originalTitle": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
+    "originalUrl": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html",
+    "id": "1797147054272-x8ahh",
+    "date": "2026-12-13T07:30:54.272Z"
+  },
+  {
+    "title": "Shooting Stars Meet Deep Space Detectives: Capturing the Geminid Meteor Shower",
+    "summary": "NASA's Astronomy Picture of the Day showcases the stunning intersection of Earth's annual Geminid meteor shower and humanity's most advanced gamma-ray telescopes. This breathtaking snapshot highlights both the beauty of passing space dust and the cutting-edge technology we use to decode the universe.",
+    "sections": [
+      {
+        "heading": "A Celestial Fireworks Display",
+        "content": "Every December, Earth plows through a trail of cosmic debris left behind by an asteroid named Phaethon, creating the dazzling Geminid meteor shower. As these tiny space rocks slam into our atmosphere at high speeds, they burn up and streak across the night sky like glowing threads of light."
+      },
+      {
+        "heading": "Gazing into the High-Energy Universe",
+        "content": "In this featured image, the brilliant meteor streaks frame the MAGIC telescopes, massive instruments designed to detect invisible high-energy gamma rays from deep space. By pairing Earth-bound sky spectacles with sophisticated cosmic detectors, the photograph captures a brilliant bridge between our solar system and the wider galaxy."
+      }
+    ],
+    "funFacts": [
+      "Unlike most meteor showers that originate from comets, the Geminids are spawned by an asteroid called 3200 Phaethon.",
+      "The MAGIC telescopes look for the faint flashes of blue Cherenkov light produced when high-energy gamma rays crash into Earth's upper atmosphere.",
+      "NASA's Astronomy Picture of the Day (APOD) has been running daily since 1995, making it the longest-running continuous astronomy feature on the internet."
+    ],
+    "originalTitle": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "id": "1797147055952-vh8my",
+    "date": "2026-12-13T07:30:55.952Z"
+  },
+  {
     "title": "When Too Much of a Good Thing Backfires: Can Extreme Exercise Age You Faster?",
     "summary": "New research suggests that pushing your body to extreme athletic limits—the human equivalent of 11 to 15 hours of vigorous weekly workouts—might actually accelerate the biological aging process across multiple organs.",
     "sections": [
