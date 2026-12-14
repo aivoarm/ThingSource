@@ -1,5 +1,23 @@
 [
   {
+    "country": "Scotland",
+    "fact": {
+      "title": "The Falkirk Wheel: The World's Only Rotating Boat Lift",
+      "content": "Opening in 2002, this architectural marvel connects the Forth and Clyde Canal with the Union Canal, overcoming a dramatic 35-meter height difference. Instead of using a traditional multi-lock staircase, boats sail into giant water-filled gondolas that rotate 180 degrees in a seamless, energy-efficient mechanical ballet."
+    },
+    "culture": {
+      "title": "Cullen Skink: The Smoky Taste of a Fishing Village",
+      "content": "Originating from the small town of Cullen on the Moray Firth, this hearty traditional soup is a comforting staple of Scottish coastal cuisine. It is traditionally made using smoked haddock, potatoes, onions, and milk or cream, creating a rich, smoky broth that warms up chilly North Sea days."
+    },
+    "news": {
+      "title": "Conservation Dog Coby Helps Safeguard Adders During Peatland Restoration",
+      "content": "Forestry and Land Scotland has enlisted a specialized conservation detection dog named Coby to locate elusive adders ahead of major peatland restoration work. Equipped with bite-resistant protective gear, Coby safely surveys delicate bog sites to ensure local wildlife is protected before environmental revitalization projects begin.",
+      "url": "https://www.heraldscotland.com/resources/images/21821165.jpg?type=mds-article-962"
+    },
+    "id": "1797234336936-scotland",
+    "date": "2026-12-14T07:45:36.936Z"
+  },
+  {
     "country": "Greece",
     "fact": {
       "title": "The Petrified Forest of Lesbos",
