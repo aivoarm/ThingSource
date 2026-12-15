@@ -1,5 +1,74 @@
 [
   {
+    "title": "Time to Rewrite the Textbooks: Scientists Just Upended a Century-Old Chemistry Rule",
+    "summary": "A team of researchers has discovered that a foundational rule about how molecules behave, taught in classrooms for nearly a hundred years, is fundamentally flawed. Using advanced computer modeling, they propose a simpler, more accurate explanation that could completely transform how we understand chemical reactions.",
+    "sections": [
+      {
+        "heading": "The Cracked Foundation of Modern Chemistry",
+        "content": "For generations, students have learned that electrons inside molecules shift along chemical bonds in a predictable chain reaction, a concept known as the inductive effect. However, when an Australian and U.K. research team tested this century-old rule using modern computing power, they found it simply does not hold up against current scientific evidence. Instead of capturing reality, this long-held classroom dogma relies on outdated assumptions that fail to explain important chemical behaviors."
+      },
+      {
+        "heading": "A Simpler Way to See Molecules",
+        "content": "Rather than patching up the old, complicated theory, the researchers have proposed a much cleaner and more consistent alternative. This fresh perspective strips away unnecessary confusion and provides a truer picture of how atoms interact at the microscopic level. Ultimately, this breakthrough could rewrite the chapters we teach future scientists and give researchers a sharper tool for designing new materials and medicines."
+      }
+    ],
+    "funFacts": [
+      "The flawed concept being challenged, the inductive effect, has been a staple of chemistry education for nearly 100 years.",
+      "The new discovery was made possible entirely by modern computer modeling, which allows scientists to simulate molecular behavior with unprecedented precision.",
+      "Updating this fundamental rule could eventually change everything from how students learn basic science in the classroom to how advanced chemical reactions are engineered in the lab."
+    ],
+    "originalTitle": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+    "id": "1797319855437-dn1s4",
+    "date": "2026-12-15T07:30:55.437Z"
+  },
+  {
+    "title": "Why Quantum Computers Are Finally Stepping Out of the Lab—and Into the Real World",
+    "summary": "Recent breakthroughs in error-correction and hardware have pushed quantum computers to the brink of practical usefulness, unlocking immense technological potential while raising urgent cybersecurity concerns.",
+    "sections": [
+      {
+        "heading": "The Quantum Leap in Reliability",
+        "content": "For years, quantum computers were notoriously fragile, prone to environmental disturbances that scrambled their calculations almost instantly. Thanks to revolutionary new error-correction techniques developed recently, these systems can now maintain stability long enough to solve complex, real-world problems. This transition from theoretical physics to dependable engineering marks a massive turning point for the industry."
+      },
+      {
+        "heading": "A Double-Edged Sword for Security",
+        "content": "While these powerful machines promise to revolutionize medicine, logistics, and materials science, they also pose a profound threat to global cybersecurity. Their unprecedented processing power could theoretically crack the encryption methods currently protecting everything from personal bank accounts to classified government secrets. As a result, governments and tech companies are racing to develop quantum-resistant security standards before these machines become fully operational."
+      }
+    ],
+    "funFacts": [
+      "Traditional computers process information as bits that are strictly 1 or 0, whereas quantum bits (qubits) can exist in multiple states at once.",
+      "Major tech companies and research labs are currently racing to build 'fault-tolerant' quantum computers that can run complex algorithms without crashing.",
+      "The push to secure data against future quantum computers has sparked a massive new wave of cryptography research known as post-quantum cryptography."
+    ],
+    "originalTitle": "Quantum computers are now closer than ever to being useful – and dangerous",
+    "originalUrl": "https://www.newscientist.com/article/2595626-quantum-computers-are-now-closer-than-ever-to-being-useful-and-dangerous/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1797319857311-wl1pe",
+    "date": "2026-12-15T07:30:57.311Z"
+  },
+  {
+    "title": "AI Just Solved a Math Problem Experts Thought Was Decades Away",
+    "summary": "In a stunning display of artificial intelligence capability, OpenAI has published solutions to 12 complex mathematical problems—including a proof once thought to be decades out of reach.",
+    "sections": [
+      {
+        "heading": "A Leap Forward in Logic",
+        "content": "Artificial intelligence is rapidly moving beyond simple pattern recognition and into the realm of deep, abstract reasoning. OpenAI's latest achievement showcases an AI system capable of tackling high-level mathematics that typically stymie human minds for generations."
+      },
+      {
+        "heading": "Cracking the Code",
+        "content": "Among the 12 solved problems is a major breakthrough involving Schanuel's conjecture, a profound puzzle in number theory. This rapid-fire success highlights an intense race among tech giants to push AI from a helpful assistant into a genuine scientific collaborator."
+      }
+    ],
+    "funFacts": [
+      "OpenAI's achievement comes hot on the heels of a rival AI company solving eight separate number theory puzzles.",
+      "Schanuel's conjecture deals with the fundamental properties of numbers and has baffled mathematicians for decades.",
+      "This milestone suggests AI could soon help humanity solve some of the universe's most complex theoretical mysteries."
+    ],
+    "originalTitle": "OpenAI reveals mathematical proof that was thought to be decades away",
+    "originalUrl": "https://www.newscientist.com/article/2604305-openai-reveals-mathematical-proof-that-was-thought-to-be-decades-away/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1797319858956-wduk1",
+    "date": "2026-12-15T07:30:58.956Z"
+  },
+  {
     "title": "Why Your Dog's Quirky Behavior Might Be the Secret to a Longer Life",
     "summary": "New research reveals that dogs exhibiting energetic and playful behaviors tend to live longer lives, offering fascinating insights into the aging process shared by both pets and their owners.",
     "sections": [
