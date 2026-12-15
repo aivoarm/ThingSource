@@ -1,5 +1,23 @@
 [
   {
+    "country": "Italy",
+    "fact": {
+      "title": "The Underground Wine Cathedrals of Canelli",
+      "content": "Deep beneath the town of Canelli in the Piedmont region lie the historic \"Underground Cathedrals\" of sparkling wine, vast architectural marvels hand-excavated into soft tufa chalk hills. Spanning miles across multiple subterranean levels, these cool, vaulted cellars maintain a natural microclimate that has aged millions of bottles of classic Italian spumante for over a century."
+    },
+    "culture": {
+      "title": "The Historic Palio di Siena Horse Race",
+      "content": "Held twice every summer in the heart of Tuscany, the Palio di Siena is a fierce and breathtaking medieval bareback horse race winding around the city's sloping shell-shaped piazza, Piazza del Campo. Representing the city's historic contrade (neighborhoods), local residents engage in deep-rooted rivalries, vibrant street parades, and passionate communal celebrations that transform the ancient city into a living tapestry of the Middle Ages."
+    },
+    "news": {
+      "title": "L'Aquila Steps Into the Spotlight as Italy's 2026 Capital of Culture",
+      "content": "The resilient mountain city of L'Aquila in the Abruzzo region has officially taken over the mantle as Italy's Capital of Culture. Featuring a dynamic calendar centered on historic recovery, artistic innovation, and mountain heritage, the city is successfully drawing travelers to explore the vibrant heart of the Apennines.",
+      "url": "https://www.goodnewsnetwork.org"
+    },
+    "id": "1797320738845-italy",
+    "date": "2026-12-15T07:45:38.845Z"
+  },
+  {
     "country": "Scotland",
     "fact": {
       "title": "The Falkirk Wheel: The World's Only Rotating Boat Lift",
