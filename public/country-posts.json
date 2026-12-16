@@ -1,5 +1,23 @@
 [
   {
+    "country": "Sweden",
+    "fact": {
+      "title": "The World's Largest Post Office Network Built Underground",
+      "content": "During the height of the Cold War, Sweden constructed a massive subterranean defense infrastructure, which notably included transforming parts of Stockholm's bedrock into secure postal routing and communication hubs. Known as 'Bunkern', these subterranean spaces ensured that the nation's mail, telegrams, and emergency dispatch systems could continue operating safely even during a catastrophic surface event."
+    },
+    "culture": {
+      "title": "Kräftskiva: The Late Summer Crayfish Party",
+      "content": "Kräftskiva is a traditional Swedish late-summer eating and drinking celebration centered around the consumption of freshwater crayfish boiled in salt water and heavily seasoned with crown dill. Participants traditionally wear whimsical party hats and bibs decorated with pictures of crayfish while singing traditional drinking songs, known as snapsvisor, under glowing paper lanterns."
+    },
+    "news": {
+      "title": "Sweden Wins Top Spot in European Innovation Scoreboard",
+      "content": "Sweden has once again been recognized as the leading innovation powerhouse in the European Union, ranking first according to the European Commission's Innovation Scoreboard. The country continues to excel through its robust public-private research partnerships, high digital integration, and strong commitment to sustainable green technologies.",
+      "url": "https://www.euronews.com"
+    },
+    "id": "1797407139780-sweden",
+    "date": "2026-12-16T07:45:39.780Z"
+  },
+  {
     "country": "Italy",
     "fact": {
       "title": "The Underground Wine Cathedrals of Canelli",
