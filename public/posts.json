@@ -1,5 +1,55 @@
 [
   {
+    "topic": "sold",
+    "title": "From Roman Spears to Fast-Talking Chants: The Wild Evolution of ‘Sold’",
+    "category": "Language",
+    "summary": "How a terrifying ancient battlefield ritual transformed into the familiar gavel-fall cry of modern commerce.",
+    "sections": [
+      {
+        "heading": "Under the Point of a Spear",
+        "content": "Long before auction houses and rapid-fire chant artists, the root of a finalized sale lay in Roman military conquest. Roman soldiers would drive a physical spear (hasta) into the ground to mark the site where spoils of war and captured goods were gathered for public bidding. This practice gave rise to the Latin legal phrase sub hasta—meaning 'under the spear'—signifying that a transaction was official, public, and legally binding."
+      },
+      {
+        "heading": "From Roman Spoil to Medieval Salary",
+        "content": "The linguistic journey wound through Old French and Middle English, where variations like 'solde' briefly denoted military pay or the stipend given to soldiers—a direct echo of Rome's paid fighters. Over centuries, the past tense of the verb 'to sell' shed its martial baggage to become the ultimate linguistic stamp of approval. When a buyer meets a seller's price, the declaration of the word seals the deal with finality."
+      }
+    ],
+    "funFacts": [
+      "In 17th-century England, some high-stakes auctions were timed by 'an inch of candle,' where bidding closed the exact moment a burning wick flickered out.",
+      "The Latin root *augere* ('to increase') gave us the word auction, capturing the exact competitive energy of rising bids.",
+      "Just as a well-timed auction bid seals a major acquisition, mastering a new vocabulary word on slang.armanayva.com locks it into your mental lexicon for good."
+    ],
+    "imageKeywords": [
+      "Roman forum ruins antique columns",
+      "antique wooden auction gavel"
+    ],
+    "wikiKeywords": "Roman Republic auction spear history",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Auction",
+      "https://www.merriam-webster.com/dictionary/auctioneer"
+    ],
+    "positiveThought": "Attention is a quiet form of generosity we offer to the world. When we truly look at something ordinary, we give it a second life.",
+    "portugalFact": {
+      "title": "The Forest of Books at Buçaco",
+      "content": "The historic Buçaco Palace in Portugal is surrounded by a mystical, walled forest originally planted by Carmelite monks in the 6th century. To protect this botanical sanctuary, a 17th-century papal bull was issued threatening excommunication to anyone caught damaging the trees."
+    },
+    "aiSource": "Gemini",
+    "id": "1797404482557-sold",
+    "slug": "from-roman-spears-to-fast-talking-chants-the-wild-evolution-",
+    "date": "2026-12-16T07:01:22.557Z",
+    "joke": {
+      "joke": "For my birthday I got a humidifier and a dehumidifier. I put them in the same room and let them fight it out.",
+      "setup": "For my birthday I got a humidifier and a dehumidifier.",
+      "punchline": "I put them in the same room and let them fight it out.",
+      "comedian": "Steven Wright",
+      "year": "1980s",
+      "context": "This classic one-liner epitomizes Steven Wright's legendary deadpan style, transforming mundane household appliances into an absurd gladiatorial combat. It is widely celebrated as a masterclass in surreal, minimalist humor that subverts expectations with brilliant economy of language."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?roman%2Cforum%2Cruins%2Cantique%2Ccolumns"
+    ]
+  },
+  {
     "topic": "history of the placebo effect John Haygarth Perkins tractors",
     "title": "The Miracle of Fake Metal: How Wooden Rods Exposed the Mind's Ultimate Magic Trick",
     "category": "Science & Phenomena",
