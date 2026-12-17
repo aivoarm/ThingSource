@@ -1,5 +1,74 @@
 [
   {
+    "title": "Mapping the Edge of Another World: How NASA Scientists Prepared Perseverance for Its Biggest Climb",
+    "summary": "When NASA's Perseverance rover arrived at the rugged rim of Mars' Jezero Crater, thirty scientists had to bridge conflicting geological maps to safely guide the robot up the cliffside. This crucial cartographic puzzle ensures the rover can target the most scientifically valuable rocks without getting stranded.",
+    "sections": [
+      {
+        "heading": "The Challenge of Climbing Mars",
+        "content": "In August 2024, the Perseverance rover reached the dramatic rim of Jezero Crater, a location brimming with ancient secrets. Before tackling this steep and treacherous ascent, mission planners needed a reliable master map to identify safe routes and high-priority scientific targets."
+      },
+      {
+        "heading": "When Thirty Scientists Draw Two Maps",
+        "content": "Human interpretation can vary widely, and a team of thirty researchers initially produced two distinct maps with conflicting geological hypotheses. By reconciling these different perspectives, the science team created a unified context map that acts as a definitive atlas for navigating the Martian wilderness."
+      }
+    ],
+    "funFacts": [
+      "Jezero Crater is believed to be the site of an ancient Martian lakebed, making it a prime location to search for signs of past microbial life.",
+      "Creating a map for another planet requires combining data from orbiting spacecraft with close-up observations captured by the rover itself.",
+      "The Perseverance mission relies heavily on international collaboration, bringing together diverse scientific minds to decode the history of the Red Planet."
+    ],
+    "originalTitle": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+    "originalUrl": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+    "id": "1797492657324-9urkp",
+    "date": "2026-12-17T07:30:57.324Z"
+  },
+  {
+    "title": "Stargazing Through the Walnut Trees: Capturing the Brilliant Geminid Meteor Shower",
+    "summary": "NASA's Astronomy Picture of the Day showcases the breathtaking intersection of earthly nature and cosmic wonder as the famous Geminid meteor shower streaks across a crisp winter sky.",
+    "sections": [
+      {
+        "heading": "An Annual Cosmic Light Show",
+        "content": "Every December, Earth plows through a dense trail of cosmic debris left behind by an unusual rock comet known as Phaethon. As these tiny space particles slam into our atmosphere at blazing speeds, they vaporize and create the dazzling streaks of light we know as the Geminid meteor shower."
+      },
+      {
+        "heading": "Framing the Universe from Earth",
+        "content": "Featured photography brings this celestial spectacle down to earth by framing the shooting stars between the stark, beautiful branches of dormant winter walnut trees. This striking contrast reminds us that we are deeply connected to the wider universe while standing firmly on our home planet."
+      }
+    ],
+    "funFacts": [
+      "Unlike most meteor showers that originate from icy comets, the Geminids come from an asteroid-like rocky body named 3200 Phaethon.",
+      "The Geminids are known for being one of the most reliable and active meteor showers of the entire year, often producing over 100 shooting stars per hour.",
+      "NASA's Astronomy Picture of the Day (APOD) is one of the longest-running websites of its kind, pairing stunning space imagery with explanations from professional astronomers daily."
+    ],
+    "originalTitle": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+    "id": "1797492658917-b24a7",
+    "date": "2026-12-17T07:30:58.917Z"
+  },
+  {
+    "title": "Eyes in the Sky: How NASA is Mapping Earth's Living Tapestry",
+    "summary": "NASA's groundbreaking BioSCape campaign takes to the skies above South Africa, using advanced satellite technology to track and protect vulnerable ecosystems. This initiative transforms how scientists measure biodiversity, offering a revolutionary way to safeguard life on Earth from above.",
+    "sections": [
+      {
+        "heading": "Seeing Nature in a Whole New Light",
+        "content": "Imagine trying to understand a massive, complex library by only reading the titles of a few books. That is how conservationists used to study ecosystems until NASA introduced remote sensing technology to scan entire landscapes from aircraft and satellites. By capturing the unique chemical signatures of different plants, these airborne tools allow scientists to map biodiversity across vast, hard-to-reach regions in unprecedented detail."
+      },
+      {
+        "heading": "Why South Africa's Ecosystems Matter",
+        "content": "South Africa is one of the most biologically diverse places on the planet, featuring unique plant kingdoms and wildlife found nowhere else on Earth. The BioSCape campaign focuses on these vibrant landscapes to understand how ecosystems function and how they respond to environmental pressures. By combining ground-level research with high-tech orbital observations, scientists can finally see the big picture of planetary health and guide future conservation efforts."
+      }
+    ],
+    "funFacts": [
+      "The BioSCape campaign marks NASA's very first airborne biodiversity mission in South Africa.",
+      "Remote sensing allows scientists to detect the invisible health of plants by analyzing the specific ways they reflect light.",
+      "Understanding local ecosystems helps researchers predict and protect against the global loss of plant and animal species."
+    ],
+    "originalTitle": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+    "originalUrl": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+    "id": "1797492660700-xfqc3",
+    "date": "2026-12-17T07:31:00.700Z"
+  },
+  {
     "title": "Could a Hidden Super-Earth Be Lurking at the Edge of Our Solar System?",
     "summary": "Advanced computer simulations suggest a mysterious world up to twice the mass of Earth is hiding far beyond Neptune, quietly shaping the orbits of distant icy debris. This newly proposed celestial body offers a fresh explanation for the bizarre, skewed paths of objects at the solar system's frozen frontier.",
     "sections": [
