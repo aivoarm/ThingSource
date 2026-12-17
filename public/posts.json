@@ -1,5 +1,55 @@
 [
   {
+    "topic": "stet proofreading symbol",
+    "title": "Let It Stand: The 500-Year-Old Command That Saved Our Sentences",
+    "category": "Culture",
+    "summary": "Discover the unexpected history of 'stet,' the timeless proofreading instruction that tells editors and typesetters to ignore a deletion and keep the original text.",
+    "sections": [
+      {
+        "heading": "The Birth of the Print Shop Command",
+        "content": "When movable type printing exploded across Europe in the 15th century, a rapid communication system between authors, compositors, and proofreaders became an absolute necessity. Printers needed a shorthand vocabulary to mark errors, insert missing words, and strike out accidental repetitions without rewriting entire galleys. Out of this bustling early print shop culture emerged a standardized set of cryptic editorial marks."
+      },
+      {
+        "heading": "Invoking the Power of Latin",
+        "content": "Among these shorthand notes, editors frequently changed their minds after marking a passage for deletion, realizing the original phrasing was actually correct. To rescind the executioner's line through a word, they turned to the Latin verb 'stare,' writing the third-person singular present subjunctive: 'stet,' meaning 'let it stand'. Dotted lines or a row of small dots were placed underneath the rescued text so the typesetter would know precisely what to preserve."
+      }
+    ],
+    "funFacts": [
+      "Though digital track changes have largely replaced physical galleys, many modern editors still write 'stet' in digital margin comments out of centuries-old habit.",
+      "The word stet comes directly from classical Latin grammar, surviving half a millennium of technological shifts from hand-set lead type to glowing computer screens.",
+      "Just as 'stet' rescues words from accidental deletion, the Slang learning app at slang.armanayva.com helps learners rescue authentic everyday vocabulary and idioms from getting lost in translation."
+    ],
+    "imageKeywords": [
+      "vintage printing press movable type",
+      "antique wooden composing stick print shop"
+    ],
+    "wikiKeywords": "Johannes Gutenberg printing press movable type",
+    "citations": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTaQHCJWKpoyHRghdq96GpSJ96smsug6tAGMa4_Y8b0hhl7oUgd-GRcSeA6fgdDVZtHeRCu2V03eextgvDTnFueMQBHqqWW9C2BJthcVAlM7-4s9SdUVtmSN9NkA==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRI-XejFe6GsHa6nI6K10k9T0mTGyOiblt7HTzazu6W_OPKsQN-X-IpZ1SXhCnwwo70R2JX_CKc4q3j9vS5boQz0I01riFGhvxqJy5jMVv7aNxaYEejnNresjlEbZ5yvgntpo4KraWZwMxdom4vrA8-5r-Zg=="
+    ],
+    "positiveThought": "Sometimes the most productive thing you can do all day is simply sit quietly and watch how the afternoon light shifts across the floor. Not everything requires a swift response or a clever fix; a lot of life just asks to be noticed as it passes.",
+    "portugalFact": {
+      "title": "The Royal Palace Built on a Promise",
+      "content": "The magnificent Palace of Mafra was constructed following a vow made by King John V in 1711, who promised to build a convent if his wife bore him an heir. The resulting baroque masterpiece features one of the world's most breathtaking historic libraries, complete with a colony of tiny resident bats that protect the precious ancient manuscripts from destructive book-boring insects."
+    },
+    "aiSource": "Gemini",
+    "id": "1797490884735-stet-proofreading-symbol",
+    "slug": "let-it-stand-the-500-year-old-command-that-saved-our-sentenc",
+    "date": "2026-12-17T07:01:24.735Z",
+    "joke": {
+      "joke": "Proof that we don't understand death is that we give dead people a pillow.",
+      "setup": "Proof that we don't understand death is that we give dead people a pillow.",
+      "punchline": "we give dead people a pillow.",
+      "comedian": "Jerry Seinfeld",
+      "year": "1990s",
+      "context": "This tightly crafted observation brilliantly highlights human absurdity by juxtaposing a comforting object with a final, unchangeable state. It is widely celebrated as a masterclass in Seinfeld's signature style of finding profound humor in mundane everyday details."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?vintage%2Cprinting%2Cpress%2Cmovable%2Ctype"
+    ]
+  },
+  {
     "topic": "sold",
     "title": "From Roman Spears to Fast-Talking Chants: The Wild Evolution of ‘Sold’",
     "category": "Language",
