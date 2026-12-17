@@ -1,5 +1,23 @@
 [
   {
+    "country": "Iceland",
+    "fact": {
+      "title": "The World's Oldest Ongoing Parliament",
+      "content": "Established in 930 AD at Þingvellir, Iceland's Alþingi is recognized as the oldest continuously functioning parliamentary institution in the world. Originally serving as an open-air assembly where Viking chieftains settled disputes and established laws, it met in a dramatic rift valley shaped by diverging tectonic plates."
+    },
+    "culture": {
+      "title": "Jólabókaflóð (The Christmas Book Flood)",
+      "content": "Iceland observes a cherished holiday tradition where books are given as Christmas Eve presents, after which everyone spends the rest of the night reading while drinking hot cocoa or local malt beverages. This literary avalanche stems from a post-WWII paper shortage paired with Icelanders' deep-rooted national passion for writing and storytelling."
+    },
+    "news": {
+      "title": "Global Peace Index Ranks Iceland Most Peaceful Country",
+      "content": "For nearly two decades, Iceland has retained its position at the very top of the Global Peace Index, credited to its lack of a standing army, robust social cohesion, and exceptionally low crime rates. The latest findings highlight the nation's ongoing dedication to internal safety and international diplomacy through peaceful cooperation.",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/for-19-consecutive-years-this-country-has-been-the-most-peaceful-in-the-world-what-makes-iceland-so-happy-even-in-2026/articleshow/111584988.cms"
+    },
+    "id": "1797493539513-iceland",
+    "date": "2026-12-17T07:45:39.513Z"
+  },
+  {
     "country": "Sweden",
     "fact": {
       "title": "The World's Largest Post Office Network Built Underground",
