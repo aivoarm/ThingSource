@@ -1,5 +1,23 @@
 [
   {
+    "country": "Vietnam",
+    "fact": {
+      "title": "The Mysterious Stone Fields of Sapa",
+      "content": "Hidden away in the Muong Hoa Valley of Lao Cai province lies an ancient field of over 150 megalithic stones carved with mysterious geometric patterns, human figures, and writing scripts. Discovered in the late 19th century, these petroglyphs remain an enigma, as researchers have yet to conclusively decode whether they serve as ancient maps, tribal boundary markers, or sacred astronomical calendars."
+    },
+    "culture": {
+      "title": "The Symbolic Art of Cỗ Tết Đoan Ngọ (Mid-Year Pest Control Festival)",
+      "content": "Celebrated on the fifth day of the fifth lunar month, Tết Đoan Ngọ is traditionally known as the festival to 'kill insect pests,' referencing both agricultural parasites and internal health balance. Families traditionally consume sticky rice wine, fermented glutinous rice, and sour plums right upon waking to cleanse the body, believing that these sharp flavors neutralize harmful elements as the seasons change."
+    },
+    "news": {
+      "title": "Vietnamese Architect Doan Thanh Ha Honored with Global Award for Sustainable Architecture",
+      "content": "Renowned Vietnamese architect Doan Thanh Ha has received the prestigious Global Award for Sustainable Architecture for his community-focused and eco-resilient projects. His innovative designs, which seamlessly blend vernacular traditions, local materials, and natural landscapes, highlight Vietnam's growing leadership in sustainable green building practices.",
+      "url": "https://vov.vn/en/society/vietnamese-architect-honored-with-global-award-for-sustainable-architecture-2026-post1226767.vov"
+    },
+    "id": "1797579940051-vietnam",
+    "date": "2026-12-18T07:45:40.051Z"
+  },
+  {
     "country": "Iceland",
     "fact": {
       "title": "The World's Oldest Ongoing Parliament",
