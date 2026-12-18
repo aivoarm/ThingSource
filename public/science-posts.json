@@ -1,5 +1,74 @@
 [
   {
+    "title": "Japan's Moon Lander Unearths a Rare Piece of the Lunar Interior",
+    "summary": "Japan's SLIM spacecraft has made history by discovering a rock from deep within the moon's mantle, giving scientists an unprecedented glimpse into the lunar past.",
+    "sections": [
+      {
+        "heading": "Unlocking the Moon's Hidden Core",
+        "content": "For decades, scientists have searched in vain for rocks originating from the lunar mantle, the thick layer nestled beneath the moon's crust. Because this deep interior material has largely eluded us, understanding the moon's true geological history has remained a profound challenge. Now, Japan's innovative SLIM lander has finally broken that dry spell by identifying mantle material right on the lunar surface."
+      },
+      {
+        "heading": "A Leap Forward for Space Exploration",
+        "content": "This remarkable discovery was made possible by the lander's precise targeting capabilities, which allowed it to examine areas previously thought unreachable. By analyzing this deep-seated rock, researchers hope to piece together how the moon formed and evolved over billions of years. It marks a major milestone not just for Japanese space exploration, but for our broader understanding of planetary science."
+      }
+    ],
+    "funFacts": [
+      "The mantle is the thick, mostly solid layer of rock situated between a planet or moon's crust and its core.",
+      "Japan's SLIM mission is affectionately known as the 'Moon Sniper' due to its incredible precision landing technology.",
+      "Studying mantle rocks helps scientists understand the violent volcanic and impact history of the early solar system."
+    ],
+    "originalTitle": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
+    "originalUrl": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1797579059451-kgpv4",
+    "date": "2026-12-18T07:30:59.451Z"
+  },
+  {
+    "title": "The Arctic Microbe That Blurs the Line Between Plants and Animals",
+    "summary": "Scientists have discovered a bizarre polar bacterium that pulls off an incredible biological double-life, capturing carbon from the air like a plant while consuming organic fuel like an animal. This clever hybrid strategy helps the microscopic survivor thrive in the harshest waters on Earth.",
+    "sections": [
+      {
+        "heading": "The Ultimate Biological Multitasker",
+        "content": "In nature, organisms generally stick to a side: plants harness sunlight and carbon dioxide to make food, while animals must consume other matter for energy. This newly identified Arctic microbe shatters that rulebook by combining both approaches into a single, highly efficient survival toolkit. By pulling off this metabolic balancing act, it manages to squeeze a living out of some of the most barren waters on the planet."
+      },
+      {
+        "heading": "An Unexpected Diet of Industrial Solvents",
+        "content": "Genetic evidence reveals that this microscopic oddity relies on a surprising fuel source: acetone, a chemical compound commonly used in nail polish remover. It uses this unexpected carbon source to fold carbon dioxide directly into its biological processes, all while soaking up energy from Arctic sunlight. It is a masterclass in evolutionary resourcefulness, turning the extreme limitations of the polar environment into an opportunity."
+      }
+    ],
+    "funFacts": [
+      "This microbe essentially bridges the gap between how plants and animals harvest energy.",
+      "Using acetone as a metabolic building block showcases nature's ability to exploit seemingly harsh chemicals.",
+      "Discoveries like this expand our understanding of how life adapts and survives in nutrient-poor extreme environments."
+    ],
+    "originalTitle": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
+    "id": "1797579061175-pdxpm",
+    "date": "2026-12-18T07:31:01.175Z"
+  },
+  {
+    "title": "Nature's New Armor: How Scientists Grew a Plastic Alternative That Rivals Metal",
+    "summary": "By engineering living bacteria to weave biodegradable materials, researchers have created a transparent, foldable supermaterial as strong as metal. This breakthrough offers a truly sustainable replacement for conventional plastics without sacrificing durability or versatility.",
+    "sections": [
+      {
+        "heading": "The Blueprint of Living Manufacturing",
+        "content": "Instead of refining crude oil in massive factories, scientists are harnessing the natural assembly skills of microscopic organisms. By tweaking bacterial DNA, they coax the microbes into producing molecular chains that naturally lock together into an extraordinarily tough matrix."
+      },
+      {
+        "heading": "Strength Meets Flexibility",
+        "content": "Normally, materials that are strong enough to rival metal tend to be rigid and heavy, while flexible materials easily tear. This newly grown substance defies that trade-off by offering the structural integrity of steel alongside the transparency and foldability of modern polymers."
+      }
+    ],
+    "funFacts": [
+      "The material is completely biodegradable, meaning it can return to the earth safely instead of lingering in landfills for centuries.",
+      "Because it is transparent and foldable, future electronics and screens could eventually be built using biological ingredients.",
+      "This manufacturing process operates at room temperature, dramatically cutting down the energy required compared to traditional metal and plastic production."
+    ],
+    "originalTitle": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+    "id": "1797579062637-7msxa",
+    "date": "2026-12-18T07:31:02.637Z"
+  },
+  {
     "title": "Mapping the Edge of Another World: How NASA Scientists Prepared Perseverance for Its Biggest Climb",
     "summary": "When NASA's Perseverance rover arrived at the rugged rim of Mars' Jezero Crater, thirty scientists had to bridge conflicting geological maps to safely guide the robot up the cliffside. This crucial cartographic puzzle ensures the rover can target the most scientifically valuable rocks without getting stranded.",
     "sections": [
