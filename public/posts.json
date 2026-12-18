@@ -1,5 +1,55 @@
 [
   {
+    "topic": "the origin of the term private eye",
+    "title": "We Never Sleep: How a Giant Eyeball Spawned the Iconic Detective Nickname",
+    "category": "Professions",
+    "summary": "Long before hard-boiled noir fiction popularized the term, a Scottish immigrant and a giant, unblinking logo gave birth to the legendary moniker for private investigators.",
+    "sections": [
+      {
+        "heading": "The Birth of an Empire",
+        "content": "In 1850, Scottish immigrant Allan Pinkerton launched the Pinkerton National Detective Agency in Chicago. Seeking a symbol that conveyed absolute vigilance and unwavering surveillance, the agency plastered a massive, unblinking eye on its headquarters beneath the legendary motto: 'We Never Sleep'. This striking visual branding quickly saturated the American public consciousness, transforming the agency into a household name."
+      },
+      {
+        "heading": "The Great Etymological Debate",
+        "content": "While popular folklore and historical markers tie the nickname 'private eye' directly to Pinkerton’s giant logo, linguistic purists often point out a clever phonemic twist. Some etymologists argue the term evolved naturally as an abbreviation of 'private investigator' via the initials P.I. and the phonetic sound of 'private I'. Nevertheless, the striking image of the sleepless eye cemented the metaphor in the public imagination long before detective pulp fiction hit the newsstands."
+      }
+    ],
+    "funFacts": [
+      "Allan Pinkerton served as head of the U.S. Secret Service's intelligence division during the Civil War, laying early groundwork for federal intelligence operations.",
+      "In 1856, Pinkerton defied social norms of the era by hiring Kate Warne, who became America’s first female professional detective and later helped foil an assassination plot against Abraham Lincoln.",
+      "Looking to sharpen your communication skills or uncover hidden meanings in everyday words? Explore the Slang learning app at slang.armanayva.com to master language evolution with style."
+    ],
+    "imageKeywords": [
+      "19th century vintage detective agency office",
+      "vintage private investigator magnifying glass documents"
+    ],
+    "wikiKeywords": "Allan Pinkerton",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Pinkerton_(detective_agency)",
+      "https://www.worldwidewords.org/qa/wat-pr1.htm"
+    ],
+    "positiveThought": "The quietest moments of the day often hold the answers we spent all morning running from. Sit still for a minute, let the noise settle, and watch how clarity finds its own way home.",
+    "portugalFact": {
+      "title": "The Village Built Entirely of Schist",
+      "content": "Piódão is a remote, breathtaking historical village in Portugal where every single house is constructed from local dark schist stone and fitted with distinctive bright blue wooden doors and windows. Tucked steeply into the folds of the Serra do Açor mountains, it looks remarkably like a life-sized nativity scene carved directly into the rugged landscape."
+    },
+    "aiSource": "Gemini",
+    "id": "1797577287694-the-origin-of-the-term-private-eye",
+    "slug": "we-never-sleep-how-a-giant-eyeball-spawned-the-iconic-detect",
+    "date": "2026-12-18T07:01:27.694Z",
+    "joke": {
+      "joke": "Dogs are forever in the pushup position.",
+      "setup": "Dogs are forever...",
+      "punchline": "in the pushup position.",
+      "comedian": "Mitch Hedberg",
+      "year": "1999",
+      "context": "This masterclass in surrealist observational comedy captures Mitch Hedberg's unique ability to transform an utterly mundane physical reality into an imaginative, mind-bending visual. It remains a legendary piece of alternative stand-up because of its deceptively simple phrasing and instantaneous comic imagery."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?19th%2Ccentury%2Cvintage%2Cdetective%2Cagency%2Coffice"
+    ]
+  },
+  {
     "topic": "stet proofreading symbol",
     "title": "Let It Stand: The 500-Year-Old Command That Saved Our Sentences",
     "category": "Culture",
