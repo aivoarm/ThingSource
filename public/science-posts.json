@@ -1,5 +1,51 @@
 [
   {
+    "title": "When Scorching Heat Meets Deluges: The New Climate Reality in East Asia",
+    "summary": "A groundbreaking new study reveals that grueling heat waves followed immediately by torrential downpours are shifting from once-in-a-centuries anomalies to frequent hazards due to climate change. As global temperatures continue to rise, regions like the Korean Peninsula could face this punishing one-two weather punch every single decade.",
+    "sections": [
+      {
+        "heading": "The Dangerous One-Two Punch of Climate Extremes",
+        "content": "Meteorologists call these cascading events 'compound extremes,' where one weather disaster acts as the trigger for an immediate second catastrophe. First, a relentless heat wave bakes the earth and stresses infrastructure, and before communities can recover, a massive wave of heavy rainfall arrives. This sequence is particularly devastating because baked, dry soils struggle to absorb sudden, massive volumes of water, drastically amplifying the risk of flash flooding and landslides."
+      },
+      {
+        "heading": "A Dramatic Shift in the Weather Timeline",
+        "content": "Historically, nature spaced these intense compound events out dramatically, with statistical models suggesting they should occur only once every 223 years. However, human-induced climate change has already dramatically altered the odds, making this dangerous pairing significantly more likely across East Asia. If global average temperatures climb to 3°C above preindustrial levels, this rare century-scale disaster will accelerate into a routine generational threat occurring roughly every decade."
+      }
+    ],
+    "funFacts": [
+      "Dry earth acts almost like concrete, meaning back-to-back heat waves and rainstorms lead to severe flooding because the parched ground cannot drink the water fast enough.",
+      "A 3°C global temperature increase transforms a statistical anomaly that happens once every 223 years into a recurring event happening once every 10 years.",
+      "Compound climate extremes are becoming a major focus for modern meteorology because they test the limits of emergency response systems designed for single, isolated weather events."
+    ],
+    "originalTitle": "East Asia sees more heat waves followed by heavy rainfall",
+    "originalUrl": "https://phys.org/news/2026-12-east-asia-heavy-rainfall.html",
+    "id": "1797665456545-7ak63",
+    "date": "2026-12-19T07:30:56.545Z"
+  },
+  {
+    "title": "Inside the Molecular Machinery: How Bacteria Move Vital Proteins Across Cell Walls",
+    "summary": "Scientists have uncovered how microscopic bacterial motors successfully capture and pull newly made proteins across cell membranes, revealing a fundamental mechanism of cellular survival. This discovery sheds light on how cells transport essential machinery to where it is needed most.",
+    "sections": [
+      {
+        "heading": "The Cellular Delivery Challenge",
+        "content": "Living cells are bustling factories constantly manufacturing proteins, but many of these molecules must cross strict biological barriers to reach their proper workstations. In bacteria, a specialized channel acts as a doorway, yet it cannot move these long molecular chains all on its own. Instead, it relies on sophisticated molecular motors that act like microscopic tugboats to haul the cargo across."
+      },
+      {
+        "heading": "A Tag Team of Molecular Motors",
+        "content": "The transport process is a coordinated relay race where one motor pushes the protein chain from the inside of the cell. Meanwhile, a second motor waiting on the opposite side harnesses the cell's energy to firmly catch and pull the final stages of the protein through. This elegant tag team ensures that vital components arrive safely and efficiently without getting stuck in transit."
+      }
+    ],
+    "funFacts": [
+      "Biological membranes act like waterproof security fences, making specialized transport channels absolutely critical for cellular communication.",
+      "Molecular motors convert chemical energy into mechanical work, operating on a nanoscale far smaller than anything humans can engineer.",
+      "Understanding how bacterial proteins move can help researchers develop targeted ways to disrupt harmful bacteria."
+    ],
+    "originalTitle": "How a bacterial motor captures proteins during membrane translocation",
+    "originalUrl": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
+    "id": "1797665458325-5rjiq",
+    "date": "2026-12-19T07:30:58.325Z"
+  },
+  {
     "title": "Japan's Moon Lander Unearths a Rare Piece of the Lunar Interior",
     "summary": "Japan's SLIM spacecraft has made history by discovering a rock from deep within the moon's mantle, giving scientists an unprecedented glimpse into the lunar past.",
     "sections": [
