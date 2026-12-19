@@ -1,5 +1,23 @@
 [
   {
+    "country": "Mexico",
+    "fact": {
+      "title": "The Elphinstone Volcano Letter",
+      "content": "In 1823, a British naval captain named George Elphinstone Dalrymple famously posted a letter inside a hollowed-out log and dropped it into the crater of the active Popocatépetl volcano. This bizarre early form of geological time capsule was retrieved decades later, demonstrating an unconventional approach to long-distance communication."
+    },
+    "culture": {
+      "title": "La Danza de los Viejetitos (The Dance of the Little Old Men)",
+      "content": "Originating from the Purépecha culture in Michoacán, this vibrant folk dance features young men wearing wooden masks with smiling, wrinkled old faces and vibrant ponchos. Originally performed as an ancient ritual to plea to the gods for good harvests and health, today it humorously combines nimble footwork with cane-tapping to mock ailments and celebrate vitality."
+    },
+    "news": {
+      "title": "UNESCO and Mexico Launch National Community Tourism Initiative",
+      "content": "UNESCO and the Mexican government have introduced a pioneering sustainable tourism framework and national guide to expand community-led travel experiences. The initiative aims to distribute economic benefits directly to rural and Indigenous localities while preserving their rich living heritage and environmental landscapes.",
+      "url": "https://www.unesco.org/en/articles/unesco-supports-government-mexicos-launch-first-national-guide-community-tourism-experiences"
+    },
+    "id": "1797666338316-mexico",
+    "date": "2026-12-19T07:45:38.316Z"
+  },
+  {
     "country": "Vietnam",
     "fact": {
       "title": "The Mysterious Stone Fields of Sapa",
