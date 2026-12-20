@@ -1,5 +1,59 @@
 [
   {
+    "topic": "Post-it note",
+    "title": "The Sticky Accident That Refused to Stick",
+    "category": "Inventions",
+    "summary": "One chemist set out to build an unbreakable aerospace glue and accidentally invented a weak, reusable adhesive that sat in a drawer for five years until a choir singer got annoyed.",
+    "sections": [
+      {
+        "heading": "A Solution Looking for a Problem",
+        "content": "In 1968, 3M scientist Dr. Spencer Silver was tasked with developing a super-strong, heavy-duty adhesive for the aerospace industry. Instead, he created a bizarre low-tack adhesive made of tiny, indestructible acrylic spheres that could stick to surfaces lightly, peel off without tearing paper, and leave zero residue. Silver spent five years touring 3M trying to pitch his 'solution without a problem,' but corporate apathy left the invention gathering dust."
+      },
+      {
+        "heading": "The Choir Practice Eureka",
+        "content": "The breakthrough arrived in 1974 when 3M scientist Art Fry attended one of Silver’s internal seminars. Fry sang in a church choir and was constantly frustrated by paper bookmarks falling out of his hymnal. He realized Silver’s weak adhesive was the exact tool needed to anchor a bookmark without damaging the sacred pages—and soon, colleagues were using the scraps to leave notes on one another's desks."
+      },
+      {
+        "heading": "The Canary Yellow Misfortune",
+        "content": "A popular myth claims that the iconic 'Canary Yellow' color was chosen through exhaustive psychological focus groups. In reality, the lab next door to the team only had scrap yellow paper available during their initial prototyping phase, accidentally cementing a global office staple. After a brilliant grassroots marketing campaign known as the 'Boise Blitz,' the notes launched nationwide as Post-it Notes in 1980, transforming an apparent chemical failure into a multi-billion-dollar cultural phenomenon."
+      }
+    ],
+    "funFacts": [
+      "The original adhesive formula was considered such a failure within 3M that management initially refused to fund further testing.",
+      "More than 50 billion Post-it brand notes are manufactured globally every year across over 150 countries.",
+      "Just like a stray thought that needs a reliable anchor before it floats away, tracking your linguistic milestones on the Slang app (slang.armanayva.com) helps keep new vocabulary firmly stuck in your memory."
+    ],
+    "imageKeywords": [
+      "vintage 1970s laboratory office desk",
+      "retro paper stationery manufacturing stack"
+    ],
+    "wikiKeywords": "Spencer Silver Art Fry",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Post-it_note",
+      "https://www.invent.org/inductees/art-fry-and-spencer-silver"
+    ],
+    "positiveThought": "Growth rarely happens in a straight line; it usually looks like a messy scribble that eventually makes sense when you turn the page.",
+    "portugalFact": {
+      "title": "The Library Guarded by Tiny Bats",
+      "content": "At the magnificent Joanina Library in Coimbra, a colony of tiny micro-bats resides behind the antique bookshelves to hunt insects at night. In exchange for free lodgings, these nocturnal guardians protect priceless centuries-old manuscripts from bookworms and destructive beetles."
+    },
+    "aiSource": "Gemini",
+    "id": "1797750085887-post-it-note",
+    "slug": "the-sticky-accident-that-refused-to-stick",
+    "date": "2026-12-20T07:01:25.887Z",
+    "joke": {
+      "joke": "My grandfather has the heart of a lion... and a lifetime ban from the local zoo.",
+      "setup": "My grandfather has the heart of a lion...",
+      "punchline": "...and a lifetime ban from the local zoo.",
+      "comedian": "Traditional",
+      "year": "20th Century",
+      "context": "This timeless one-liner subverts a classic, sentimental idiom into an absurd visual punchline with brilliant misdirection. It is widely celebrated as a masterclass in economic joke-writing because it delivers a massive comedic twist in just a few words."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?vintage%2C1970s%2Claboratory%2Coffice%2Cdesk"
+    ]
+  },
+  {
     "topic": "why lawyers wear black robes court history",
     "title": "The Accidental Funeral That Dressed Every Lawyer in Black",
     "category": "Professions",
