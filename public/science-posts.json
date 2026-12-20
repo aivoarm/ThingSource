@@ -1,5 +1,51 @@
 [
   {
+    "title": "NASA Calls for Bold Ideas to Build the Future of Small Spacecraft",
+    "summary": "NASA has launched a new funding initiative inviting researchers and innovators to develop groundbreaking technologies for small satellites, paving the way for the next generation of space exploration. This program aims to turn visionary early-stage concepts into space-ready tools that will make missions more efficient and affordable.",
+    "sections": [
+      {
+        "heading": "Powering the Future with Smaller Packages",
+        "content": "While massive rockets often steal the spotlight, small satellites—or 'smallsats'—are quietly revolutionizing how we study Earth and explore the cosmos. By inviting fresh collaborations through the SpaceTech REDDI 2026 initiative, NASA is looking for clever ways to pack powerful capabilities into much smaller frames."
+      },
+      {
+        "heading": "Bridging the Gap from Lab to Orbit",
+        "content": "Great ideas often stay trapped in academic laboratories due to a lack of resources and testing opportunities. This partnership program acts as a launchpad, providing the necessary support to transform theoretical innovations into tangible hardware that can survive the harsh environment of space."
+      }
+    ],
+    "funFacts": [
+      "Small satellites can range in size from a shoebox to a household refrigerator.",
+      "Despite their compact dimensions, modern smallsats can perform complex scientific measurements and communications tasks.",
+      "Early-stage innovation grants help mitigate the risks of high-tech space development by testing ideas while they are still on the drawing board."
+    ],
+    "originalTitle": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+    "originalUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+    "id": "1797751857683-ky6xx",
+    "date": "2026-12-20T07:30:57.683Z"
+  },
+  {
+    "title": "Living Nightlights: How Scientists Made Wood Glow in the Dark",
+    "summary": "By infusing ordinary blocks of wood with bioluminescent fungi, researchers have created a sustainable glowing material that could revolutionize eco-friendly lighting and design.",
+    "sections": [
+      {
+        "heading": "Harnessing Nature's Glow",
+        "content": "Just like fireflies and deep-sea creatures, certain species of fungi produce their own light through a natural chemical reaction. Scientists have discovered a way to coax this glowing magic into the very structure of wood, turning rigid timber into a living light source."
+      },
+      {
+        "heading": "Designing a Greener Future",
+        "content": "This innovative material offers a sustainable alternative to traditional electricity-powered lighting for niche decorative uses. Designers and eco-conscious creators can now envision everything from ambient wall panels to glowing jewelry crafted entirely from organic, renewable sources."
+      }
+    ],
+    "funFacts": [
+      "Some bioluminescent fungi glow continuously to attract insects that help spread their spores.",
+      "The glowing effect is completely self-sustaining as long as the fungus remains alive and healthy within the wood.",
+      "This technique opens up exciting possibilities for merging living ecosystems with interior architecture and fashion."
+    ],
+    "originalTitle": "Fungus-infused wood glows in the dark",
+    "originalUrl": "https://www.newscientist.com/article/2605303-fungus-infused-wood-glows-in-the-dark/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1797751859050-oun27",
+    "date": "2026-12-20T07:30:59.050Z"
+  },
+  {
     "title": "When Scorching Heat Meets Deluges: The New Climate Reality in East Asia",
     "summary": "A groundbreaking new study reveals that grueling heat waves followed immediately by torrential downpours are shifting from once-in-a-centuries anomalies to frequent hazards due to climate change. As global temperatures continue to rise, regions like the Korean Peninsula could face this punishing one-two weather punch every single decade.",
     "sections": [
