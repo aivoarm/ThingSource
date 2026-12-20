@@ -1,5 +1,23 @@
 [
   {
+    "country": "Switzerland",
+    "fact": {
+      "title": "The Underground Fortress Hotel of La Claustra",
+      "content": "Deep inside the Gotthard Massif lies La Claustra, a former secret military bunker buried 2,000 meters beneath the rock that has been converted into a luxury hotel. Completely hidden from the outside world, this subterranean retreat offers guests a unique alpine experience devoid of daylight, relying entirely on stone-carved chambers and atmospheric lighting."
+    },
+    "culture": {
+      "title": "Chalandamarz Spring Festival",
+      "content": "Rooted in ancient Roman agricultural traditions, Chalandamarz is celebrated every March 1st in the Engadine valley to drive away winter and welcome the spring. Local schoolchildren parade through villages cracking heavy whips, swinging massive cowbells, and singing traditional folk songs to awaken the dormant earth."
+    },
+    "news": {
+      "title": "Switzerland Leads Global Innovation Index for 16th Consecutive Year",
+      "content": "Switzerland has successfully retained its position as the world's most innovative nation, topping the Global Innovation Index. The country's ongoing success is driven by exceptional collaboration between research institutions and industry, alongside heavy investments in deep-tech and sustainable technologies.",
+      "url": "https://www.wipo.int/global-innovation-index"
+    },
+    "id": "1797752739126-switzerland",
+    "date": "2026-12-20T07:45:39.126Z"
+  },
+  {
     "country": "Mexico",
     "fact": {
       "title": "The Elphinstone Volcano Letter",
