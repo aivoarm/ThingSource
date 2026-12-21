@@ -1,5 +1,74 @@
 [
   {
+    "title": "Nature's Unexpected Shield: How Honeybee Semen Fights Off a Devastating Parasite",
+    "summary": "Scientists have discovered that male honeybees pack a powerful biochemical defense inside their seminal fluid to protect their colonies from a notorious, gut-destroying parasite. This surprising finding offers new hope in the ongoing battle to safeguard honeybee populations worldwide.",
+    "sections": [
+      {
+        "heading": "The Silent Threat to Global Hives",
+        "content": "For years, beekeepers and scientists have watched helplessly as a fungal parasite known as Nosema wreaks havoc on honeybee colonies. This microscopic invader targets the bee's digestive system, ultimately causing the insects to starve from the inside out and threatening global pollination networks."
+      },
+      {
+        "heading": "A Biochemical Armor in the Hive",
+        "content": "Researchers at UC Riverside have uncovered a remarkable twist of natural engineering: male honeybees produce protective acids directly within their seminal fluid. These natural compounds act as a chemical barrier, stopping the deadly parasite in its tracks and preventing it from spreading through the hive."
+      }
+    ],
+    "funFacts": [
+      "The newly discovered protective acids in bee semen act as a built-in pharmaceutical defense system for the colony.",
+      "Nosema parasites are notoriously difficult to treat, making this natural biological weapon a breakthrough for future beekeeping strategies.",
+      "Healthy honeybees are vital for pollinating roughly one-third of the human diet, making colony health a global economic and agricultural priority."
+    ],
+    "originalTitle": "Honeybee semen contains a secret weapon against a deadly parasite",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+    "id": "1797838258083-95tz2",
+    "date": "2026-12-21T07:30:58.083Z"
+  },
+  {
+    "title": "Chasing the Light: Capturing a Full Year of California Sunsets in One Frame",
+    "summary": "NASA's Astronomy Picture of the Day highlights a stunning composite image that maps the shifting dance of the sun across the horizon over the course of a year. By capturing a sunset from the exact same spot every week, this visual project reveals the rhythmic tilt of our planet in real time.",
+    "sections": [
+      {
+        "heading": "Mapping the Yearly Journey of the Sun",
+        "content": "Most of us notice that the sun sets in different places depending on the season, but seeing it all at once is mesmerizing. This unique photographic project stitches together a year of weekly sunsets from a single California viewpoint, creating a colorful, sweeping fan of light across the horizon."
+      },
+      {
+        "heading": "The Science Behind the Shift",
+        "content": "This shifting arc is a direct result of Earth's axial tilt as it orbits the sun. As our planet leans toward and away from our star throughout the year, the sunset point migrates north and south, framing the changing seasons in a predictable celestial pendulum."
+      }
+    ],
+    "funFacts": [
+      "The extreme ends of the sunset fan mark the winter and summer solstices.",
+      "NASA's Astronomy Picture of the Day (APOD) has featured a different cosmic image every single day since 1995.",
+      "Creating this type of composite image requires meticulous planning and a stationary camera setup maintained over 52 weeks."
+    ],
+    "originalTitle": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "id": "1797838259733-t1r0a",
+    "date": "2026-12-21T07:30:59.733Z"
+  },
+  {
+    "title": "How 540-Million-Year-Old 'Penis Worms' Are Rewriting the Rules of Evolution",
+    "summary": "Astonishingly well-preserved genetic blueprints from ancient marine worms are challenging long-held theories about how DNA drives the creation of new animal species. By looking half a billion years into the past, scientists are discovering that evolutionary innovation works quite differently than we once thought.",
+    "sections": [
+      {
+        "heading": "Time Capsule from the Dawn of Animals",
+        "content": "Deep in the fossil record, scientists found remarkably preserved specimens of ancient priapulid worms—colloquially known as penis worms due to their distinctive shape. These living fossils have remained largely unchanged for over half a billion years, acting as a direct biological window into the Cambrian explosion when complex animal life first emerged."
+      },
+      {
+        "heading": "Upending the Evolutionary Playbook",
+        "content": "For decades, biologists believed that major leaps in animal evolution were primarily driven by dramatic shifts and expansions in an organism's genetic code. However, analyzing the DNA of these ancient creatures revealed a surprising twist, showing that significant evolutionary change can happen without the massive genetic revamps scientists expected."
+      }
+    ],
+    "funFacts": [
+      "Despite their unfortunate common name, ancient penis worms were remarkably successful survivors of multiple mass extinction events.",
+      "The Cambrian explosion 540 million years ago was a massive evolutionary boom that birthed the ancestors of almost all modern animal groups.",
+      "Studying ancient genomes helps scientists understand not just where we came from, but how life adapts under extreme pressure."
+    ],
+    "originalTitle": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+    "id": "1797838261416-u7art",
+    "date": "2026-12-21T07:31:01.416Z"
+  },
+  {
     "title": "NASA Calls for Bold Ideas to Build the Future of Small Spacecraft",
     "summary": "NASA has launched a new funding initiative inviting researchers and innovators to develop groundbreaking technologies for small satellites, paving the way for the next generation of space exploration. This program aims to turn visionary early-stage concepts into space-ready tools that will make missions more efficient and affordable.",
     "sections": [
