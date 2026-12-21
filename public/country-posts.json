@@ -1,5 +1,23 @@
 [
   {
+    "country": "Costa Rica",
+    "fact": {
+      "title": "An Island Prison That Became a National Park",
+      "content": "Located about 50 kilometers off the Pacific coast, Isla del Coco (Coco Island) is a lush, uninhabited national park that served as the real-life inspiration for Jurassic Park. Historically used as a hideout for 17th-century pirates rumored to have buried vast treasures, it is now strictly protected as a marine sanctuary teeming with hammerhead sharks."
+    },
+    "culture": {
+      "title": "The Art of the Oxcart (Carreta Tica)",
+      "content": "Traditionally used to transport coffee beans from the mountains to coastal ports, brightly painted wooden oxcarts are a profound symbol of Costa Rican identity and craftsmanship. Each cart features unique, hand-painted geometric patterns and is designed to produce a specific musical chime when its wheels turn, earning the tradition UNESCO Intangible Cultural Heritage status."
+    },
+    "news": {
+      "title": "Costa Rica Named Top Destination to Visit for 2027",
+      "content": "Travel + Leisure has officially named Costa Rica as the world's best destination to visit for 2027 following evaluations of global travel editors. Driven by robust international air arrivals exceeding 2.2 million travelers, the country continues to successfully blend world-class ecotourism with deep-rooted environmental conservation.",
+      "url": "https://ticotimes.net/2026/12/02/costa-rica-named-a-must-visit-destination-for-2027"
+    },
+    "id": "1797839140147-costa-rica",
+    "date": "2026-12-21T07:45:40.147Z"
+  },
+  {
     "country": "Switzerland",
     "fact": {
       "title": "The Underground Fortress Hotel of La Claustra",
