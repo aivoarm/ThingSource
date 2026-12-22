@@ -1,5 +1,23 @@
 [
   {
+    "country": "Morocco",
+    "fact": {
+      "title": "The Subterranean Engineering of Khettarat",
+      "content": "Beneath the arid plains of southeastern Morocco lies an ancient, ingenious underground irrigation network known as khettarat. Developed centuries ago to combat water scarcity, this system uses gravity and a series of vertical shafts to channel melted snow and mountain water from the Atlas foothills across miles of desert without loss from evaporation."
+    },
+    "culture": {
+      "title": "The Craft of Traditional Moroccan Zellige",
+      "content": "Zellige refers to the intricate, hand-cut geometric mosaic tilework that adorns Morocco's historic fountains, mosques, and palaces. Master artisans, known as Maallems, spend years perfecting the chisel technique required to shape glazed terracotta tiles into complex mathematical patterns without the use of modern measurements."
+    },
+    "news": {
+      "title": "Morocco Tops African Attractiveness and Innovation Rankings",
+      "content": "A prominent report by the Institut Amadeus has ranked Morocco at the forefront of African attractiveness and innovation indices for 2026. The recognition highlights the country's strategic economic diversification, growing technological integration, and stable investment climate.",
+      "url": "https://www.moroccoworldnews.com/2026/12/369794/morocco-tops-african-attractiveness-innovation-rankings-in-2026-report"
+    },
+    "id": "1797925541866-morocco",
+    "date": "2026-12-22T07:45:41.866Z"
+  },
+  {
     "country": "Costa Rica",
     "fact": {
       "title": "An Island Prison That Became a National Park",
