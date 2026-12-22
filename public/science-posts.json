@@ -1,5 +1,74 @@
 [
   {
+    "title": "The Secret Menu That Could Save the World's Honeybees",
+    "summary": "Researchers have unlocked the nutritional code for honeybees, discovering that a balanced diet can skyrocket colony growth and dramatically slash winter mortality rates.",
+    "sections": [
+      {
+        "heading": "Unlocking the Bee's Nutritional Code",
+        "content": "Just like humans need a balanced diet to thrive, honeybees require a specific mix of nutrients found in pollen to raise healthy offspring. By identifying and supplying missing dietary components, scientists watched in amazement as colonies successfully raised up to 15 times more developing young."
+      },
+      {
+        "heading": "A Lifeline for Winter Survival",
+        "content": "The benefits of this upgraded menu extend far beyond the warm summer months. Recent field trials using a specially formulated bee feed nearly halved the number of colonies lost during the harsh winter, offering a powerful new tool to protect these vital pollinators."
+      }
+    ],
+    "funFacts": [
+      "Honeybee colonies can multiply their brood production up to 15-fold when given the right nutritional balance.",
+      "Targeted feeding trials showed nearly a 50% reduction in winter colony losses.",
+      "Better nutrition directly strengthens the immune systems and resilience of entire hives."
+    ],
+    "originalTitle": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "id": "1797924658481-zlcni",
+    "date": "2026-12-22T07:30:58.481Z"
+  },
+  {
+    "title": "The Genetic Minimalist: Meet the Bizarre Worm That Deletes Over Half Its Own DNA",
+    "summary": "Scientists have discovered a remarkable worm that systematically shreds and discards 61% of its genetic code during early development, keeping the full blueprint safe in just two specialized cells. This extreme biological editing trick could soon inspire revolutionary new tools for human medicine and biotechnology.",
+    "sections": [
+      {
+        "heading": "An Extreme Genetic Makeover",
+        "content": "Imagine writing a massive instruction manual for building a house, only to throw away nearly two-thirds of the pages right before construction begins. That is essentially what this bizarre worm does, jettisoning a staggering 61% of its DNA as it grows from an embryo into an adult. Despite losing the majority of its genetic library, the creature develops and functions completely normally."
+      },
+      {
+        "heading": "Unlocking Future Biotech Tools",
+        "content": "Nature is the ultimate engineer, and this radical editing process suggests there are sophisticated ways to manipulate genomes that humans have not yet invented. By studying how this worm so precisely cuts and discards unwanted DNA, researchers hope to engineer powerful new genome-editing technologies. This could eventually lead to advanced treatments for genetic disorders by showing us how to rewrite our own biological code with unprecedented precision."
+      }
+    ],
+    "funFacts": [
+      "The worm manages to preserve its complete, original genome in just two isolated cells.",
+      "Throwing away most of its DNA actually helps the worm streamline its body for adult life.",
+      "Decoding this natural shredding mechanism could lead to breakthroughs that make modern gene-editing tools like CRISPR look rudimentary."
+    ],
+    "originalTitle": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+    "id": "1797924660295-52hna",
+    "date": "2026-12-22T07:31:00.295Z"
+  },
+  {
+    "title": "Why a Record-Breaking Antarctic Ozone Hole Doesn't Spell Doom for Earth's Recovery",
+    "summary": "A massive ozone hole has recently ballooned over Antarctica, driven by intense atmospheric winds, yet satellite data proves the planet's protective shield is still on its long-term path to recovery.",
+    "sections": [
+      {
+        "heading": "The Engine Behind the Expansion",
+        "content": "Think of the polar vortex as an atmospheric whirlwind that traps frigid air high above the South Pole, creating the ideal conditions for ozone destruction. This year, that swirling vortex proved to be unusually powerful and persistent, stretching the ozone gap to one of its largest sizes in nearly five decades."
+      },
+      {
+        "heading": "A Global Success Story Still on Track",
+        "content": "While a giant hole sounds alarming, scientists emphasize that this year's ballooning size is driven by temporary weather dynamics rather than a failure of environmental policies. Thanks to the global ban on harmful chemicals implemented decades ago, the ozone layer's overall healing process remains remarkably steady and reassuring."
+      }
+    ],
+    "funFacts": [
+      "The ozone layer acts as Earth's natural sunscreen, absorbing harmful ultraviolet radiation from the sun.",
+      "The ozone hole is not actually a void, but rather a heavily depleted region of the ozone layer that forms seasonally.",
+      "Global cooperation through the 1987 Montreal Protocol remains one of the most successful environmental treaties in history."
+    ],
+    "originalTitle": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+    "id": "1797924661894-5woeg",
+    "date": "2026-12-22T07:31:01.894Z"
+  },
+  {
     "title": "Nature's Unexpected Shield: How Honeybee Semen Fights Off a Devastating Parasite",
     "summary": "Scientists have discovered that male honeybees pack a powerful biochemical defense inside their seminal fluid to protect their colonies from a notorious, gut-destroying parasite. This surprising finding offers new hope in the ongoing battle to safeguard honeybee populations worldwide.",
     "sections": [
