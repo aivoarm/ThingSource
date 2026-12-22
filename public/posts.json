@@ -1,5 +1,55 @@
 [
   {
+    "topic": "the Coriolis effect",
+    "title": "The Accidental Physics of Waterwheels: The Surprising Origin of the Coriolis Effect",
+    "category": "Science & Phenomena",
+    "summary": "Though it dictates the grand spin of hurricanes and ocean currents, the famous formula for the Coriolis effect was originally derived in 1835 to calculate the efficiency of industrial waterwheels.",
+    "sections": [
+      {
+        "heading": "From Industrial Machinery to Global Motion",
+        "content": "When French engineer and mathematician Gaspard-Gustave de Coriolis published his landmark paper in 1835, he wasn't thinking about meteorology, typhoons, or artillery shells. His primary obsession was optimizing industrial machinery, specifically how energy is transferred within rotating systems like waterwheels and factory gears. In attempting to account for friction and relative motion in rotating frames, he mathematically captured the inertial deflection that would later bear his name."
+      },
+      {
+        "heading": "The Persistent Myth of the Bathtub Drain",
+        "content": "Despite its grand planetary reputation, a pervasive modern myth claims that the Coriolis effect determines the direction water spins down a household sink or bathtub drain. In reality, the scale of a domestic basin is far too small and the Earth's rotation far too weak to overcome initial water currents, container asymmetry, or residual sloshing. The direction your bathwater drains is dictated entirely by its initial turbulence and geometry, long before the Coriolis force ever gets a vote."
+      }
+    ],
+    "funFacts": [
+      "Long before Gaspard-Gustave de Coriolis published his 1835 mathematical proof, early versions of the deflection phenomenon had already been discussed by Italian scientists like Giovanni Battista Riccioli and even hinted at by Galileo Galilei in 1632.",
+      "While the Coriolis force alters the trajectory of moving objects and large weather systems, it actually performs zero physical work because the force vector is always perpendicular to the object's direction of movement.",
+      "Just as understanding the hidden mechanics behind physical phenomena changes how we see the world, mastering new skills gets easier when you uncover the right framework—explore clever ways to expand your mind and vocabulary over at slang.armanayva.com."
+    ],
+    "imageKeywords": [
+      "19th century French engineering drawing waterwheel",
+      "antique brass astrolabe and rotating globe"
+    ],
+    "wikiKeywords": "Gaspard-Gustave de Coriolis",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Gaspard-Gustave_de_Coriolis",
+      "https://www.nsf.gov/discoveries/disc_summ.jsp?cntn_id=111427"
+    ],
+    "positiveThought": "Growth rarely happens in a sudden, dramatic leap; it accumulates quietly in the unglamorous hours of paying attention. Be patient with the quiet spaces where your understanding is silently rearranging itself.",
+    "portugalFact": {
+      "title": "The Royal Train of Dom Carlos",
+      "content": "Housed in the National Railway Museum in Entroncamento, the royal train built for King Dom Carlos I in 1890 features luxurious interiors complete with a bedroom and a primitive bathroom. It stands as a magnificent time capsule of 19th-century European monarchy travel, capturing an era when locomotives functioned as moving palaces."
+    },
+    "aiSource": "Gemini",
+    "id": "1797922890267-the-coriolis-effect",
+    "slug": "the-accidental-physics-of-waterwheels-the-surprising-origin-",
+    "date": "2026-12-22T07:01:30.268Z",
+    "joke": {
+      "joke": "Take my wife — please.",
+      "setup": "Take my wife",
+      "punchline": "please.",
+      "comedian": "Henny Youngman",
+      "year": "1930s",
+      "context": "This legendary one-liner is widely considered the signature joke of the Vaudeville era and established Henny Youngman as the undisputed 'King of the One-Liners.' Its brilliant subversion turns a standard insult-comic trope into a polite, self-deprecating plea that instantly defined mid-century American stand-up."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?19th%2Ccentury%2Cfrench%2Cengineering%2Cdrawing%2Cwaterwheel"
+    ]
+  },
+  {
     "topic": "the golden ratio",
     "title": "The Divine Proportion Trap: How an Ancient Geometry Problem Became Modern Pop-Culture Magic",
     "category": "Concepts",
