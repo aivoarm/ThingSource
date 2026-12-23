@@ -1,5 +1,23 @@
 [
   {
+    "country": "Australia",
+    "fact": {
+      "title": "The World's Longest Fence",
+      "content": "Stretching an astonishing 5,614 kilometers across the Australian outback, the Dingo Fence is one of the longest physical structures on Earth. Originally built to protect southeast Queensland's sheep flocks from predators, it is longer than the Great Wall of China when measured continuously."
+    },
+    "culture": {
+      "title": "The Magic of Fairy Bread",
+      "content": "A staple of children's birthday parties across the country, Fairy Bread is a uniquely simple and beloved Australian treat consisting of white bread spread with butter and completely covered in multicolored sugar sprinkles, known locally as 'hundreds and thousands'. Traditionally sliced into neat triangles, this iconic snack has delighted generations of Aussies since the 1920s."
+    },
+    "news": {
+      "title": "Platypuses Return to Sydney's Royal National Park",
+      "content": "Conservationists are celebrating a major environmental milestone after platypuses successfully returned and began breeding in Sydney's Royal National Park following a 50-year absence. A dedicated translocation project has established a thriving local population, signaling a hopeful win for native Australian wildlife restoration efforts.",
+      "url": "https://www.wwf.org.au/news/2026/thank-you-for-everything-youve-done-for-nature-in-2026"
+    },
+    "id": "1798011940592-australia",
+    "date": "2026-12-23T07:45:40.592Z"
+  },
+  {
     "country": "Morocco",
     "fact": {
       "title": "The Subterranean Engineering of Khettarat",
