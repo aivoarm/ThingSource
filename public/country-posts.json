@@ -1,5 +1,23 @@
 [
   {
+    "country": "Japan",
+    "fact": {
+      "title": "The Underground Rivers and Hidden Waterways of Tokyo",
+      "content": "Beneath the hyper-modern neon streets of Tokyo lies an intricate, hidden network of hundreds of buried rivers and natural streams. Many of these historical waterways were paved over or channeled underground to accommodate rapid urban expansion ahead of the 1964 Tokyo Olympics, yet their paths still quietly dictate the city's winding alleys and neighborhood boundaries."
+    },
+    "culture": {
+      "title": "Toji (Winter Solstice) Yuzu Baths",
+      "content": "On Toji, the winter solstice, people across Japan traditionallly submerge whole or sliced yuzu citrus fruits into hot bathtub water. This fragrant ritual is believed to ward off winter colds, invigorate the body, and bring good luck and prosperity for the coming year."
+    },
+    "news": {
+      "title": "Japan Named Top Global Destination in World Economic Forum Tourism Index",
+      "content": "Japan has claimed the number one ranking in the World Economic Forum's latest Travel & Tourism Development Index, reflecting its immense global appeal. The milestone highlights the country's rich cultural heritage, safety, and infrastructure, even as authorities work to promote regional destinations to balance traveler distribution.",
+      "url": "https://www.timeout.com/tokyo/news/japan-ranked-as-the-best-country-in-the-world-for-travel-and-tourism-093026"
+    },
+    "id": "1798098340230-japan",
+    "date": "2026-12-24T07:45:40.230Z"
+  },
+  {
     "country": "Australia",
     "fact": {
       "title": "The World's Longest Fence",
