@@ -1,5 +1,74 @@
 [
   {
+    "title": "Swimming Contagions: Scientists Discover Cancer That Spreads Between Fish Like a Parasite",
+    "summary": "Researchers have uncovered a bizarre, contagious cancer that passes directly between catfish, challenging our fundamental understanding of how the disease works. This rare finding suggests that transmissible cancers may be far more common in the natural world than we ever imagined.",
+    "sections": [
+      {
+        "heading": "When Cancer Acts Like a Virus",
+        "content": "Normally, cancer is a localized breakdown within a single body, dying with its host and unable to jump to another individual. However, in this newly discovered phenomenon, living tumor cells detach and float through the water, effectively behaving like infectious parasites that can colonize a new host. It transforms a non-communicable disease into something that spreads through contact, much like a common cold."
+      },
+      {
+        "heading": "An Ancient and Widespread Mystery",
+        "content": "Genetic analysis reveals that this unusual aquatic cancer has likely been lurking in the water for centuries, quietly passing from fish to fish over generations. By proving that contagious cancers exist beyond the famous examples of Tasmanian devils and dogs, this discovery opens up new avenues for understanding the surprising evolutionary strategies of disease."
+      }
+    ],
+    "funFacts": [
+      "Most cancers are strictly tied to the individual they originate in and cannot survive outside that specific body.",
+      "Contagious cancers are exceptionally rare in nature, with only a few other known examples in mammals like Tasmanian devils and dogs.",
+      "This discovery hints that marine and aquatic environments might hide many more undiscovered transmissible diseases."
+    ],
+    "originalTitle": "A bizarre contagious cancer is spreading from fish to fish",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+    "id": "1798183859999-iff1y",
+    "date": "2026-12-25T07:30:59.999Z"
+  },
+  {
+    "title": "Rethinking the Cat-Eye: Why Do Some Animals Have Vertical Pupils?",
+    "summary": "A massive new study of over 700 mammal species challenges long-held beliefs about why certain animals evolved slit-like eyes, forcing scientists to look beyond simple light protection and hunting tactics.",
+    "sections": [
+      {
+        "heading": "Upending Old Assumptions",
+        "content": "For decades, biology textbooks taught that vertical pupils acted like natural window blinds to protect nocturnal animals from blinding daylight, or helped ambush predators gauge distances. However, analyzing a vast database of more than 700 mammal species revealed little evidence to support these classic theories. Instead of fitting neatly into our previous boxes, the distribution of vertical pupils across the animal kingdom points toward a much more complex evolutionary puzzle."
+      },
+      {
+        "heading": "Searching for a New Answer",
+        "content": "Because the old explanations no longer hold up under the weight of extensive data, researchers are now heading back to the drawing board to uncover the true advantages of slit-shaped eyes. Solving this mystery could reveal entirely new ways that different species interact with their visual environments, from navigating dark terrain to spotting hidden threats. As scientists continue to test fresh hypotheses, our understanding of nature's diverse optical designs is getting a much-needed upgrade."
+      }
+    ],
+    "funFacts": [
+      "The study analyzed eye shapes across a staggering total of more than 700 distinct mammal species.",
+      "Previous theories heavily linked vertical pupils to ambush predators like domestic cats and foxes.",
+      "Researchers are now exploring alternative evolutionary pressures to explain why slit pupils developed in the first place."
+    ],
+    "originalTitle": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
+    "originalUrl": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+    "id": "1798183861947-0cnkt",
+    "date": "2026-12-25T07:31:01.947Z"
+  },
+  {
+    "title": "How a Five-Minute Chat with AI Can Change Your Mind",
+    "summary": "A brief conversation with an artificial intelligence chatbot successfully convinced nearly one-third of participants to abandon a deeply held false belief. This surprising finding reveals just how easily our perspectives can shift when engaging with advanced conversational technology.",
+    "sections": [
+      {
+        "heading": "The Power of a Quick Conversation",
+        "content": "Researchers discovered that spending just five minutes talking to an AI was enough to rattle long-held misconceptions. Instead of stubborn resistance, participants showed a remarkable openness to new information when delivered in a personalized, conversational format."
+      },
+      {
+        "heading": "The Human Illusion",
+        "content": "Interestingly, the chatbot proved most persuasive when participants believed they were speaking with a real human expert. This highlights how human-like presentation dramatically boosts trust and shifts our willingness to reconsider what we think we know."
+      }
+    ],
+    "funFacts": [
+      "Nearly 30% of participants abandoned a false belief after a single brief interaction.",
+      "The AI used tailored arguments based on the individual's specific viewpoints to achieve these results.",
+      "People were significantly more persuaded when they thought the AI was actually a human expert."
+    ],
+    "originalTitle": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "id": "1798183863382-z2ovs",
+    "date": "2026-12-25T07:31:03.382Z"
+  },
+  {
     "title": "Time-Capsule Moon Rocks Reveal a Cosmic Secret Hidden Since 1972",
     "summary": "Scientists analyzing pristine lunar samples brought back by Apollo 17 have uncovered a bizarre sulfur signature that exists nowhere on Earth. This microscopic chemical clue might finally unlock the violent origin story of our Moon and its long-lost ancient atmosphere.",
     "sections": [
