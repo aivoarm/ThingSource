@@ -1,5 +1,23 @@
 [
   {
+    "country": "Netherlands",
+    "fact": {
+      "title": "The International Court Built on a Swamp of Peace",
+      "content": "The famous Peace Palace in The Hague—which houses the International Court of Justice—had to be constructed using thousands of wooden piles driven deep into unstable, marshy soil. Completed in 1913, this architectural marvel is surrounded by a sprawling landscape garden that features trees and stones donated by nations worldwide as symbols of global harmony."
+    },
+    "culture": {
+      "title": "The Comfort and History of Stamppot",
+      "content": "Stamppot is a quintessential Dutch winter comfort food made by mashing starchy potatoes together with various vegetables, such as kale, carrots, or sauerkraut. Traditionally served with a large smoked sausage (rookworst) and a well of gravy in the center, this hearty dish dates back centuries as an ingenious way to keep warm and nourished through cold northern European winters."
+    },
+    "news": {
+      "title": "The Netherlands Tops Global Index for Quality of Life",
+      "content": "The Netherlands secured the number one spot globally in Numbeo's Quality of Life Index. Ranking high for its robust healthcare infrastructure, economic stability, and efficient public transportation, several Dutch cities—including The Hague and Utrecht—also dominated the top tier of individual urban livability rankings.",
+      "url": "https://www.iamexpat.nl/expat-info/dutch-expat-news/netherlands-tops-2026-ranking-best-quality-life"
+    },
+    "id": "1798184741854-netherlands",
+    "date": "2026-12-25T07:45:41.854Z"
+  },
+  {
     "country": "Japan",
     "fact": {
       "title": "The Underground Rivers and Hidden Waterways of Tokyo",
