@@ -1,5 +1,23 @@
 [
   {
+    "country": "Canada",
+    "fact": {
+      "title": "The Magnetic Pole's Great Northern Migration",
+      "content": "For centuries, Canada hosted the North Magnetic Pole, which historically lay within its northern Arctic territories. However, due to molten iron fluid shifts in Earth's outer core, the magnetic pole has been racing away from Canada's shores toward Siberia at speeds up to 40 miles a year."
+    },
+    "culture": {
+      "title": "The Sweet Art of Tapping Maple Taffy on Snow",
+      "content": "A beloved late-winter tradition known as 'tire sur la neige' involves boiling down fresh maple syrup into a hot, concentrated concentration and pouring it directly over clean, packed snow. Once it cools into a chewy, semi-solid caramel taffy, participants roll it onto a wooden stick to enjoy a quintessential taste of spring."
+    },
+    "news": {
+      "title": "Opening of the Landmark Gordie Howe International Bridge",
+      "content": "The long-awaited Gordie Howe International Bridge officially opened to traffic, marking the first new direct crossing between Ontario and Michigan in over sixty years. Connecting Windsor to Detroit, the state-of-the-art cable-stayed bridge stands as North America's longest of its kind, streamlining binational travel and freight movement.",
+      "url": "https://www.goodnewsnetwork.org/canada-archives/"
+    },
+    "id": "1798271141680-canada",
+    "date": "2026-12-26T07:45:41.680Z"
+  },
+  {
     "country": "Netherlands",
     "fact": {
       "title": "The International Court Built on a Swamp of Peace",
