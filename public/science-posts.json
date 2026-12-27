@@ -1,5 +1,74 @@
 [
   {
+    "title": "Pristine Apollo Moon Rocks Reveal a Cosmic Mystery Hidden for Decades",
+    "summary": "Scientists analyzing lunar samples sealed during the 1972 Apollo 17 mission have discovered a unique sulfur signature completely unlike anything found on Earth. This unexpected chemical clue could finally unlock secrets about the Moon's ancient atmosphere and the colossal planetary collision that birthed it.",
+    "sections": [
+      {
+        "heading": "Time Capsules from the Apollo Era",
+        "content": "When astronauts collected rocks from the lunar surface over fifty years ago, they stored them in vacuum-sealed containers to protect them from Earth's contaminating atmosphere. Modern technology has finally allowed researchers to examine these pristine samples with unprecedented precision, revealing hidden chemical fingerprints. Among these discoveries is a peculiar sulfur isotope ratio that defies standard planetary models."
+      },
+      {
+        "heading": "Clues to a Violent Birth",
+        "content": "Most scientists believe the Moon formed billions of years ago when a Mars-sized body crashed into the young Earth, merging debris into our cosmic neighbor. The strange sulfur signature discovered in these rocks may act as a chemical time capsule from that catastrophic impact. By decoding these signals, researchers hope to reconstruct the chaotic environment of the early solar system."
+      }
+    ],
+    "funFacts": [
+      "The Apollo 17 mission in December 1972 was the final crewed landing of NASA's Apollo program.",
+      "Some lunar samples were intentionally left sealed for decades so future generations could study them with advanced technology.",
+      "Sulfur isotopes act like chemical fingerprints, helping scientists trace the origin and history of planetary materials."
+    ],
+    "originalTitle": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+    "id": "1798356658692-6bwp3",
+    "date": "2026-12-27T07:30:58.692Z"
+  },
+  {
+    "title": "How a Five-Minute Chat with AI Can Change Your Mind",
+    "summary": "Recent research reveals that a brief conversation with an artificial intelligence chatbot can successfully dismantle deeply held false beliefs in nearly a third of people. Even more surprisingly, the AI was most persuasive when participants believed they were speaking to a human expert.",
+    "sections": [
+      {
+        "heading": "The Power of a Brief Conversation",
+        "content": "Researchers discovered that just five minutes of dialogue with an AI system is enough to significantly shift a person's perspective on contentious or incorrect notions. By leveraging vast amounts of information and tailoring arguments in real-time, the technology can gently guide individuals toward factual accuracy."
+      },
+      {
+        "heading": "The Illusion of Human Expertise",
+        "content": "Interestingly, the study found that persuasion levels spiked when users thought a human was behind the screen rather than a machine. This suggests that our inherent trust in human authority heavily influences how readily we accept new information, regardless of the source's actual identity."
+      }
+    ],
+    "funFacts": [
+      "Nearly one in three participants completely abandoned a false belief after the short interaction.",
+      "The experiment highlights both the incredible potential and the hidden risks of AI as a tool for mass communication.",
+      "People were notably more skeptical of arguments explicitly labeled as coming from an artificial intelligence."
+    ],
+    "originalTitle": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+    "originalUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+    "id": "1798356660163-fof9x",
+    "date": "2026-12-27T07:31:00.163Z"
+  },
+  {
+    "title": "Meet the Celestial Snow Angel: NASA's Cosmic Holiday Masterpiece",
+    "summary": "NASA's Astronomy Picture of the Day showcases the stunning star-forming region S106, a cosmic cloud shaped like a giant celestial angel. This breathtaking image reveals the dynamic interplay between newborn stars and the glowing interstellar gas surrounding them.",
+    "sections": [
+      {
+        "heading": "Sculpting the Cosmos",
+        "content": "Deep in space, a massive newborn star acts as a cosmic sculptor, heating surrounding gas and carving out two glowing, wing-like cavities. This dramatic energetic outflow creates the unmistakable, wing-shaped silhouette of a snow angel frozen in the dark expanse of space."
+      },
+      {
+        "heading": "A Window Into Star Birth",
+        "content": "Regions like S106 serve as natural laboratories where astronomers can witness the raw, chaotic processes of stellar creation up close. By studying how young stars interact with their birth clouds, scientists gain vital clues about how our own solar system formed billions of years ago."
+      }
+    ],
+    "funFacts": [
+      "S106 is officially cataloged as Sharpless 106 and sits thousands of light-years away from Earth.",
+      "The glowing blue wings are made of hydrogen gas energized by intense radiation from the central star.",
+      "NASA's Astronomy Picture of the Day (APOD) is one of the internet's longest-running and most popular daily science features."
+    ],
+    "originalTitle": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+    "originalUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "id": "1798356661772-76743",
+    "date": "2026-12-27T07:31:01.772Z"
+  },
+  {
     "title": "The Biological Blueprint: How Genes Keep a Diary of Past Stress",
     "summary": "Scientists have discovered that certain genes possess a form of cellular memory, allowing them to react much faster when encountering familiar environmental threats like extreme heat. This breakthrough not only reshapes our understanding of genetics but also opens exciting possibilities for helping organisms adapt to a changing climate.",
     "sections": [
