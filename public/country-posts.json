@@ -1,5 +1,23 @@
 [
   {
+    "country": "Scotland",
+    "fact": {
+      "title": "The Oldest Tree in Europe Roots Deep in Perthshire",
+      "content": "Nestled in the churchyard of Fortingall in Perthshire stands the Fortingall Yew, a remarkably ancient tree estimated to be between 2,000 and 5,000 years old. Believed by many experts to be one of the oldest living organisms in Europe, this botanical survivor has witnessed millennia of human history unfold around its massive, split trunk."
+    },
+    "culture": {
+      "title": "The Warm Hearth of Traditional Scottish Cranachan",
+      "content": "Cranachan is Scotland's quintessential celebratory dessert, tracing its origins back to a simple breakfast dish of toasted oatmeal mixed with local berries. Over time, it evolved into a rich layering of fresh raspberries, honey, double cream, and a generous splash of Highland whisky served traditionally from glass dishes."
+    },
+    "news": {
+      "title": "First Minister Hails Remarkable 2026 for Scottish Communities and Sport",
+      "content": "Reflecting on the achievements of the past year, First Minister John Swinney highlighted Scotland's thriving cultural milestones and international sporting moments. The year brought widespread community pride through major events and continued investments in family support and sustainable regional projects.",
+      "url": "https://www.gov.scot/news/first-minister-hails-remarkable-2026/"
+    },
+    "id": "1798357541231-scotland",
+    "date": "2026-12-27T07:45:41.231Z"
+  },
+  {
     "country": "Canada",
     "fact": {
       "title": "The Magnetic Pole's Great Northern Migration",
