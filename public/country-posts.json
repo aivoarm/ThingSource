@@ -1,5 +1,23 @@
 [
   {
+    "country": "Iceland",
+    "fact": {
+      "title": "The Elfin Infrastructure and Hidden People",
+      "content": "Icelandic culture maintains a deeply ingrained folkloric respect for hidden people, or 'Huldufólk,' to the extent that major road construction and civil engineering projects have occasionally been rerouted or delayed to avoid disturbing designated elf rocks and traditional elf habitats."
+    },
+    "culture": {
+      "title": "Súkkulaði og Rjómi (The Art of Icelandic Hot Chocolate)",
+      "content": "Icelandic hot chocolate is a rich, comforting staple deeply tied to the nation's cozy café culture, traditionally served piping hot and generously topped with a mountain of whipped cream and a side of homemade whipped marshmallows. It serves as an essential social ritual for beating back the chill of the long winter months."
+    },
+    "news": {
+      "title": "Iceland and Norway Anticipate a Flourishing Winter Aurora Season",
+      "content": "Tourism operators across Iceland have reported an enthusiastic surge in winter bookings as sustained solar activity continues to provide magnificent Northern Lights displays. Air transport capacity at Keflavík Airport has expanded significantly to welcome travelers eager to witness the Arctic skies.",
+      "url": "https://tradersunion.com/news/all-news/iceland-and-norway-anticipate-a-strong-winter-for-aurora-tourism/"
+    },
+    "id": "1798443941424-iceland",
+    "date": "2026-12-28T07:45:41.424Z"
+  },
+  {
     "country": "Scotland",
     "fact": {
       "title": "The Oldest Tree in Europe Roots Deep in Perthshire",
