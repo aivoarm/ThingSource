@@ -1,5 +1,74 @@
 [
   {
+    "title": "The Looming Clash: Is Artificial Intelligence About to Break the Internet's Secret Codes?",
+    "summary": "As artificial intelligence grows increasingly powerful, experts warn it could soon unravel the advanced encryption that keeps our online banking, private messages, and global secrets safe. With a critical deadline looming around 2027, cybersecurity experts are racing to upgrade our digital defenses before AI learns how to pick every lock on the web.",
+    "sections": [
+      {
+        "heading": "How Encryption Keeps Our Digital Lives Safe",
+        "content": "Imagine locking your most sensitive personal letters inside a titanium vault that would take a supercomputer thousands of years to pick. That is essentially what modern encryption does, scrambling our digital communications into unreadable gibberish using complex mathematical puzzles. Because traditional computers are too slow to guess the combinations, our online transactions and private chats remain secure."
+      },
+      {
+        "heading": "Why Artificial Intelligence Changes the Game",
+        "content": "Unlike older machines that must painstakingly test every possible combination one by one, modern AI excels at recognizing hidden patterns and shortcuts in massive datasets. Researchers fear that this intuitive problem-solving ability will allow algorithms to bypass traditional security measures in a fraction of the time. By 2027, the computing power and intelligence required to crack these digital vaults could finally become a reality."
+      }
+    ],
+    "funFacts": [
+      "Most of the secure websites you visit every day rely on mathematical problems involving massive prime numbers that even supercomputers struggle to factor.",
+      "The 2027 timeline highlights a critical tipping point where AI advancements intersect with emerging quantum computing threats.",
+      "Cybersecurity experts are already developing a new generation of 'quantum-resistant' encryption designed to baffle even the smartest future algorithms."
+    ],
+    "originalTitle": "AI vs encryption – will our data be safe in 2027?",
+    "originalUrl": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1798443060280-234ai",
+    "date": "2026-12-28T07:31:00.280Z"
+  },
+  {
+    "title": "The Ultimate Social Media Experiment: Will a Ban Really Save Kids' Mental Health?",
+    "summary": "As concerns mount over the impact of digital platforms on youth, a landmark scientific study is finally putting the social media ban theory to the test. By 2027, the results could fundamentally change how we raise the digital generation.",
+    "sections": [
+      {
+        "heading": "Cutting Through the Noise with Science",
+        "content": "For years, experts and parents have debated whether endless scrolling is quietly damaging the mental well-being of young people. Until now, most research has relied on surveys and observations, making it difficult to prove whether social media is the actual culprit or just a convenient scapegoat."
+      },
+      {
+        "heading": "The Gold Standard of Research",
+        "content": "Researchers are launching the world's first randomized trial—the gold standard of science—to definitively answer this question by observing the real-world effects of removing social media entirely. By comparing groups with and without digital access, the upcoming 2027 results will cut through the speculation to reveal the unvarnished truth."
+      }
+    ],
+    "funFacts": [
+      "Randomized trials are considered the most reliable method in science because they eliminate outside biases and prove cause-and-effect.",
+      "The findings are expected to heavily influence future school policies, parenting strategies, and potential government regulations on tech companies.",
+      "The results are slated to be released in 2027, giving families and policymakers a definitive roadmap for the digital age."
+    ],
+    "originalTitle": "We&#8217;ll soon find out if banning social media boosts children&#8217;s mental health",
+    "originalUrl": "https://www.newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1798443062211-jli24",
+    "date": "2026-12-28T07:31:02.211Z"
+  },
+  {
+    "title": "Sun, Sand, and Sweats: Brazil's Scorching Christmas Heat Wave",
+    "summary": "Millions of Brazilians swapped traditional winter imagery for the beach on Christmas Day, enduring a brutal heat wave that forced public health officials to issue urgent safety warnings. Instead of gathering around cozy fireplaces, residents sought relief in the ocean as extreme temperatures rewritten seasonal norms.",
+    "sections": [
+      {
+        "heading": "A Summer Christmas Under Siege",
+        "content": "While much of the Northern Hemisphere associates December with snow and chill, Brazil's southern hemisphere location means Christmas falls right in the peak of summer. However, this year's weather went far beyond normal seasonal warmth, pushing thermometers to punishing levels that overwhelmed public spaces. Major metropolitan areas saw crowds flocking to coastal shores in a desperate bid to escape the stifling ambient heat."
+      },
+      {
+        "heading": "Public Health on High Alert",
+        "content": "Extreme temperature spikes of this magnitude are more than just uncomfortable; they pose serious health risks, particularly for vulnerable populations like the elderly and young children. Local authorities responded by activating emergency protocols and issuing public safety advisories on hydration and sun protection. These recurring severe weather events highlight how rapidly shifting global climate patterns are transforming everyday seasonal experiences."
+      }
+    ],
+    "funFacts": [
+      "Because Brazil is in the Southern Hemisphere, December marks the official beginning of summer rather than winter.",
+      "Extreme urban heat waves are frequently intensified by the 'urban heat island' effect, where concrete and asphalt absorb and retain solar radiation.",
+      "Health officials during severe heat waves consistently advise increasing fluid intake and avoiding strenuous outdoor activities during peak afternoon hours."
+    ],
+    "originalTitle": "Brazil swelters under intense Christmas Day heat wave",
+    "originalUrl": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+    "id": "1798443064857-35qtd",
+    "date": "2026-12-28T07:31:04.857Z"
+  },
+  {
     "title": "Pristine Apollo Moon Rocks Reveal a Cosmic Mystery Hidden for Decades",
     "summary": "Scientists analyzing lunar samples sealed during the 1972 Apollo 17 mission have discovered a unique sulfur signature completely unlike anything found on Earth. This unexpected chemical clue could finally unlock secrets about the Moon's ancient atmosphere and the colossal planetary collision that birthed it.",
     "sections": [
