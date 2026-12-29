@@ -1,5 +1,23 @@
 [
   {
+    "country": "Italy",
+    "fact": {
+      "title": "The Floating Bridge of Polcenigo",
+      "content": "Nestled in Friuli-Venezia Giulia, the ancient village of Polcenigo features unique historical sites like the Gorgazzo spring, an underwater karst cave with an abyss so deep and crystal-clear that its vibrant turquoise depths remain a magnet for cave divers. Local history and geography intertwine tightly here, as the crystal waters feed bubbling streams that have powered mills since medieval times."
+    },
+    "culture": {
+      "title": "The Festival of the Corsa dei Ceri",
+      "content": "Every May 15th in the Umbrian town of Gubbio, locals participate in the Corsa dei Ceri, a exhilarating and breakneck race where teams carry massive, 400-kilogram wooden structures topped with statues of saints up Mount Ingino. This centuries-old tradition tests the endurance and fierce civic loyalty of the townspeople, blending deep religious devotion with high-stakes athletic pageantry."
+    },
+    "news": {
+      "title": "Italian Town Votes to Grant Rights to Bees",
+      "content": "The small southern Italian commune of Sant'Angelo Limosano has made history by voting to recognize bees as sentient beings in a groundbreaking municipal ordinance. Inspired by global conservation efforts, the radical move aims to protect crucial pollinators and highlight local environmental stewardship.",
+      "url": "https://www.theguardian.com/environment/2025/dec/25/italian-town-votes-on-granting-rights-to-bees-as-sentient-beings-in-european-first"
+    },
+    "id": "1798530344942-italy",
+    "date": "2026-12-29T07:45:44.942Z"
+  },
+  {
     "country": "Iceland",
     "fact": {
       "title": "The Elfin Infrastructure and Hidden People",
