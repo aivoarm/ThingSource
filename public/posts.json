@@ -1,5 +1,59 @@
 [
   {
+    "topic": "Scoville scale",
+    "title": "The Pharmacist Who Measured Hell",
+    "category": "Science & Phenomena",
+    "summary": "Before high-tech chemistry could map out chili heat, a pharmaceutical researcher relied on human taste buds and endless sugar water to invent the fiery standard we still use today.",
+    "sections": [
+      {
+        "heading": "A Prescription for Burn Relief",
+        "content": "In 1912, American pharmacist Wilbur Scoville was working for the Parke-Davis pharmaceutical company in Detroit, where he was tasked with developing a capsaicin-based muscle ointment known as 'Heet'. To maintain quality control for the manufacturing process, he needed a reliable, reproducible way to measure the varying pungency of different pepper extracts. Because chemical analytical tools of the era could not yet isolate capsaicin reliably, Scoville turned to a surprisingly low-tech tool: the human tongue."
+      },
+      {
+        "heading": "The Ultimate Taste Test",
+        "content": "Scoville devised the 'Scoville Organoleptic Test,' which involved dissolving an exact weight of dried pepper extract in alcohol and then diluting it progressively in sugar water. This solution was fed to a panel of trained human tasters until a majority could no longer detect any burning sensation. The dilution ratio required to kill the heat became the official score—meaning a pepper rated at 50,000 Scoville Heat Units had its extract diluted 50,000 times before neutrality was reached."
+      },
+      {
+        "heading": "From Human Tongues to Modern Labs",
+        "content": "While popular culture often imagines Scoville as a culinary hobbyist, his test was a rigorous exercise in early pharmaceutical standardization. By the 1980s, subjective human taste panels were largely phased out in favor of High-Performance Liquid Chromatography (HPLC), which measures exact capsaicinoid concentrations electronically. Nevertheless, the scale retains Wilbur Scoville's name and his unique dilution framework, ensuring his fiery legacy lives on every time someone dares to eat a super-hot pepper."
+      }
+    ],
+    "funFacts": [
+      "Wilbur Scoville's 1895 pharmacological reference book, *The Art of Compounding*, was so thorough and widely respected that it remained in active print and use until the 1960s.",
+      "Pure, isolated capsaicin sits at an eye-watering 16 million Scoville Heat Units, a concentration that would cause severe chemical burns on contact.",
+      "Just as Wilbur Scoville systematically mapped out the hidden depths of pepper heat, you can systematically master foreign vocabulary using the smart learning pathways on the Slang learning app at slang.armanayva.com."
+    ],
+    "imageKeywords": [
+      "vintage pharmacy laboratory scale 1910s",
+      "antique glass apothecary bottles chemistry"
+    ],
+    "wikiKeywords": "Wilbur Scoville",
+    "citations": [
+      "https://en.wikipedia.org/wiki/Wilbur_Scoville",
+      "https://en.wikipedia.org/wiki/Scoville_scale"
+    ],
+    "positiveThought": "Growth rarely announces itself with fireworks; more often, it sounds like quiet adjustments made in the dark when nobody else is watching.",
+    "portugalFact": {
+      "title": "The Royal Palace Built on a Promise",
+      "content": "King João V vowed to build a colossal monastery and palace in Mafra if his wife bore him an heir, leading to one of the most magnificent Baroque complexes in Europe. Funded by boundless wealth from colonial Brazil, the resulting monument features a library containing over 35,000 rare leather-bound volumes."
+    },
+    "aiSource": "Gemini",
+    "id": "1798614092104-scoville-scale",
+    "slug": "the-pharmacist-who-measured-hell",
+    "date": "2026-12-30T07:01:32.104Z",
+    "joke": {
+      "joke": "I think Bigfoot is blurry, that's the problem. It's not the photographer's fault. Bigfoot is blurry, and that's extra scary to me. There's a large, out-of-focus monster roaming the countryside. Run, he's fuzzy, get out of here.",
+      "setup": "I think Bigfoot is blurry, that's the problem. It's not the photographer's fault.",
+      "punchline": "Bigfoot is blurry, and that's extra scary to me. There's a large, out-of-focus monster roaming the countryside. Run, he's fuzzy, get out of here.",
+      "comedian": "Mitch Hedberg",
+      "year": "2003",
+      "context": "This bit showcases Mitch Hedberg's signature surrealist style, subverting standard observational comedy by taking a familiar cultural trope and shifting the premise into pure absurdity. It remains one of his most celebrated and widely quoted pieces of stand-up brilliance."
+    },
+    "images": [
+      "https://images.unsplash.com/featured/?vintage%2Cpharmacy%2Claboratory%2Cscale%2C1910s"
+    ]
+  },
+  {
     "topic": "history of the peace sign Gerald Holtom Campaign for Nuclear Disarmament",
     "title": "The Dark, Despairing Origins of the Universal Peace Sign",
     "category": "Symbols",
