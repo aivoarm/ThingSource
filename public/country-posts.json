@@ -1,5 +1,23 @@
 [
   {
+    "country": "Egypt",
+    "fact": {
+      "title": "The Ancient Oasis Underground Aqueducts",
+      "content": "Deep in Egypt's Western Desert, the ancient communities of the Kharga and Dakhla oases constructed an ingenious network of underground water channels known as 'qanats'. Adapted from ancient Persian technology, these hand-dug subterranean tunnels tapped into mountain aquifer foothills to transport fresh water across arid stretches via gravity, preventing loss from desert evaporation."
+    },
+    "culture": {
+      "title": "The Festive Magic of Egyptian Fanous",
+      "content": "A beloved tradition unique to Egypt during the holy month of Ramadan is the 'Fanous', a brightly colored, intricately crafted traditional metal-and-glass lantern. Originating during the Fatimid era, these lanterns illuminate streets, balconies, and alleyways, while children carry them through neighborhoods singing traditional folk songs to welcome the festive season."
+    },
+    "news": {
+      "title": "Exceptional Royal Burial Shaft Discovered at Saqqara",
+      "content": "Egyptian archaeologists have unveiled a major 3,200-year-old burial shaft at the Saqqara necropolis containing stone sarcophagi and funerary artifacts linked to the family of Pharaoh Ramses II. Prime Minister Mostafa Madbouly announced the remarkable find, which sheds fresh light on the 19th Dynasty and the legacy of Prince Khaemwaset.",
+      "url": "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramsess-ii-180985868/"
+    },
+    "id": "1798616743509-egypt",
+    "date": "2026-12-30T07:45:43.509Z"
+  },
+  {
     "country": "Italy",
     "fact": {
       "title": "The Floating Bridge of Polcenigo",
