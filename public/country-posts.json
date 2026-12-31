@@ -1,5 +1,23 @@
 [
   {
+    "country": "Vietnam",
+    "fact": {
+      "title": "The Underground Metropolis of Cu Chi",
+      "content": "Beneath the rural landscape of Vietnam lies an astonishing, over 250-kilometer-long network of subterranean tunnels in Cu Chi, which once functioned as an entire underground city during the Vietnam War. Complete with living quarters, field hospitals, schools, and command centers, these multi-level tunnels featured ingenious ventilation shafts and smoke-dispersal systems designed to evade detection by sophisticated aerial surveillance."
+    },
+    "culture": {
+      "title": "The Healing Elegance of Xông Đất (First-Footer Tradition)",
+      "content": "During the Lunar New Year (Tet), families across Vietnam place immense spiritual importance on 'xông đất,' the custom of welcoming the very first visitor into their home after midnight. Believed to dictate the household's fortune, health, and prosperity for the entire upcoming year, hosts carefully select an auspicious person whose zodiac sign, moral character, and success align harmoniously with the family's aspirations."
+    },
+    "news": {
+      "title": "Vietnam Shatters Tourism Records with 24 Million International Arrivals",
+      "content": "Vietnam's tourism sector wrapped up the year by welcoming an unprecedented 24 million international visitors, marking a robust 13% increase from the previous year. Bolstered by favorable visa policies and vibrant cultural promotions, the milestone highlights the country's booming status as one of Asia's premier travel destinations.",
+      "url": "https://e.vnexpress.net/news/travel/vietnam-welcomes-record-24-million-foreign-visitors-in-2026-4832128.html"
+    },
+    "id": "1798703142295-vietnam",
+    "date": "2026-12-31T07:45:42.295Z"
+  },
+  {
     "country": "Egypt",
     "fact": {
       "title": "The Ancient Oasis Underground Aqueducts",
