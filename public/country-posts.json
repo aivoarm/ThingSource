@@ -1,5 +1,23 @@
 [
   {
+    "country": "Portugal",
+    "fact": {
+      "title": "The Shared Sovereignty of Pheasant Island",
+      "content": "Located in the Bidasoa River between mainland Portugal's historical ally Spain and France, Pheasant Island is a river condominium jointly governed by Spain and France for six-month alternating periods. Though not directly governed by Lisbon, this historic geopolitical anomaly sits in a region deeply tied to Iberian history and diplomacy, having hosted the signing of the Treaty of the Pyrenees in 1659."
+    },
+    "culture": {
+      "title": "Caldo Verde: The Comforting Soul of Portuguese Soup",
+      "content": "Caldo Verde is a beloved traditional soup originating from the Minho province in northern Portugal, made from finely shredded kale, potatoes, garlic, and olive oil, typically garnished with slices of chouriço. Eaten nationwide during celebrations, family gatherings, and cold winter nights, this comforting dish represents the rustic, hearty heart of Portuguese culinary heritage."
+    },
+    "news": {
+      "title": "Portuguese Economy Accelerates with Strong Growth in 2026",
+      "content": "The Portuguese economy demonstrated robust momentum, outpacing the broader euro area average with strong GDP growth driven by resilient domestic demand and positive external trade. Financial analysts and government reports highlighted steady economic expansion, reinforcing the nation's stability and appeal as a vibrant European hub.",
+      "url": "https://www.portugal.gov.pt/en/gc25/communication/news-and-announcements/portuguese-economy-accelerates-in-the-second-quarter-of-2026"
+    },
+    "id": "1798789542326-portugal",
+    "date": "2027-01-01T07:45:42.326Z"
+  },
+  {
     "country": "Vietnam",
     "fact": {
       "title": "The Underground Metropolis of Cu Chi",
