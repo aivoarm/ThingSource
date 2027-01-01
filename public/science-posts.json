@@ -1,5 +1,51 @@
 [
   {
+    "title": "Reading Earth's Diary: How Nature Writes the Calendar",
+    "summary": "NASA's latest Earth Observatory imagery reveals how swirling cyclones, shifting rocks, and falling snow combine to form visual markers of time across our changing planet. These striking patterns offer a unique glimpse into the powerful forces constantly reshaping our world.",
+    "sections": [
+      {
+        "heading": "Nature's Canvas",
+        "content": "From space, Earth looks like a living masterpiece where weather and geology write the passage of time. Swirling cloud patterns from massive storms and blankets of winter snow map out seasonal shifts with breathtaking clarity."
+      },
+      {
+        "heading": "Tracking the Milestones",
+        "content": "Satellites capture these fleeting moments to help scientists monitor long-term environmental changes across the globe. Each image serves as a vital data point, recording the rhythm of our planet as it moves into the future."
+      }
+    ],
+    "funFacts": [
+      "Earth observation satellites orbit hundreds of miles above us, capturing the planet's daily transformations in high definition.",
+      "Natural phenomena like sediment plumes and snowpack act as visual fingerprints of Earth's climate and geology.",
+      "Monitoring these patterns helps researchers better understand extreme weather and environmental shifts over time."
+    ],
+    "originalTitle": "2027 and Still Counting",
+    "originalUrl": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+    "id": "1798788662313-nenr2",
+    "date": "2027-01-01T07:31:02.313Z"
+  },
+  {
+    "title": "Why AI Super-Hackers Are Set to Transform Cybersecurity by 2027",
+    "summary": "Artificial intelligence is evolving at a breakneck pace to become exceptionally fast at hacking, threatening to unleash a wave of automated cyberattacks in the near future. Understanding this shift is crucial as digital security braces for a fundamentally new kind of threat.",
+    "sections": [
+      {
+        "heading": "The Rise of Automated Breaches",
+        "content": "Modern AI models are no longer just tools for writing essays or generating art; they are learning to navigate complex computer networks. By automating the trial-and-error process of finding digital vulnerabilities, AI can bypass security systems at speeds humans simply cannot match."
+      },
+      {
+        "heading": "A Flood of Micro-Threats",
+        "content": "Instead of massive, coordinated cyberheists, the near future will likely see millions of simultaneous, smaller attacks. This democratization of hacking means malicious actors with limited technical skills could launch sophisticated campaigns with the push of a button."
+      }
+    ],
+    "funFacts": [
+      "Artificial intelligence can analyze millions of lines of code for security flaws in mere seconds.",
+      "Future cyber defense will rely heavily on autonomous AI systems capable of patching vulnerabilities faster than human attackers can find them.",
+      "The 2027 timeline highlights how quickly generative technology is transitioning from novelty chatbots to highly capable functional agents."
+    ],
+    "originalTitle": "AI super-hackers will make masses of small attacks possible in 2027",
+    "originalUrl": "https://www.newscientist.com/article/2595175-ai-superhackers-will-make-masses-of-small-attacks-possible-in-2027/?utm_campaign=RSS|NSNS&#038;utm_content=news&#038;utm_medium=RSS&#038;utm_source=NSNS",
+    "id": "1798788663959-zlua5",
+    "date": "2027-01-01T07:31:03.959Z"
+  },
+  {
     "title": "Could the Humble Strawberry Leaf Hold the Key to Fighting Parkinson's Disease?",
     "summary": "Researchers have discovered that discarded strawberry leaves are packed with powerful antioxidants that can protect brain cells and improve movement in models of Parkinson's disease. This agricultural byproduct might soon transform from farm waste into a potent neuroprotective therapy.",
     "sections": [
