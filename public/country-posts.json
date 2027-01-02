@@ -1,5 +1,23 @@
 [
   {
+    "country": "Sweden",
+    "fact": {
+      "title": "The World's Most Island-Dense Nation",
+      "content": "While many recognize Sweden for its vast forests and lakes, it actually holds the global record for having the most islands of any country, boasting over 267,000. A large portion of these untouched islets shape its stunning coastal archipelagos, offering a pristine labyrinth of landmasses where wildlife thrives."
+    },
+    "culture": {
+      "title": "Allemansrätten: The Right to Roam",
+      "content": "Embedded deeply in the Swedish constitution, Allemansrätten (Everyman's Right) gives everyone the legal freedom to roam freely across countryside, forests, and lakeshores, even on private land, provided they respect nature and leave no trace. This unique cultural philosophy ensures that the great outdoors remains a shared playground for camping, foraging, and exploring."
+    },
+    "news": {
+      "title": "Sweden Named Among the World's Best Countries by Travelers",
+      "content": "Sweden has been prominently recognized in Condé Nast Traveler’s Readers' Choice Awards, reflecting a significant growth in international visitors. Tourism authorities noted a positive trend of travelers exploring the country beyond the traditional summer peak, embracing diverse seasonal landscapes and sustainable destinations.",
+      "url": "https://www.forbes.com/sites/davidnikel/2026/01/01/why-sweden-belongs-on-your-2026-travel-list/"
+    },
+    "id": "1798875943025-sweden",
+    "date": "2027-01-02T07:45:43.025Z"
+  },
+  {
     "country": "Portugal",
     "fact": {
       "title": "The Shared Sovereignty of Pheasant Island",
